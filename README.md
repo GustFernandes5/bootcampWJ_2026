@@ -8,8 +8,8 @@ Monorepo do Bootcamp WJ 2026 contendo os projetos de e-commerce enterprise.
 |---|---|---|
 | `adobe-commerce/` | Adobe Commerce (Magento 2) | Loja principal |
 | `aem/` | Adobe Experience Manager | CMS e experiências digitais |
-| `shopify/` | Shopify | Tema customizado |
-| `bootcamp-gustavo/` | Hydrogen | Exibição de Catálogo |
+| `shopify/` | Shopify | Catálo Headless |
+| `bootcamp-gustavo/` | Hydrogen | Frontend UI + Integração |
 
 ---
 
