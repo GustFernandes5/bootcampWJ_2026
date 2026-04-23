@@ -1,0 +1,67 @@
+.polaris-empty-state-btns {
+  display: flex;
+}
+.cq-FileUpload.is-filled .cq-FileUpload-icon {
+  display: none;
+}
+.pdb__polaris-picker {
+  width: 80vw;
+  height: 80vh;
+}
+[name="./polarisImage"] {
+  display: none;
+}
+/* Dropdown */
+.polaris-dropdown {
+  display: inline-block;
+  position: relative;
+  margin-left: 16px;
+  font-size: .8125rem;
+}
+.polaris-dropdown-divider {
+  height: 0;
+  margin: 0.2rem 0;
+  overflow: hidden;
+  border-top: 1px solid #e9ecef;
+}
+.polaris-dd-menu {
+  position: absolute;
+  top: 100%;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0.2rem;
+  margin: 2px 0 0 0;
+  box-shadow: 0 0 6px 0 rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+  list-style-type: none;
+  z-index: 2;
+}
+.polaris-dd-menu {
+  display: none;
+}
+.polaris-dd-menu li {
+  display: block;
+  width: 4.75rem;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  padding-left: 0.25rem;
+  clear: both;
+  font-weight: 400;
+  color: #212529;
+  text-align: left;
+  white-space: nowrap;
+  background-color: transparent;
+  border: 0;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+.polaris-dd-menu li:hover {
+  background-color: #f6f6f6;
+}
+.cq-FileUpload.is-filled .polaris-dropdown .polaris-dd-menu .cq-FileUpload-picker,
+.cq-FileUpload.is-filled .polaris-dropdown .polaris-dd-menu .cq-FileUpload-picker-polaris {
+  margin: 0;
+}
+.polaris-dd-button {
+  margin: 8px 0;
+}

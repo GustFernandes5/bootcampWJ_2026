@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/bootcamp-gustavo" mode="merge"/>
+    <filter root="/content/bootcamp-gustavo" mode="merge"/>
+    <filter root="/content/dam/bootcamp-gustavo" mode="merge">
+        <exclude pattern="/content/dam/bootcamp-gustavo(/.*)?"/>
+        <include pattern="/content/dam/bootcamp-gustavo/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/bootcamp-gustavo/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/bootcamp-gustavo" mode="merge"/>
+</workspaceFilter>

@@ -1,0 +1,87 @@
+/*
+ * ADOBE CONFIDENTIAL
+ *
+ * Copyright 2016 Adobe Systems Incorporated
+ * All Rights Reserved.
+ *
+ * NOTICE:  All information contained herein is, and remains
+ * the property of Adobe Systems Incorporated and its suppliers,
+ * if any.  The intellectual and technical concepts contained
+ * herein are proprietary to Adobe Systems Incorporated and its
+ * suppliers and may be covered by U.S. and Foreign Patents,
+ * patents in process, and are protected by trade secret or copyright law.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from Adobe Systems Incorporated.
+ */
+
+#shareInboxItemDialog #inbox-share-inbox-item-search-container {
+    margin-top: 1.1vh;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+#shareInboxItemDialog #inbox-share-inbox-item-search {
+    width: calc(100% - 84px);
+}
+
+#shareInboxItemDialog #inbox-share-inbox-item-button {
+    width: 12%;
+    float: right;
+    min-width: 64px;
+}
+
+#shareInboxItemDialog #inbox-shares-inbox-item-with-container {
+    margin-bottom: 3vh;
+}
+
+#shareInboxItemDialog .inbox-share-inbox-item-save {
+    width: 12%;
+    min-width: 64px;
+}
+
+#shareInboxItemDialog #shares-inbox-item-with-table {
+    margin-top: 2vh;
+}
+
+#shareInboxItemDialog #inbox-share-inbox-item-form {
+    width: 100%;
+    margin-top: 3vh;
+}
+
+#shareInboxItemDialog .inbox-share-inbox-item-text, #shareInboxItemDialog .inbox-share-inbox-item-with-user, #shareInboxItemDialog .coral-Table-headerCell {
+    font-size: 0.875rem;
+}
+
+#shareInboxItemDialog coral-dialog-content {
+    min-height: 36vh;
+    max-height: 40vh;
+    width: 40vw;
+    overflow-y: auto;
+}
+
+#shareInboxItemDialog coral-dialog-header {
+    width: 40vw;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    display: inline-block;
+}
+
+@media only screen and (max-width: 780px) {
+   #shareInboxItemDialog coral-dialog-content,
+   #shareInboxItemDialog coral-dialog-header {
+     width:58vw;
+}
+}
+
+@media only screen and (max-width: 550px) {
+    #shareInboxItemDialog coral-dialog-content,
+    #shareInboxItemDialog coral-dialog-header {
+      width: 89vw;
+    }
+}
+
+#taskReAssignDialog coral-dialog-content {
+    overflow-y: visible;
+}

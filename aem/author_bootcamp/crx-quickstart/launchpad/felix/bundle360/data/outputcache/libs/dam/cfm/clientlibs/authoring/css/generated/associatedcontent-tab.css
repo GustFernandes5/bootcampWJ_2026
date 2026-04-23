@@ -1,0 +1,25 @@
+/*************************************************************************
+ * ADOBE CONFIDENTIAL
+ * ___________________
+ * 
+ *  Copyright 2016 Adobe
+ *  All Rights Reserved.
+ * 
+ * NOTICE:  All information contained herein is, and remains
+ * the property of Adobe and its suppliers, if any. The intellectual
+ * and technical concepts contained herein are proprietary to Adobe
+ * and its suppliers and are protected by all applicable intellectual
+ * property laws, including trade secret and copyright laws.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from Adobe.
+ *************************************************************************/
+@media screen and (min-width: 1025px) {
+  .filter-panel.cq-AssociatedAssets-filterPanel {
+    padding-bottom: 1rem;
+    border-bottom: .0625rem solid #e1e1e1;
+  }
+}
+.filter-panel.cq-AssociatedAssets-filterPanel .coral-Form-field:first-child {
+  margin-top: 0;
+}

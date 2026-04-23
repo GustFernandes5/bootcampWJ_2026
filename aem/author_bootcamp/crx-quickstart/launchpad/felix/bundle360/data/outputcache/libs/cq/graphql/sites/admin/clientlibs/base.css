@@ -1,0 +1,40 @@
+#endpointEditor input[type="text"] {
+    width: 30rem;
+}
+
+.cq-graphql-pathused {
+    margin-top: 1rem;
+}
+.cq-graphql-createwarn {
+    margin-top: 1rem;
+    display: flex;
+    max-width: 30rem;
+}
+
+.cq-graphql-createwarn-left {
+    flex-grow: 0;
+    margin-right: 1rem;
+}
+
+.cq-graphql-createwarn-right {
+    flex-grow: 1;
+}
+
+.cq-graphql-emptylist {
+    text-align: center;
+}
+.cq-graphql-emptylist-text {
+    font-size: 1.1rem;
+    opacity: 0.8;
+    margin: 0 0 2rem 0;
+    text-align: center;
+}
+.cq-graphql-emptylist-header {
+    text-align: center;
+    font-size: 1.4rem;
+    opacity: 0.9;
+}
+.cq-graphql-icon-warning {
+    color: #cb6f10;
+    padding-left: .25rem;
+}

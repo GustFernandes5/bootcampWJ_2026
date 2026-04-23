@@ -1,0 +1,557 @@
+/*
+ * ADOBE CONFIDENTIAL
+ * __________________
+ *
+ *  Copyright 2014 Adobe Systems Incorporated
+ *  All Rights Reserved.
+ *
+ * NOTICE:  All information contained herein is, and remains
+ * the property of Adobe Systems Incorporated and its suppliers,
+ * if any.  The intellectual and technical concepts contained
+ * herein are proprietary to Adobe Systems Incorporated and its
+ * suppliers and are protected by trade secret or copyright law.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from Adobe Systems Incorporated.
+ */
+/* globals */
+/* variables */
+/* container */
+/* colors */
+/* less functions */
+.no-text-highlighting {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+/* global styles */
+html,
+body {
+  height: 100%;
+}
+body {
+  background: transparent;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+/* container styles */
+.contexthub-container {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  /* collapse container */
+  /* no opener variant */
+  /* content wrapper */
+  /* container content - modes, modules, other buttons */
+  /* module button */
+  /* module content */
+  /* module wrapper to allow horizontal scrolling */
+  /* container opener */
+  /* module */
+  /* popover */
+}
+.contexthub-container .contexthub-content {
+  -webkit-transition: opacity 800ms;
+  -moz-transition: opacity 800ms;
+  -ms-transition: opacity 800ms;
+  -o-transition: opacity 800ms;
+  transition: opacity 800ms;
+}
+.contexthub-container.contexthub-collapsed {
+  /* fade out and hide content */
+  /* rotate opener's icon while collapsing container */
+}
+.contexthub-container.contexthub-collapsed .contexthub-content {
+  opacity: 0;
+}
+.contexthub-container.contexthub-collapsed .contexthub-handle > i {
+  transform: rotate3d(1, 0, 0, 180deg);
+  -ms-transform: rotate3d(1, 0, 0, 180deg);
+  -webkit-transform: rotate3d(1, 0, 0, 180deg);
+}
+.contexthub-container .contexthub-content .contexthub-module {
+  -webkit-transition: opacity 90ms, -webkit-transform 90ms;
+  transition: opacity 90ms, transform 90ms;
+}
+.contexthub-container.reloading {
+  /* fade out and hide content */
+}
+.contexthub-container.reloading .contexthub-content .contexthub-module {
+  -webkit-transition: opacity 90ms, -webkit-transform 90ms;
+  transition: opacity 90ms, transform 90ms;
+  opacity: 0.3;
+  -webkit-transform: scale(0.7);
+  transform: scale(0.7);
+}
+.contexthub-container.contexthub-without-opener {
+  /* opener should be always hidden */
+}
+.contexthub-container.contexthub-without-opener .contexthub-opener {
+  display: none;
+}
+.contexthub-container .contexthub-content-wrapper {
+  /* background */
+  background: #454545;
+  /* set specific height */
+  height: 4.125rem;
+  max-height: 4.125rem;
+  /* hide overloaded content */
+  overflow-x: auto;
+  overflow-y: hidden;
+  /* bottom border */
+  border-bottom: 1px solid #373737;
+  /* wrapper padding */
+  box-sizing: border-box;
+  padding: 0.875rem 0 0.875rem 0.75rem;
+}
+.contexthub-container .contexthub-content {
+  /* set specific height */
+  height: 2.375rem;
+  max-height: 2.375rem;
+  /* hide vertically overloaded content */
+  overflow-y: hidden;
+  /* display elements next to each other */
+  white-space: nowrap;
+  /* flex */
+  display: flex;
+  flex-direction: row;
+  /* float all modes and modules left */
+}
+.contexthub-container .contexthub-content > .contexthub-mode,
+.contexthub-container .contexthub-content > .contexthub-module {
+  float: left;
+}
+.contexthub-container .contexthub-module-button.contexthub-image {
+  /* square */
+  padding-left: 0;
+  padding-right: 0;
+  min-width: 2.375rem;
+  width: 2.375rem;
+  /* hide element text node */
+  text-indent: -900px;
+  overflow: hidden;
+  /* fit background image to the element size */
+  background-size: 2.375rem;
+  background-repeat: no-repeat;
+}
+.contexthub-container .contexthub-module-description {
+  /* position */
+  display: inline-block;
+  height: 2.375rem;
+  /* padding */
+  padding: 0.1875rem 0.5625rem;
+  box-sizing: border-box;
+  /* colors */
+  background-color: #4f4f4f;
+  /* rounded corners for the left side of the element */
+  -webkit-border-radius: 0 0.25rem 0.25rem 0;
+  border-radius: 0 0.25rem 0.25rem 0;
+  /* max width */
+  max-width: 12.5rem;
+  /* each module content line */
+}
+.contexthub-container .contexthub-module-description p {
+  font-size: 0.75rem;
+  margin: 0;
+  line-height: 1rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  /* first line */
+  /* second line */
+}
+.contexthub-container .contexthub-module-description p:first-child {
+  text-transform: uppercase;
+  color: #969696;
+}
+.contexthub-container .contexthub-module-description p:not(:first-child) {
+  color: #cfcfcf;
+}
+.contexthub-container .module-container {
+  display: inline-flex;
+  height: 2.375rem;
+  float: left;
+  margin: 0 0.75rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+}
+.contexthub-container .module-container::-webkit-scrollbar {
+  display: none;
+  background: transparent;
+  width: 0 !important;
+}
+.contexthub-container .contexthub-opener {
+  cursor: pointer;
+  /* container opener handle */
+}
+.contexthub-container .contexthub-opener .contexthub-handle {
+  /* colors */
+  color: #b5b5b5;
+  background: #454545;
+  /* handle position and size */
+  text-align: center;
+  margin: -0.75rem auto 0 auto;
+  width: 3.125rem;
+  /* border border - keep in sync with .contexthub-content-wrapper */
+  border-bottom: 1px solid #373737;
+  border-bottom-right-radius: 0.5rem;
+  border-bottom-left-radius: 0.5rem;
+  /* cancel border outline */
+}
+.contexthub-container .contexthub-opener .contexthub-handle:focus {
+  box-shadow: none;
+  -webkit-box-shadow: none;
+  border: none;
+  border-bottom: 1px solid #373737;
+}
+.contexthub-container .contexthub-module {
+  cursor: default;
+}
+.contexthub-container .contexthub-popover {
+  min-width: 15.625rem;
+  max-width: 18.75rem;
+  padding: 15px !important;
+  /* arrow color */
+  /* content */
+}
+.contexthub-container .contexthub-popover > .coral-Popover-arrow:before {
+  border-bottom-color: #4f4f4f;
+}
+.contexthub-container .contexthub-popover > .coral-Popover-content {
+  /* default cursor */
+  cursor: default;
+  /* content is a list */
+}
+.contexthub-container .contexthub-popover > .coral-Popover-content > .contexthub-popover-title {
+  /* setting height and vertically center */
+  height: 2.625rem;
+  line-height: 2.625rem;
+  /* padding */
+  padding: 0 0 0 0.75rem;
+  box-sizing: border-box;
+  /* colors */
+  background-color: #4f4f4f;
+  color: #e5e5e5;
+  border-bottom: 0.0625rem solid #474747;
+  /* font */
+  font-size: 1.25rem;
+  font-family: adobe-clean, Helvetica, Arial, sans-serif;
+  font-style: normal;
+  font-weight: 300;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  /* button */
+}
+.contexthub-container .contexthub-popover > .coral-Popover-content > .contexthub-popover-title .contexthub-fullscreen-button {
+  color: #e5e5e5;
+  /* clickable */
+  cursor: pointer;
+  /* square */
+  width: 2.625rem;
+  text-align: center;
+}
+.contexthub-container .contexthub-popover > .coral-Popover-content > ul.contexthub-popover-content {
+  /* ul have to be inside of popover */
+  position: initial;
+  /* height to specific number of items */
+  max-height: 11.25rem;
+  /* no margins */
+  margin: 0;
+  border: none;
+  /* no decorators */
+  border-radius: 0;
+  -webkit-border-radius: 0;
+  list-style-type: none;
+  /* colors */
+  background-color: #545454;
+  /* smooth scrolling */
+  -webkit-overflow-scrolling: touch;
+  /* items */
+}
+.contexthub-container .contexthub-popover > .coral-Popover-content > ul.contexthub-popover-content li {
+  /* height */
+  height: 2.25rem;
+  line-height: 2.25rem;
+  /* padding / margin */
+  padding: 0;
+  /* colors */
+  border-color: #4c4c4c;
+  color: #e5e5e5;
+  /* font */
+  font-family: adobe-clean, Helvetica, Arial, sans-serif;
+  font-size: 0.8125rem;
+  font-weight: 300;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  /* icon */
+  /* image */
+  /* edit field */
+}
+.contexthub-container .contexthub-popover > .coral-Popover-content > ul.contexthub-popover-content li > span {
+  margin-left: 0.75rem !important;
+}
+.contexthub-container .contexthub-popover > .coral-Popover-content > ul.contexthub-popover-content li .coral-Icon,
+.contexthub-container .contexthub-popover > .coral-Popover-content > ul.contexthub-popover-content li coral-Icon {
+  /* square */
+  width: 2.25rem;
+  height: 2.25rem;
+  /* position */
+  margin: 0;
+  text-align: center;
+  vertical-align: top;
+  /* to compensate right margin of li for icons on right-hand side */
+}
+.contexthub-container .contexthub-popover > .coral-Popover-content > ul.contexthub-popover-content li .coral-Icon:not(:first-child),
+.contexthub-container .contexthub-popover > .coral-Popover-content > ul.contexthub-popover-content li coral-Icon:not(:first-child) {
+  margin-right: -0.75rem;
+}
+.contexthub-container .contexthub-popover > .coral-Popover-content > ul.contexthub-popover-content li .coral-Icon.u-coral-pullRight,
+.contexthub-container .contexthub-popover > .coral-Popover-content > ul.contexthub-popover-content li coral-Icon.u-coral-pullRight {
+  /* to display all icons on the same height */
+  width: 2.625rem;
+}
+.contexthub-container .contexthub-popover > .coral-Popover-content > ul.contexthub-popover-content li img {
+  /* square */
+  height: 2.25rem;
+  max-height: 2.25rem;
+  /* in case image was not loaded, square size should be still preserved */
+  min-width: 2.25rem;
+  /* position */
+  vertical-align: top;
+}
+.contexthub-container .contexthub-popover > .coral-Popover-content > ul.contexthub-popover-content li input.property-edit {
+  -moz-transition: 200ms linear 0ms;
+  -ms-transition: 200ms linear 0ms;
+  -o-transition: 200ms linear 0ms;
+  -webkit-transition: 200ms linear 0ms;
+  transition: 200ms linear 0ms;
+  /* position */
+  float: right;
+  margin-left: 0.75rem;
+  /* size */
+  width: 12.5rem;
+  height: 2.25rem;
+  max-height: 2.25rem;
+  /* padding */
+  padding: 0 0.75rem;
+  /* colors */
+  outline: none;
+  border: none;
+  color: #e5e5e5;
+  background-color: transparent;
+  /* text overflow */
+  text-overflow: ellipsis;
+}
+.contexthub-container .contexthub-popover > .coral-Popover-content > ul.contexthub-popover-content li input.property-edit:focus {
+  /* colors */
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.4);
+}
+.contexthub-container .contexthub-popover.mode-module-editing {
+  max-width: 25rem;
+}
+.contexthub-container .contexthub-popover.mode-module-editing li > span {
+  float: left;
+  line-height: 2.25rem;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.contexthub-container .contexthub-popover.mode-default {
+  /* use same specifiy as the rules defined above */
+}
+.contexthub-container .contexthub-popover.mode-default > .coral-Popover-content > ul.contexthub-popover-content li {
+  /* flexbox to avoid using the `float: right` for rightmost icon */
+  display: flex;
+  /* align checkmark icon / radio / checkbox */
+}
+.contexthub-container .contexthub-popover.mode-default > .coral-Popover-content > ul.contexthub-popover-content li coral-icon:not(:first-child),
+.contexthub-container .contexthub-popover.mode-default > .coral-Popover-content > ul.contexthub-popover-content li coral-radio:not(:first-child),
+.contexthub-container .contexthub-popover.mode-default > .coral-Popover-content > ul.contexthub-popover-content li coral-checkbox:not(:first-child) {
+  margin-left: auto;
+}
+.contexthub-container.no-transition {
+  transition: none !important;
+}
+.contexthub-container.no-transition .contexthub-content {
+  transition: none !important;
+}
+/* fullscreen layer */
+.contexthub-fullscreen {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -moz-transition: 200ms linear 0ms;
+  -ms-transition: 200ms linear 0ms;
+  -o-transition: 200ms linear 0ms;
+  -webkit-transition: 200ms linear 0ms;
+  transition: 200ms linear 0ms;
+  /* colors */
+  background-color: #e4e2de;
+  /* position and size */
+  position: absolute;
+  z-index: 1500;
+  width: 100%;
+  height: 100%;
+  /* toolbar */
+  /* map area */
+  /* not visible - for smooth animations */
+}
+.contexthub-fullscreen > nav {
+  /* height */
+  height: 2.375rem;
+  max-height: 2.375rem;
+  box-sizing: border-box;
+  /* position */
+  line-height: 2.375rem;
+  padding: 0 0 0 0.75rem;
+  /* colors */
+  background-color: #454545;
+  color: #ececec;
+  /* font */
+  font-family: adobe-clean, Helvetica, Arial, sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 1rem;
+  /* default cursor */
+  cursor: default;
+  /* button */
+}
+.contexthub-fullscreen > nav .coral-Icon {
+  /* square */
+  width: 2.375rem;
+  height: 2.375rem;
+  /* position */
+  text-align: center;
+  /* clickable */
+  cursor: pointer;
+}
+.contexthub-fullscreen.map {
+  /* initial background */
+  background-color: #e4e2de;
+  /* size */
+  width: 100%;
+  height: 100%;
+  /* position */
+  position: relative;
+}
+.contexthub-fullscreen.fade-out {
+  opacity: 0;
+}
+/* CoralUI overrides */
+.contexthub-container {
+  /* selected mode */
+  /* mode */
+  /* reset button */
+  /* clickable */
+}
+.contexthub-container .active-mode {
+  color: #ffffff;
+  background-color: #404040;
+}
+.contexthub-container .active-mode:not(:disabled):not(.is-disabled):focus {
+  background-color: transparent;
+}
+.contexthub-container .active-mode:not(:disabled):not(.is-disabled).is-selected,
+.contexthub-container .active-mode:not(:disabled):not(.is-disabled):active,
+.contexthub-container .active-mode:not(:disabled):not(.is-disabled):hover {
+  background-color: transparent;
+}
+.contexthub-container .contexthub-mode {
+  /* vertical alignment */
+  line-height: 1;
+  /* hide mode title by default */
+}
+.contexthub-container .contexthub-mode coral-button-label {
+  display: none;
+}
+.contexthub-container .contexthub-reset {
+  padding-left: 0;
+  padding-right: 0;
+  min-width: 2.375rem;
+  width: 2.375rem;
+  float: left;
+  /* margin */
+  margin-right: 0.75rem;
+  /* colors */
+  text-shadow: none;
+  /* border */
+  border: transparent;
+  /* vertical alignment */
+  line-height: 1rem;
+}
+.contexthub-container .contexthub-reset:hover {
+  text-shadow: none;
+}
+.contexthub-container .coral-ButtonGroup {
+  /* float all buttons to the left side */
+  float: left;
+  /* add left margin to each button group */
+}
+.contexthub-container .coral-ButtonGroup:not(:first-child) {
+  margin-left: 0.75rem;
+}
+.contexthub-container .contexthub-module.clickable,
+.contexthub-container .clickable .coral-Button.contexthub-module-button {
+  cursor: pointer !important;
+}
+.contexthub-container .coral-Button {
+  /* module button */
+}
+.contexthub-container .coral-Button .coral-Icon {
+  /* cancel right margin */
+  margin-right: 0;
+}
+.contexthub-container .coral-Button.contexthub-module-button {
+  /* square */
+  padding-left: 0;
+  padding-right: 0;
+  min-width: 2.375rem;
+  width: 2.375rem;
+  /* colors */
+  color: #b0b0b0;
+  background-color: #393939;
+  border: transparent;
+  /* vertical alignment */
+  line-height: 1rem;
+  /* not clickable by default */
+  cursor: default;
+}
+.contexthub-container .coral-Button.contexthub-module-button:not(:disabled):not(.is-disabled) {
+  /* clicked module */
+  /* .is-selected, hover */
+}
+.contexthub-container .coral-Button.contexthub-module-button:not(:disabled):not(.is-disabled):focus {
+  border: 2px solid #147AF3 !important;
+  box-shadow: none;
+  -webkit-box-shadow: none;
+  background-color: #393939;
+}
+.contexthub-container .coral-Button.contexthub-module-button:not(:disabled):not(.is-disabled).is-selected,
+.contexthub-container .coral-Button.contexthub-module-button:not(:disabled):not(.is-disabled):hover {
+  background-color: #393939 !important;
+}
+/* browser specific overrides */
+.browser-safari .contexthub-container .coral-Button {
+  /* module button */
+}
+.browser-safari .contexthub-container .coral-Button.contexthub-module-button {
+  /* vertical alignment */
+  line-height: 1;
+}
+.browser-firefox .contexthub-container .module-container {
+  /* so the scroll bar is clipped by parent div */
+  height: 50px;
+}

@@ -1,0 +1,1 @@
+{"lastModified":1776666872795,"contentType":"text/css","entityTag":"e2f614cd0dc2509ee9e6e9c086b263b3","dependencies":[]}

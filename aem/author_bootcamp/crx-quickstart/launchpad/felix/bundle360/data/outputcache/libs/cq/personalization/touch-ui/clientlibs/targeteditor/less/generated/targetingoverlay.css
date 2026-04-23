@@ -1,0 +1,69 @@
+.targeting-icon-overlay {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  padding: 0 0.625rem;
+  line-height: 2.125rem;
+  background-color: #90c2f9;
+  background-repeat: no-repeat;
+  color: #333;
+}
+.targeting-icon-overlay--top {
+  bottom: auto;
+  top: 0;
+}
+.targeting-icon-overlay span {
+  padding: 5px;
+}
+.cq-Overlay--placeholder--targetparsys {
+  margin-left: 0px;
+}
+.cq-Overlay.targeted,
+.cq-Overlay.targeted.is-active,
+.cq-Overlay.targeted.is-hover,
+.cq-Overlay.targeted.no-offer {
+  border-color: #77b3f4;
+  border-style: solid;
+  border-width: 2px;
+  padding-bottom: 2px;
+}
+.cq-Overlay.targeted {
+  margin: -2px 0 0 -2px;
+}
+.cq-Overlay.targeted .cq-Overlay.targeted.is-selected {
+  border-color: #77b3f4;
+  border-style: solid;
+}
+.cq-Overlay.targeted.no-offer {
+  background-color: rgba(255, 255, 255, 0.7);
+  margin: -2px;
+  overflow: hidden;
+}
+.cq-Overlay.targeted.no-offer:before {
+  content: attr(empty-content);
+  color: #77b3f4;
+  font-size: 24px;
+}
+.cq-Overlay.targeted.is-active > .cq-Overlay--component-name,
+.cq-Overlay.targeted.is-hover > .cq-Overlay--component-name,
+.cq-Overlay.targeted.is-selected > .cq-Overlay--component-name {
+  display: none;
+}
+.cq-Overlay.targetparsys {
+  border-color: #DDDDDD;
+}
+.cq-Overlay.targetparsys:before {
+  content: 'Targeted paragraph system';
+}
+.cq-Overlay.targetable {
+  background-color: rgba(255, 255, 255, 0.7);
+}
+.cq-Overlay.targetable.is-hover {
+  border-color: #77b3f4;
+  border-style: solid;
+}
+.cq-Overlay.non-targetable,
+.cq-Overlay.non-targetable.is-hover .cq-Overlay.non-targetable.is-selected {
+  border: none;
+  background-color: rgba(255, 255, 255, 0.7);
+}

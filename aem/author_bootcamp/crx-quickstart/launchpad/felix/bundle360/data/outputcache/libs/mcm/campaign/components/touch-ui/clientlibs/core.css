@@ -1,0 +1,60 @@
+.ac-MetadataPicker-dialog ._coral-Dialog {
+	padding: 0px;
+}
+
+.ac-MetadataPicker-dialog coral-dialog-header {
+    text-align: center;
+    margin-top: 1rem;
+    margin-left: 0rem;
+    margin-right: 1rem;
+}
+}
+
+.ac-MetadataPicker-dialog .js-ac-metadatapicker-cancel,
+.ac-MetadataPicker-dialog .js-ac-metadatapicker-confirm {
+    margin-right: 0rem;
+    margin-top: -0.25rem;
+}
+
+.ac-MetadataPicker-dialog .js-ac-metadatapicker-cancel {
+   	margin-left: 1rem;
+    margin-top: -0.25rem;
+}
+
+.ac-MetadataPicker-dialog coral-dialog-content > div {
+    width: 55rem;
+    height: 30rem;
+}
+
+.ac-MetadataPicker-dialog .coral-ColumnView {
+    margin-top: 4.125rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+/* display a border for readonly inputs, i.e. when the picker is used in select mode */
+.coral--light input.ac-MetadataPicker-targetInput {
+    border: .0625rem solid;
+    border-color: #d0d0d0;
+}
+
+.ac-pageproperties-plaintext-buttons {
+    margin-left: 25%;
+}
+
+.ac-pageproperties-plaintext-buttons button:first-child {
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
+}
+
+.coral-Form--vertical .ac-pageproperties-plaintext-buttons,
+.coral-Form--vertical .ac-pageproperties-plaintext-buttons button:first-child {
+    margin-left: 0;
+}
+
+/* adjust width of field with no label (this is used in particular for the "Reconciliation Key" checkbox */
+.coral-Form-fieldwrapper.ac-Form-field--nolabel .coral-Form-field {
+    width: 80%;
+    margin-right: 0.5rem;
+}
+

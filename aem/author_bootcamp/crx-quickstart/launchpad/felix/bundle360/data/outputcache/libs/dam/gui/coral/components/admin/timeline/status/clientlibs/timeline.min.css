@@ -1,0 +1,10 @@
+.cq-common-admin-timeline-header-approval-status.approved .cq-common-admin-timeline-event-status-icon{color:#9dd15d}
+.cq-common-admin-timeline-header-approval-status.rejected .cq-common-admin-timeline-event-status-icon{color:#fc8075}
+.cq-common-admin-timeline-header-expiry-status .cq-common-admin-timeline-event-status-icon{color:#fc8075}
+.cq-common-admin-timeline-header-published-status.unpublished{color:#999}
+.cq-common-admin-timeline-event-status-icon{float:left;padding-top:.1875rem;margin-right:1em}
+.cq-common-admin-timeline-event-status-text{padding-top:.1875rem;display:block;overflow:hidden}
+section.cq-common-admin-timeline-header>div{padding-bottom:.5rem}
+section.cq-common-admin-timeline-header{margin-left:0;padding:0 .9375rem .625rem .9375rem}
+section.cq-common-admin-timeline-header .heading{display:block;margin:0 -0.9375rem .625rem -0.9375rem;padding-top:.5rem;background-color:#d3d3d3}
+section.cq-common-admin-timeline-header .heading .text{font-weight:bold;margin-left:1em;margin-top:0;margin-bottom:0}

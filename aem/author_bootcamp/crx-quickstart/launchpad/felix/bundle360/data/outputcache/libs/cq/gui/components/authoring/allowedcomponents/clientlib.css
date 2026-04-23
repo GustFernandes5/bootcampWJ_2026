@@ -1,0 +1,65 @@
+/*
+ * ADOBE CONFIDENTIAL
+ *
+ * Copyright 2016 Adobe Systems Incorporated
+ * All Rights Reserved.
+ *
+ * NOTICE:  All information contained herein is, and remains
+ * the property of Adobe Systems Incorporated and its suppliers,
+ * if any.  The intellectual and technical concepts contained
+ * herein are proprietary to Adobe Systems Incorporated and its
+ * suppliers and may be covered by U.S. and Foreign Patents,
+ * patents in process, and are protected by trade secret or copyright law.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from Adobe Systems Incorporated.
+ */
+.cq-AllowedComponents coral-checkbox {
+  margin-left: 0 !important;
+}
+.cq-AllowedComponents coral-tag {
+  padding-left: 0.313rem;
+  padding-right: 0.313rem;
+}
+.cq-AllowedComponents .cq-AllowedComponents-componentContent {
+  display: inline;
+}
+.cq-AllowedComponents .cq-AllowedComponents-componentGroup coral-checkbox {
+  margin-right: 0.5rem;
+}
+.cq-AllowedComponents .cq-AllowedComponents-group coral-tag {
+  min-width: 1.5rem;
+  text-align: center;
+  margin-top: 0.625rem;
+}
+.cq-AllowedComponents .cq-AllowedComponents-component coral-checkbox label {
+  margin-left: 0;
+}
+.cq-AllowedComponents .cq-AllowedComponents-component .cq-AllowedComponents-componentContent {
+  display: inline-table;
+}
+.cq-AllowedComponents .cq-AllowedComponents-component .cq-AllowedComponents-componentContent .cq-AllowedComponents-componentIcon {
+  display: table-cell;
+  width: 3.125rem;
+  text-align: center;
+}
+.cq-AllowedComponents .cq-AllowedComponents-component .cq-AllowedComponents-componentContent .cq-AllowedComponents-componentIcon img {
+  max-width: 1.25rem;
+  max-height: 1.25rem;
+}
+.cq-AllowedComponents .cq-AllowedComponents-component .cq-AllowedComponents-componentContent .cq-AllowedComponents-componentTitle {
+  display: table-cell;
+  vertical-align: middle;
+}
+.cq-AllowedComponents .cq-AllowedComponents-component .cq-AllowedComponents-componentContent .cq-AllowedComponents-componentTitle .cq-AllowedComponents-componentResourceType {
+  opacity: 0.5;
+  margin-left: 0.313rem;
+}
+.cq-AllowedComponents-filter {
+  width: 100%;
+}
+@-moz-document url-prefix() {
+  .cq-AllowedComponents-componentGroup coral-accordion-item-label {
+    white-space: normal;
+  }
+}

@@ -1,0 +1,35 @@
+/*
+ * ADOBE CONFIDENTIAL
+ * __________________
+ *
+ *  Copyright 2017 Adobe Systems Incorporated
+ *  All Rights Reserved.
+ *
+ * NOTICE:  All information contained herein is, and remains
+ * the property of Adobe Systems Incorporated and its suppliers,
+ * if any.  The intellectual and technical concepts contained
+ * herein are proprietary to Adobe Systems Incorporated and its
+ * suppliers and are protected by trade secret or copyright law.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from Adobe Systems Incorporated.
+ */
+.content-fragment-statusbar {
+  width: 100%;
+  margin: 0;
+  webkit-border-radius: inherit;
+  border-radius: inherit;
+}
+.content-fragment-statusbar .cfm-alert-close-button {
+  display: inline-block;
+  float: right;
+  line-height: 0.8rem;
+  min-height: 0rem;
+}
+.cfm-editrestrictions-tooltip {
+  width: 20rem !important;
+}
+.cfm-editrestrictions-list {
+  padding: 0 0 0 1rem;
+  width: 18rem;
+}

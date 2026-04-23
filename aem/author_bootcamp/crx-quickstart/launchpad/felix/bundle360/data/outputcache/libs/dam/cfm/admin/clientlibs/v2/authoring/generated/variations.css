@@ -1,0 +1,131 @@
+/*
+* ADOBE CONFIDENTIAL
+* __________________
+*
+*  Copyright 2015 Adobe Systems Incorporated
+*  All Rights Reserved.
+*
+* NOTICE:  All information contained herein is, and remains
+* the property of Adobe Systems Incorporated and its suppliers,
+* if any.  The intellectual and technical concepts contained
+* herein are proprietary to Adobe Systems Incorporated and its
+* suppliers and are protected by trade secret or copyright law.
+* Dissemination of this information or reproduction of this material
+* is strictly forbidden unless prior written permission is obtained
+* from Adobe Systems Incorporated.
+*/
+.transparent {
+  position: absolute;
+  opacity: 0.00001;
+}
+.variations-quick-actions {
+  display: none;
+  margin: 10px 0;
+}
+.variations-quick-actions .is-hidden {
+  display: none;
+}
+.content-fragment-buttons-top {
+  padding-bottom: 15px;
+}
+.content-fragment-buttons-top > button {
+  width: 100%;
+}
+.content-fragment-variations {
+  overflow-y: auto;
+  height: 100%;
+}
+.content-fragment-variations .content-fragment-variation-tags foundation-autocomplete {
+  width: 100%;
+}
+.content-fragment-variations button.create-variation {
+  width: 100%;
+}
+.content-fragment-variations ul {
+  display: block;
+  border-collapse: collapse;
+  padding-left: 0;
+  margin: 0;
+  width: 100%;
+}
+.content-fragment-variations li {
+  display: block;
+  list-style-type: none;
+  font-size: 14px;
+  font-weight: 400;
+  border-top: 1px solid #eaeaea;
+  border-bottom: 1px solid #eaeaea;
+  color: #4b4b4b;
+  cursor: pointer;
+  /* list of actions not available for master variation */
+}
+.content-fragment-variations li .variation-title {
+  display: block;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.content-fragment-variations li .variation-title.no-description {
+  /* increase line-height for variations item without description or modification date */
+  /* line-height: 45px; */
+}
+.content-fragment-variations li .variation-title.no-description + .variation-description {
+  display: none;
+}
+.content-fragment-variations li .variation-title coral-icon {
+  margin-right: 10px;
+  position: relative;
+  top: 2px;
+  color: #d3d3d3;
+}
+.content-fragment-variations li .variation-description {
+  font-style: italic;
+  display: block;
+  color: #a2a2a2;
+  text-transform: initial;
+  padding-top: 12px;
+}
+.content-fragment-variations li .variation-wrapper {
+  display: block;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+.content-fragment-variations li .variation-wrapper .variations-quick-actions {
+  margin-bottom: 0;
+}
+.content-fragment-variations li .variation-wrapper .inheritance-wrapper {
+  display: flex;
+}
+.content-fragment-variations li .variation-wrapper .inheritance-wrapper coral-actionbar-item {
+  margin-left: auto;
+}
+.content-fragment-variations li.is-active span.variation-title {
+  color: #4178cd;
+}
+.content-fragment-variations li.is-active .variations-quick-actions {
+  display: block;
+}
+.content-fragment-variations li.is-active coral-icon[icon="viewOn"] {
+  color: #4178cd;
+}
+.content-fragment-variations li.main-variation .variations-quick-actions coral-selectlist-item[value="js-action-delete"],
+.content-fragment-variations li.main-variation .variations-quick-actions coral-selectlist-item[value="js-action-sync"],
+.content-fragment-variations li.main-variation .variations-quick-actions coral-selectlist-item[value="js-action-rename"] {
+  display: none;
+}
+.content-fragment-variations li span.variation:hover,
+.content-fragment-variations li span.master-variation:hover {
+  color: #4178cd;
+  cursor: pointer;
+}
+.content-fragment-variations li coral-select {
+  width: 100%;
+}
+.variations-listing .coral-Form-field {
+  border-bottom: 1px solid #e6e6e6;
+}
+#createVariation coral-select[name='property:contentSizeUnit'] {
+  margin-left: 10px;
+  width: 130px;
+}

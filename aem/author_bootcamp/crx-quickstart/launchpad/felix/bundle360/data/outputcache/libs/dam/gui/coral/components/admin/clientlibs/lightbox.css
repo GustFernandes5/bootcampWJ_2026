@@ -1,0 +1,101 @@
+.outerDiv {
+    width:150px;
+    height:150px;
+    position: relative;
+    background-color: white
+}
+.dummyDiv {
+    width:102.5px;
+    height:90px;
+    position:relative;
+    z-index:110;
+}
+.dummyDivImage {
+    position:absolute;
+    margin-top:36px;
+    margin-left:25px;
+    opacity: 0.5;
+}
+
+.lightbox-select {
+    margin-left: 0px;
+    margin-right: 0px;
+    background-color: #DADADA;
+    line-height: 46px;
+}
+
+.lightbox-select-left {
+    width: 49.97%;
+    background-color: #EEEEEE;
+    display: inline-block;
+    color: #919191;
+}
+
+.lightbox-select-right {
+    width: 49.97%;
+    background-color: #EEEEEE;
+    display: inline-block;
+    color: #919191;
+}
+
+.lightbox-select-center {
+    display: inline-block;
+    width: 0.06%;
+}
+
+.lightbox-select-left-text {
+    padding-left: 10px;
+    vertical-align: super;
+}
+.lightbox-select-right-text {
+    padding-left: 10px;
+    vertical-align: super;
+}
+
+.lightbox-select-left .coral-Icon {
+    margin-left: 40%;
+    vertical-align: top;
+}
+.lightbox-select-right .coral-Icon {
+    margin-left: 45%;
+    vertical-align: top;
+}
+
+.selectCount {
+    margin-left: 15px;
+    padding: 3px 8px;
+    border: 1px solid;
+    border-radius: 5px;
+    vertical-align: top;
+}
+
+.lightbox-num-dummy {
+    position: absolute;
+    z-index: 150;
+    background-color: #147DDA;
+    color: white;
+    top : -8px;
+    right: 7.5px;
+    left: 80px;
+    text-align: center;
+}
+
+#cq-assets-lightbox-dropzone {
+    background-color: #DDDDDD;
+    color : #A9A9A9;
+    border-radius: 2px;
+}
+
+#addtolightbox-success-alert {
+    margin-left: 40%;
+    z-index: 100001;
+}
+
+.outerDummy.stack {
+    margin-bottom: 1.4375rem;
+    width: -webkit-calc(100% - 0.9375rem);
+    width: -moz-calc(100% - 0.9375rem);
+    width: -o-calc(100% - 0.9375rem);
+    background: #ffffff;
+    float: left;
+}

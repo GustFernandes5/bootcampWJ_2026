@@ -1,0 +1,21 @@
+#aem-assets-metadataeditor-formid .coral-Form-field.cq-msm-lockable-field {
+  width: calc(100% - 1.5rem);
+}
+#aem-assets-metadataeditor-formid .cq-msm-property-toggle-inheritance coral-icon {
+  margin-left: 0;
+}
+#aem-assets-metadataeditor-formid .coral-Form-field.coral3-Multifield.cq-msm-lockable-field {
+  min-width: 10rem;
+}
+.aem-assets-metadata-form-tab.aem-assets-msm-metadata-tab .aem-assets-metadata-form-column.column-1 {
+  width: 55%;
+  min-width: 26rem;
+}
+.rating {
+  position: relative;
+}
+.rating .cq-msm-property-toggle-inheritance {
+  position: absolute;
+  top: 1.75rem;
+  right: 0;
+}

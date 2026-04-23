@@ -1,0 +1,5 @@
+#Index metadata
+#Mon Apr 20 03:35:06 BRT 2026
+creationTime=1776666906175
+indexPath=/oak\:index/pathReference
+metaFormatVersion=1

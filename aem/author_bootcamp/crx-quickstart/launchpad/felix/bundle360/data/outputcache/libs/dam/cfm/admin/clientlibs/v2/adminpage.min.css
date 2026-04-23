@@ -1,0 +1,23 @@
+.content-fragment-sidebar .coral-TabView{margin-top:10px}
+.content-fragment-sidebar .coral-TabView .coral-Tab{text-decoration:none;text-transform:uppercase;font-size:13px;font-weight:400}
+.content-fragment-sidebar .coral-TabView .coral-Tab:first-child{margin-left:10px}
+.content-fragment-sidebar .coral-TabView .coral-Tab:last-child{margin-right:10px}
+.content-fragment-sidebar .coral-TabView .coral-TabList{border-bottom:1px solid #e6e6e6}
+.content-fragment-sidebar .coral-PanelStack{padding:0}
+.content-fragment-sidebar .coral-PanelStack .defaultcont{padding:0 20px}
+.content-fragment-sidebar .coral-PanelStack .coral-Form-field,.content-fragment-sidebar .coral-PanelStack .coral-Button{width:100%}
+.content-fragment-sidebar .coral-PanelStack coral-select{width:100%}
+.content-fragment-sidebar .coral-FixedColumn-column:first-child{margin:0}
+.content-fragment-sidebar .scrollable{margin-top:0;margin-bottom:0;-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box;overflow-y:auto}
+.cfm-formrow{display:table;width:100%}
+.cfm-formrow .cfm-formrow-items{display:table-row}
+.cfm-formrow .cfm-formrow-item{display:table-cell;vertical-align:top}
+.cfm-formrow coral-numberinput.coral-Form-field.coral-InputGroup{width:130px}
+.cfm-asset-picker{width:80%;margin-left:-40%;height:80%;margin-top:-40%;box-sizing:content-box}
+.cfm-asset-picker>iframe{width:100%;height:100%;border:1px solid #888}
+.cfm-hidden{display:none}
+.button-apply.editor-GlobalBar-item[disabled]{display:inline-block}
+.editor-panel-header .title.cfm-editor-title{line-height:1.3;display:block}
+.editor-panel-header .title.cfm-editor-title .cfm-editor-title-model{font-weight:normal}
+.content-fragment-fullscreen-mask{width:100%;height:100%;background-color:rgba(0,0,0,0.3)}
+.content-fragment-fullscreen-mask coral-wait{position:absolute;top:50%;left:50%}

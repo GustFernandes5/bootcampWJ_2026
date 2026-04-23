@@ -1,0 +1,95 @@
+/*
+ * ADOBE CONFIDENTIAL
+ *
+ * Copyright 2013 Adobe Systems Incorporated
+ * All Rights Reserved.
+ *
+ * NOTICE:  All information contained herein is, and remains
+ * the property of Adobe Systems Incorporated and its suppliers,
+ * if any.  The intellectual and technical concepts contained
+ * herein are proprietary to Adobe Systems Incorporated and its
+ * suppliers and may be covered by U.S. and Foreign Patents,
+ * patents in process, and are protected by trade secret or copyright law.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from Adobe Systems Incorporated.
+ */
+.cq-dialog-header-action {
+  padding: 0 0.9375rem;
+  line-height: 3.125rem;
+}
+.cq-Dialog[fullscreen] .cq-dialog-header-action {
+  line-height: 4.125rem;
+}
+coral-dialog.cq-compat-dialog .cq-dialog-header .cq-dialog-actions {
+  position: absolute;
+  top: 0;
+  right: 0.9375rem;
+}
+coral-dialog.cq-Dialog[backdrop=none][fullscreen] {
+  pointer-events: auto;
+}
+.cq-dialog-floating .cq-dialog-content {
+  width: 35rem;
+  height: 30rem;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+.cq-dialog-backdrop {
+  z-index: 920;
+  display: block;
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.3);
+  -webkit-transition: opacity 0.35s;
+  -moz-transition: opacity 0.35s;
+  -o-transition: opacity 0.35s;
+  -ms-transition: opacity 0.35s;
+  transition: opacity 0.35s;
+  opacity: 0;
+  -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
+  filter: alpha(opacity=0);
+}
+.cq-dialog-backdrop.is-open {
+  opacity: 1;
+  -ms-filter: none;
+  filter: none;
+}
+#SidePanel.cq-dialog-is-open {
+  z-index: 940;
+}
+
+/*
+ * ADOBE CONFIDENTIAL
+ *
+ * Copyright 2013 Adobe Systems Incorporated
+ * All Rights Reserved.
+ *
+ * NOTICE:  All information contained herein is, and remains
+ * the property of Adobe Systems Incorporated and its suppliers,
+ * if any.  The intellectual and technical concepts contained
+ * herein are proprietary to Adobe Systems Incorporated and its
+ * suppliers and may be covered by U.S. and Foreign Patents,
+ * patents in process, and are protected by trade secret or copyright law.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from Adobe Systems Incorporated.
+ */
+
+/**
+ * Hide cq-fileuploadfield's thumbnail, since pagethumbnail is providing its own
+ */
+.cq-dialog .cq-wcm-pagethumbnail .cq-FileUpload-thumbnail {
+    display: none;
+}
+
+.coral-Checkbox-input:checked + .is-disabled.coral-Checkbox-checkmark::before {
+  background-image: none;
+}
+.is-disabled.coral-Checkbox-description {
+  color: #b4b4b4;
+}
+

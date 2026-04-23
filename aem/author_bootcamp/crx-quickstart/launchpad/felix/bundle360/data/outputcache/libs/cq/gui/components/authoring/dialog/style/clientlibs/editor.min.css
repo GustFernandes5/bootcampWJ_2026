@@ -1,0 +1,9 @@
+.cq-AllowedStyles-groupField{float:left;max-width:calc((100% - 10px) / 2);margin-left:10px}
+.cq-AllowedStyles-groupField:first-child{margin-left:0}
+.cq-AllowedStyles-styles{clear:both}
+.cq-AllowedStyles-style{display:flex}
+.cq-AllowedStyles-styleField.coral-Form-field{min-width:90px;margin-left:10px}
+.cq-AllowedStyles-styleField.coral-Form-field:first-child{margin-left:0}
+#coral-Style-group-container label{margin-right:1.3rem}
+#coral-Style-group-container coral-icon{position:absolute}
+._coral-Tooltip-label{max-width:160px;hyphens:auto}

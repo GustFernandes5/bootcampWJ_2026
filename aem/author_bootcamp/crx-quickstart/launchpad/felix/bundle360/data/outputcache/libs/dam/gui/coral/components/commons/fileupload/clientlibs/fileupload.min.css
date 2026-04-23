@@ -1,0 +1,28 @@
+.dam-asset-upload-list-item-progress{width:100%}
+.granite-coral-spectrum .dam-asset-upload-list-item-progress{width:100% !important}
+.granite-coral-spectrum .dam-asset-upload-list-item-progress ._coral-BarLoader-track{width:100% !important}
+.dam-asset-upload-list-item-cancel-icon,.dam-asset-upload-list-item-pause-icon,.dam-asset-upload-list-item-play-icon{float:right;margin-right:.3rem;cursor:pointer}
+.dam-asset-upload-list-dialog-file-icon{float:left;margin-right:.5rem;margin-bottom:.5rem}
+#renameSelected coral-dialog-content{overflow:auto;max-height:200px}
+.granite-coral-spectrum .uploadListDialog ._coral-Dialog{width:90% !important;max-width:35rem}
+.uploadListDialog coral-dialog-content{overflow:auto;max-height:300px;padding-bottom:0}
+.cq-assets-emptycontent-wrapper{padding-left:48%}
+.uploadListDialog coral-dialog-content{min-width:40rem}
+.cq-assets-emptycontent-wrapper a{background-color:inherit}
+.coral-AnchorList-item{cursor:pointer}
+.drag-drop-message{position:fixed;top:50%;width:100%}
+.drag-drop-message h1{font-weight:bolder;font-size:xx-large;color:black}
+.drag-drop-message h1 span{color:blue}
+.uploadListDialog .dam-asset-upload-list-dialog-uploadStatus{float:left}
+.uploadListDialog .dam-asset-upload-list-dialog-fileCount-uploaded{margin-top:.5rem;padding-left:10pt}
+.uploadListDialog .dam-asset-upload-list-dialog-fileCount-failed{float:left;margin-top:.2rem;padding-left:10pt;color:red}
+.uploadListDialog .progress-status-error{background:#f00 !important}
+#dam-asset-upload-rename-input{width:93%}
+.granite-coral-spectrum #dam-asset-upload-rename-input{width:100% !important;float:left}
+.granite-coral-spectrum .dam-asset-upload-file-container{display:flex;margin-top:15px !important}
+.granite-coral-spectrum .dam-asset-upload-file-container ._coral-Button{float:left}
+.textUploadLink{padding:0;min-width:0}
+.textUploadLink coral-anchorbutton-label{display:inline-block;line-height:0;vertical-align:text-top}
+#dam-file-name-textfield-fielderror{position:absolute;top:-50%;left:90%}
+.dam-ChunkFileUpload-input{position:absolute;overflow:hidden;opacity:0}
+.dam-ChunkFileUpload-input.is-unselectable{pointer-events:none}

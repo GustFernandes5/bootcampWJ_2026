@@ -1,0 +1,33 @@
+/*************************************************************************
+ * ADOBE CONFIDENTIAL
+ * ___________________
+ * 
+ *  Copyright 2016 Adobe
+ *  All Rights Reserved.
+ * 
+ * NOTICE:  All information contained herein is, and remains
+ * the property of Adobe and its suppliers, if any. The intellectual
+ * and technical concepts contained herein are proprietary to Adobe
+ * and its suppliers and are protected by all applicable intellectual
+ * property laws, including trade secret and copyright laws.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from Adobe.
+ *************************************************************************/
+#InlineEditingUI .cfm-wrapper {
+  pointer-events: auto;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+#InlineEditingUI .cfm-fragment-editor {
+  position: absolute;
+  border: 2px dashed #4178cd;
+}
+#InlineEditingUI .cfm-image-placeholder {
+  position: absolute;
+}
+#InlineEditingUI .cfm-image-placeholder:hover,
+#InlineEditingUI .cfm-image-placeholder.is-selected {
+  border: 2px solid #4178cd;
+}

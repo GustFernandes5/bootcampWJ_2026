@@ -1,0 +1,248 @@
+body > .field,
+#form-field-templates .field {
+  -webkit-box-shadow: 0 0.09375rem 0.09375rem rgba(0, 0, 0, 0.25);
+  -moz-box-shadow: 0 0.09375rem 0.09375rem rgba(0, 0, 0, 0.25);
+  box-shadow: 0 0.09375rem 0.09375rem rgba(0, 0, 0, 0.25);
+  background-color: #fbfbfb;
+  margin: 0.5rem 0;
+  max-width: 40.0rem;
+  list-style: none;
+  padding: 0.5rem;
+}
+body > .field :hover,
+#form-field-templates .field :hover {
+  cursor: pointer;
+}
+.formbuilder-wrapper {
+  position: relative;
+  top: 0;
+  left: 0;
+  max-height: 100%;
+  height: 100%;
+}
+.formbuilder-wrapper label.fieldtype {
+  color: #4b4b4b;
+}
+.formbuilder-wrapper label.fieldtype > i {
+  position: relative;
+  top: -2px;
+}
+.formbuilder-wrapper .coral-InputGroup {
+  width: 100%;
+}
+.formbuilder-wrapper #form-field-templates {
+  list-style: none;
+  padding-left: 0;
+  padding-right: 2rem;
+}
+.formbuilder-wrapper .ui-sortable-placeholder {
+  visibility: visible !important;
+  height: 2.5rem;
+  border: 1px #aaaaaa dashed !important;
+  border-color: rgba(0, 35, 65, 0.7);
+  background-color: rgba(66, 134, 207, 0.2);
+  color: white;
+}
+.formbuilder-wrapper input[type=text],
+.formbuilder-wrapper input[type=password],
+.formbuilder-wrapper input[type=email],
+.formbuilder-wrapper input[type=url],
+.formbuilder-wrapper input[type=tel],
+.formbuilder-wrapper input[type=number],
+.formbuilder-wrapper textarea {
+  width: 100%;
+}
+.formbuilder-wrapper input[type=number] {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  border-radius: 0;
+  font-size: 0.8125rem;
+  font-family: AdobeClean;
+  padding: 0.25rem 0.5rem;
+  margin: 0;
+  border: 0.0625rem solid #bbbbbb;
+  background-color: #ffffff;
+}
+.formbuilder-wrapper input[type=number]:focus {
+  -webkit-box-shadow: 0 0 0.375rem #377eaf;
+  -moz-box-shadow: 0 0 0.375rem #377eaf;
+  box-shadow: 0 0 0.375rem #377eaf;
+  border: 0.0625rem solid #6a8bc4;
+  outline: none;
+}
+.formbuilder-wrapper #form-builder-view {
+  position: relative;
+  margin-right: 20rem;
+  overflow-y: auto;
+  height: 100%;
+  padding: 0rem 0rem 0rem 0rem !important;
+}
+.formbuilder-wrapper #form-builder-view .formbuilder-panel-content {
+  border: none;
+  background-color: #fbfbfb;
+  position: relative;
+  padding: .9375rem;
+  height: 100%;
+}
+.formbuilder-wrapper #form-builder-view .panel {
+  overflow: hidden;
+  overflow-y: auto;
+  padding: 1rem;
+  margin: 0.75rem 0 0 0;
+  background: #fbfbfb;
+  border: 0.0625rem solid #bbbbbb;
+  -webkit-box-shadow: 0 0 0.5rem rgba(0, 0, 0, 0.1);
+  -moz-box-shadow: 0 0 0.5rem rgba(0, 0, 0, 0.1);
+  box-shadow: 0 0 0.5rem rgba(0, 0, 0, 0.1);
+}
+.formbuilder-wrapper #form-builder-view .column {
+  float: left;
+  margin: 0;
+  width: 100%;
+  min-height: 10rem;
+  /*border: 1px dotted #bfbfbf;*/
+}
+.formbuilder-wrapper #form-builder-view .column > ol > li {
+  min-height: 6rem;
+  height: 100%;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+.formbuilder-wrapper #form-builder-view input[type=text],
+.formbuilder-wrapper #form-builder-view input[type=password],
+.formbuilder-wrapper #form-builder-view input[type=email],
+.formbuilder-wrapper #form-builder-view input[type=url],
+.formbuilder-wrapper #form-builder-view input[type=tel],
+.formbuilder-wrapper #form-builder-view input[type=number],
+.formbuilder-wrapper #form-builder-view button,
+.formbuilder-wrapper #form-builder-view textarea {
+  pointer-events: none;
+}
+.formbuilder-wrapper #form-builder-view #form-fields {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  min-height: 10.0rem;
+}
+.formbuilder-wrapper #form-builder-view #form-fields label {
+  display: inherit;
+}
+.formbuilder-wrapper #form-builder-view #form-fields .formbuilder-content-form {
+  display: block;
+}
+.formbuilder-wrapper #form-builder-view #form-fields .formbuilder-content-form .fieldtype {
+  float: right;
+  color: #6487c3;
+}
+.formbuilder-wrapper #form-builder-view #form-fields .formbuilder-content-form .fieldtype i {
+  vertical-align: middle;
+  font-size: .5rem;
+  padding: 0.375rem;
+}
+.formbuilder-wrapper #form-builder-view #form-fields .ui-selecting,
+.formbuilder-wrapper #form-builder-view #form-fields .ui-selected,
+.formbuilder-wrapper #form-builder-view #form-fields .selected-field {
+  color: #4b4b4b;
+  background-image: -webkit-linear-gradient(-45deg, transparent, transparent 48%, #cfcfcf 48%, #cfcfcf 52%, transparent 52%, transparent);
+  background-image: -moz-linear-gradient(-45deg, transparent, transparent 48%, #cfcfcf 48%, #cfcfcf 52%, transparent 52%, transparent);
+  background-image: -ms-linear-gradient(-45deg, transparent, transparent 48%, #cfcfcf 48%, #cfcfcf 52%, transparent 52%, transparent);
+  background-image: -o-linear-gradient(-45deg, transparent, transparent 48%, #cfcfcf 48%, #cfcfcf 52%, transparent 52%, transparent);
+  background-image: linear-gradient(-45deg, transparent, transparent 48%, #cfcfcf 48%, #cfcfcf 52%, transparent 52%, transparent);
+  -o-background-size: 0.375rem;
+  -webkit-background-size: 0.375rem 0.375rem;
+  -moz-background-size: 0.375rem 0.375rem;
+  background-size: 0.375rem 0.375rem;
+}
+.formbuilder-wrapper #form-builder-properties {
+  position: relative;
+  position: -webkit-sticky;
+  position: sticky;
+  background-color: #e6e6e6;
+}
+.formbuilder-wrapper #form-builder-properties coral-tabview {
+  margin-left: 1rem;
+}
+.formbuilder-wrapper #form-builder-properties #field-edit {
+  margin: 1rem;
+}
+.formbuilder-wrapper #form-builder-properties .delete-field-button {
+  display: block;
+  line-height: 5rem;
+  background: #ffffff;
+  border-radius: 50%;
+  height: 5rem;
+  width: 5rem;
+  margin: 1rem auto;
+  font-size: 2.75rem;
+  text-align: center;
+  cursor: pointer;
+}
+.formbuilder-wrapper #form-builder-properties .delete-field-button:before {
+  color: #cbcbcb;
+}
+.formbuilder-wrapper #form-builder-properties .delete-field-button:hover:before {
+  color: #a8a8a8;
+}
+.formbuilder-wrapper .coral-Form-fieldlabel + .coral-DatePicker {
+  padding-top: 12px;
+}
+.formbuilder-wrapper .coral-Form-fieldlabel + .coral-Select {
+  padding-top: 12px;
+}
+.formbuilder-wrapper .formbuilder-content-form input:not([type="checkbox"]),
+.formbuilder-wrapper .formbuilder-content-form .dropdown,
+.formbuilder-wrapper .formbuilder-content-form .dropdown-container,
+.formbuilder-wrapper .formbuilder-content-form span:first-child {
+  display: block;
+  font-size: 1rem;
+}
+.formbuilder-wrapper .section-header h3 {
+  margin-top: 2rem;
+}
+.formbuilder-template-title > coral-icon:before {
+  color: #ffffff;
+  opacity: 1;
+}
+.formbuilder-template-title > coral-icon {
+  vertical-align: middle;
+  background: #c0c0c0;
+  font-size: 1.5rem;
+  padding: 0.5rem 0.625rem 0.5rem 0.625rem;
+}
+.formbuilder-template-title > span {
+  margin-left: 1rem;
+}
+.form-properties input[type=text],
+.form-properties textarea {
+  width: 100%;
+}
+form.vertical label.fieldlabel,
+form.aligned label.fieldlabel {
+  color: #4b4b4b;
+}
+.formbuilder-tab-anchor .button {
+  vertical-align: middle;
+  padding-left: 0.15rem;
+}
+[data-fieldtype=checkbox] .formbuilder-content-form .coral-Form-fieldwrapper,
+[data-fieldtype=checkbox] .formbuilder-content-form .foundation-field-edit {
+  top: 0.75rem;
+  font-weight: 700;
+  line-height: 2.375rem;
+}
+[data-fieldtype=checkbox] .coral-Checkbox-description {
+  font-size: 0.975rem;
+}
+fieldset {
+  border: none;
+}
+@media (min-width: 1081px) {
+  .cfm-number-unit-pair {
+    display: flex;
+  }
+  .cfm-number-unit-pair .cfm-unit-fieldwrapper {
+    width: 40%;
+    margin-left: auto;
+  }
+}

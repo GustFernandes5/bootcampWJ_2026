@@ -1,0 +1,13 @@
+name: magento
+type: php:8.4
+build:
+  flavor: none
+relationships:
+  database: "mysql:mysql"
+  redis: "redis:redis"
+  opensearch: "opensearch:opensearch"
+mounts:
+  "var": "shared:files/var"
+  "app/etc": "shared:files/app/etc"
+  "pub/media": "shared:files/pub/media"
+  "pub/static": "shared:files/pub/static"

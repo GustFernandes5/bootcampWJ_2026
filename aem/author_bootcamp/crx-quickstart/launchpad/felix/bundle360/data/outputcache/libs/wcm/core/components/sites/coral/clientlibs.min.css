@@ -1,0 +1,19 @@
+.msm-rollout-dialog .msm-rollout-dialog-title{line-height:3.125rem}
+coral-dialog.msm-rollout-dialog coral-dialog-content{padding-bottom:0 !important}
+.msm-rollout-dialog ~ coral-alert{z-index:10020}
+.live-copy-list .card-page .label .live-copy-list-table-headercell{height:2.3125rem}
+.live-copy-list .live-copy-list-table-headercell[sortable] :first-child:after{padding-left:0;right:10%}
+.live-copy-list div[coral-table-scroll]{max-height:504px}
+.live-copy-list .live-copy-list-items{overflow:auto;margin-bottom:12px;border:1px solid #f2f2f2;border-top:0}
+.live-copy-list .card-page .main>p.full-info{margin-top:.4375rem;text-transform:none;width:100%}
+.live-copy-list .card-page .main>.full-info>.title{font-weight:bold;color:#333;font-size:.75rem}
+.live-copy-list .card-page .info.all>.modified>.date{font-weight:bold;color:#333;font-size:.75rem}
+.live-copy-list .card-page .last-rollout>.rollout>.date{font-weight:bold;color:#333;font-size:.75rem}
+.live-copy-list .card-page .main>.full-info>.path{font-size:.75rem}
+.live-copy-list .card-page.grid-1 .label>.select-option{margin-top:0}
+.live-copy-list .card-page .label>.select-option>label{font-size:.75rem;line-height:1.125rem}
+.live-copy-list .card-page.grid-1>tr{padding-left:2.375rem}
+.info-details>.fixedcolumn:first-of-type{text-transform:uppercase}
+.info-details>.fixedcolumn:last-of-type{text-align:right}
+.live-copy-list .card-page .status coral-icon{margin-top:.8rem;color:#333}
+.coral-FixedColumn-column.msm-rollout-deep-container{text-align:left;display:block}

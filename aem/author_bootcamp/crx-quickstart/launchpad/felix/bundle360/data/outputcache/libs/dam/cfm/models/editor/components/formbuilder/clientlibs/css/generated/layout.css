@@ -1,0 +1,22 @@
+.formbuilder-wrapper #form-builder-properties {
+  float: right;
+  overflow-y: visible;
+  height: 100%;
+}
+.formbuilder-wrapper #form-builder-view {
+  margin-right: 20rem;
+}
+.formbuilder-wrapper #form-builder-view .tabs {
+  float: left;
+  width: 100%;
+}
+.formbuilder-wrapper.column-1-layout #form-builder-properties {
+  width: 20%;
+}
+.formbuilder-wrapper.column-1-layout #form-builder-view {
+  width: 75%;
+}
+.formbuilder-wrapper.column-1-layout #form-builder-view .formbuilder-panel-content .column {
+  width: 100%;
+  padding: 0 1%;
+}

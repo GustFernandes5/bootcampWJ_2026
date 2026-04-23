@@ -1,0 +1,12 @@
+#downloadasset .userlist {
+	display:  none;
+	padding-bottom: 0.625rem;
+}
+
+#downloadasset .emaillist-Autocomplete {
+    width: 100%
+}
+
+#downloadasset-processed {
+    z-index: 10010;
+}

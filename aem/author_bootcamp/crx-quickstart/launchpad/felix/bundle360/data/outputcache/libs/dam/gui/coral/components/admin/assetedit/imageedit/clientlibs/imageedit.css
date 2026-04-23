@@ -1,0 +1,10 @@
+.aem-assets-image-edit-canvas img{
+    margin: 0 auto;
+    display: block;
+}
+
+/** overriding the timeline(.cq-common-admin-timeline-toolbar)
+z-index in full screen image editor **/
+.imageeditor-container[data-mode=fullscreen] {
+	z-index: 250;
+}

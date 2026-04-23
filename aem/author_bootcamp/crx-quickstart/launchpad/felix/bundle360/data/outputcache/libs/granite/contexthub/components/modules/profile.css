@@ -1,0 +1,37 @@
+/*
+ * ADOBE CONFIDENTIAL
+ * __________________
+ *
+ *  Copyright 2014 Adobe Systems Incorporated
+ *  All Rights Reserved.
+ *
+ * NOTICE:  All information contained herein is, and remains
+ * the property of Adobe Systems Incorporated and its suppliers,
+ * if any.  The intellectual and technical concepts contained
+ * herein are proprietary to Adobe Systems Incorporated and its
+ * suppliers and are protected by trade secret or copyright law.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from Adobe Systems Incorporated.
+ */
+/* globals */
+/* variables */
+.contexthub-popover-granite-profile.mode-module-editing {
+  width: 24.375rem !important;
+  max-width: 24.375rem;
+}
+.contexthub-popover-granite-profile.mode-module-editing span {
+  max-width: 7.5rem;
+}
+.contexthub-popover-granite-profile.mode-module-editing input.property-edit {
+  width: 12.5rem !important;
+}
+.browser-msie .contexthub-popover-granite-profile .coral-Popover-content {
+  width: 24.375rem;
+}
+.browser-msie .contexthub-popover-granite-profile span {
+  position: absolute;
+  width: 9.375rem;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}

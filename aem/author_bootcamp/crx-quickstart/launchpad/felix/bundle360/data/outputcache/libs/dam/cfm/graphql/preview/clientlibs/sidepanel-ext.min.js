@@ -1,0 +1,1 @@
+(function(c,b){var a=b.Sidepanel;a.addMapping("sidepanel-tab-preview",function(d){a.navigateTo("/mnt/overlay/dam/cfm/graphql/preview/content/preview.html",!0)})})($,window.Dam.CFM);

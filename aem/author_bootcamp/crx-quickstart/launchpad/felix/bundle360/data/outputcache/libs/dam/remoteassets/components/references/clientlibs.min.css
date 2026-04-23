@@ -1,0 +1,7 @@
+.aem-assets-metadata-form-column.column-1{width:70%}
+.aem-assets-metadata-form-tab .aem-assets-metadata-form-column .local-references-cf-icon{margin-right:7px}
+#local-references-container{margin-bottom:2rem}
+.asset-references-list{max-height:20rem;overflow-y:auto}
+.localsite-ref-count{float:right}
+.localsite-ref-count[reference-count="-1"]{display:none}
+.ref-search-failed{width:100%;padding-top:50px;padding-bottom:50px}

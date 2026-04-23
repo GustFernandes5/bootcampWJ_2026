@@ -1,0 +1,11 @@
+.cq-Editable-dom--container,.cq-Editable-dom--container.aem-GridColumn{padding-top:1.25rem;padding-bottom:1.25rem}
+.cq-placeholder,.new{height:2.875rem}
+.new{margin:1.25rem 0 1.5625rem 0}
+.cq-placeholder.cq-marker-start{margin:.625rem 0 .3125rem 0}
+.cq-placeholder.cq-marker-end{margin:.3125rem 0 .625rem 0}
+.parsys>.cq-placeholder.cq-marker-start{margin:0}
+.cq-under-inlineeditor-selector{min-height:11.25rem;margin:.9375rem 0}
+form div.section{padding-bottom:0}
+img.cq-placeholder{width:100%}
+.aem-AuthorLayer-Preview .colctrl-start,.aem-AuthorLayer-Preview .cq-placeholder,.aem-AuthorLayer-Preview .new{display:none}
+.aem-AuthorLayer-Preview .cq-Editable-dom--container,.aem-AuthorLayer-Preview .cq-Editable-dom--container.aem-GridColumn{padding-top:0;padding-bottom:0}

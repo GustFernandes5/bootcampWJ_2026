@@ -1,0 +1,19 @@
+.cq-AspectRatio coral-multifield-item > button {
+  margin: 0 0 .375rem;
+  top: initial;
+  bottom: 0;
+}
+.cq-AspectRatio-field {
+  display: table;
+}
+.cq-AspectRatio-field .coral-Form-fieldwrapper {
+  display: table-cell;
+}
+.cq-AspectRatio-field .coral-Form-fieldwrapper:nth-child(1) {
+  width: 100%;
+  padding-right: 10px;
+}
+.cq-AspectRatio-field .coral-Form-fieldwrapper:nth-child(2) {
+  max-width: 12rem;
+  width: 100%;
+}

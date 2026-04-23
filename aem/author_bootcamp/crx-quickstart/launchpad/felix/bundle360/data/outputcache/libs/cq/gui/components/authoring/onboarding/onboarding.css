@@ -1,0 +1,83 @@
+/*
+  ADOBE CONFIDENTIAL
+
+  Copyright 2016 Adobe Systems Incorporated
+  All Rights Reserved.
+
+  NOTICE:  All information contained herein is, and remains
+  the property of Adobe Systems Incorporated and its suppliers,
+  if any.  The intellectual and technical concepts contained
+  herein are proprietary to Adobe Systems Incorporated and its
+  suppliers and may be covered by U.S. and Foreign Patents,
+  patents in process, and are protected by trade secret or copyright law.
+  Dissemination of this information or reproduction of this material
+  is strictly forbidden unless prior written permission is obtained
+  from Adobe Systems Incorporated.
+*/
+/**
+ * Blocked by @GRANITE-15467: Editor should reuse the granite component and add only editor specific styles.
+ */
+/*! onboarding.less */
+.granite-shell-onboarding {
+  width: 100%;
+  height: 100%;
+}
+.granite-shell-onboarding .granite-shell-onboarding-popover {
+  box-sizing: border-box;
+  padding: 20px;
+  background-color: white;
+  border-radius: 3px;
+  max-width: 380px;
+  -webkit-box-shadow: 0px 2px 15px 1px rgba(0, 0, 0, 0.1);
+  -moz-box-shadow: 0px 2px 15px 1px rgba(0, 0, 0, 0.1);
+  box-shadow: 0px 2px 15px 1px rgba(0, 0, 0, 0.1);
+}
+.granite-shell-onboarding .granite-shell-onboarding-popover coral-steplist {
+  display: inline-block;
+}
+.granite-shell-onboarding .granite-shell-onboarding-popover p {
+  font-size: 15px;
+  line-height: 1.3;
+}
+.granite-shell-onboarding .granite-shell-onboarding-popover .editor-Onboarding-subTitle {
+  font-size: 1rem;
+}
+.granite-shell-onboarding .granite-shell-onboarding-popover .u-bold {
+  font-weight: bold;
+}
+.granite-shell-onboarding .granite-shell-onboarding-popover .editor-Onboarding-icon {
+  margin-right: 5px;
+  margin-left: 5px;
+  vertical-align: middle;
+}
+.granite-shell-onboarding .granite-shell-onboarding-popover .granite-shell-onboarding-skipbutton {
+  text-decoration: underline;
+  font-size: 14px;
+}
+.granite-shell-onboarding .granite-shell-onboarding-popover .granite-shell-onboarding-controls {
+  float: right;
+}
+.granite-shell-onboarding .granite-shell-onboarding-popover .granite-shell-onboarding-checkbox {
+  display: block;
+  color: #6f6f6f;
+}
+.granite-shell-onboarding-highlight {
+  z-index: 0;
+  -webkit-transition: all .5s;
+  transition: all .5s;
+  border: 2px solid #fafafa;
+  -webkit-box-shadow: 0 0 0 1000rem rgba(0, 0, 0, 0.3);
+  box-shadow: 0 0 0 1000rem rgba(0, 0, 0, 0.3);
+  min-height: 38px;
+  box-sizing: border-box;
+}
+.granite-shell-onboarding-highlight.is-hidden {
+  border-color: rgba(0, 0, 0, 0.7);
+  width: 0;
+  height: 0;
+  max-height: 0;
+  max-width: 0;
+  min-height: 0;
+  -webkit-transition: none;
+  transition: none;
+}

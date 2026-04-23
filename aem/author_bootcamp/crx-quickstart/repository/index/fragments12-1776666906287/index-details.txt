@@ -1,0 +1,5 @@
+#Index metadata
+#Mon Apr 20 03:35:07 BRT 2026
+creationTime=1776666907722
+indexPath=/oak\:index/fragments-12
+metaFormatVersion=1

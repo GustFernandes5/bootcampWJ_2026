@@ -1,0 +1,6 @@
+.html-added{background-color:#ccebb8;color:#74973a;text-decoration:none}
+.html-removed{text-decoration:none;color:#b30000;background-color:#fcc}
+.cq-component-changed{border:.25rem solid #b9daff !important}
+.cq-component-moved{border:.25rem solid #b9daff !important}
+.cq-component-added{border:.25rem solid #ccebb8 !important}
+.cq-component-removed{border:.25rem solid #fcc !important}

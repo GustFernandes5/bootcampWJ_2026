@@ -1,0 +1,47 @@
+.aem-assets-metadata-form-column {
+  float: left;
+  display: block;
+  margin: 0% 5% 0% 0%;
+  min-width: 14rem;
+  width: 25%;
+}
+.aem-assets-metadata-form-tab {
+  margin-top: 1.5625rem;
+}
+#aem-assets-metadataeditor-border {
+  border-right: 1px solid #d2d2d2;
+  display: block;
+  float: left;
+  position: relative;
+}
+.column-1 {
+  margin-right: 10%;
+  width: 30%;
+}
+.column-2 {
+  margin-right: 10%;
+  width: 30%;
+}
+.column-3 {
+  margin-right: 5%;
+  width: 25%;
+}
+.column-4 {
+  margin-right: 2%;
+  width: 21%;
+}
+.column-5 {
+  margin-right: 1%;
+  width: 18%;
+}
+.cq-dam-asset-metadata-productInfo div[data-listorder='0'] {
+  width: 0;
+  min-width: 0;
+}
+.cq-dam-asset-metadata-productInfo div[data-listorder='1'] {
+  width: 100%;
+}
+.cq-dam-asset-metadata-productInfo div[data-listorder='2'] {
+  width: 0;
+  min-width: 0;
+}

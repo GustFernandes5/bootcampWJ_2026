@@ -1,0 +1,14 @@
+.cq-AllowedComponents coral-checkbox{margin-left:0 !important}
+.cq-AllowedComponents coral-tag{padding-left:.313rem;padding-right:.313rem}
+.cq-AllowedComponents .cq-AllowedComponents-componentContent{display:inline}
+.cq-AllowedComponents .cq-AllowedComponents-componentGroup coral-checkbox{margin-right:.5rem}
+.cq-AllowedComponents .cq-AllowedComponents-group coral-tag{min-width:1.5rem;text-align:center;margin-top:.625rem}
+.cq-AllowedComponents .cq-AllowedComponents-component coral-checkbox label{margin-left:0}
+.cq-AllowedComponents .cq-AllowedComponents-component .cq-AllowedComponents-componentContent{display:inline-table}
+.cq-AllowedComponents .cq-AllowedComponents-component .cq-AllowedComponents-componentContent .cq-AllowedComponents-componentIcon{display:table-cell;width:3.125rem;text-align:center}
+.cq-AllowedComponents .cq-AllowedComponents-component .cq-AllowedComponents-componentContent .cq-AllowedComponents-componentIcon img{max-width:1.25rem;max-height:1.25rem}
+.cq-AllowedComponents .cq-AllowedComponents-component .cq-AllowedComponents-componentContent .cq-AllowedComponents-componentTitle{display:table-cell;vertical-align:middle}
+.cq-AllowedComponents .cq-AllowedComponents-component .cq-AllowedComponents-componentContent .cq-AllowedComponents-componentTitle .cq-AllowedComponents-componentResourceType{opacity:.5;margin-left:.313rem}
+.cq-AllowedComponents-filter{width:100%}
+@-moz-document url-prefix(){.cq-AllowedComponents-componentGroup coral-accordion-item-label{white-space:normal}
+}

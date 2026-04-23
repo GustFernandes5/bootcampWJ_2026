@@ -1,0 +1,5 @@
+/* side panel should stick to the top of the screen, otherwise it can float in some conditions (see CQ-69582) */
+#SidePanel {
+  position: absolute !important;
+  top: 0 !important;
+}

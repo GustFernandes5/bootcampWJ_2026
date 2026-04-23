@@ -1,0 +1,136 @@
+{{ 'bootcamp-products.css' | asset_url | stylesheet_tag }}
+
+<div class="bootcamp-products" style="padding: {{ section.settings.padding }}px 0;">
+  <div class="page-width">
+    {% if section.settings.title != blank %}
+      <h2 class="bootcamp-products__title">{{ section.settings.title }}</h2>
+    {% endif %}
+
+    {% if section.settings.description != blank %}
+      <p class="bootcamp-products__description">{{ section.settings.description }}</p>
+    {% endif %}
+
+    {% if section.settings.collection != blank %}
+      <div class="bootcamp-products__grid">
+        {% for product in section.settings.collection.products limit: section.settings.max_products %}
+          <div class="bootcamp-products__card">
+            {%- comment -%} Badge de destaque via metafield {%- endcomment -%}
+            {% if product.metafields.custom.highlight_badge != blank %}
+              <span class="bootcamp-products__badge">
+                {{ product.metafields.custom.highlight_badge }}
+              </span>
+            {% endif %}
+
+            {%- comment -%} Badge de desconto {%- endcomment -%}
+            {% if product.compare_at_price > product.price %}
+              {% assign discount = product.compare_at_price | minus: product.price | times: 100.0 | divided_by: product.compare_at_price | round %}
+              <span class="bootcamp-products__discount">-{{ discount }}%</span>
+            {% endif %}
+
+            <a href="{{ product.url }}">
+              {% if product.featured_image %}
+                <img
+                  src="{{ product.featured_image | image_url: width: 400 }}"
+                  alt="{{ product.featured_image.alt | escape }}"
+                  width="400"
+                  height="400"
+                  loading="lazy"
+                >
+              {% else %}
+                {{ 'product-1' | placeholder_svg_tag: 'bootcamp-products__placeholder' }}
+              {% endif %}
+            </a>
+
+            <div class="bootcamp-products__info">
+              <h3 class="bootcamp-products__name">
+                <a href="{{ product.url }}">{{ product.title }}</a>
+              </h3>
+
+              <div class="bootcamp-products__price">
+                {% if product.compare_at_price > product.price %}
+                  <span class="bootcamp-products__price--compare">
+                    {{ product.compare_at_price | money }}
+                  </span>
+                {% endif %}
+                <span class="bootcamp-products__price--current">
+                  {{ product.price | money }}
+                </span>
+              </div>
+
+              {%- comment -%} Stack tecnológico via metafield {%- endcomment -%}
+              {% if product.metafields.custom.tech_stack != blank %}
+                <span class="bootcamp-products__tech">
+                  {{ product.metafields.custom.tech_stack }}
+                </span>
+              {% endif %}
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+
+      {%- comment -%} Lógica de desconto progressivo {%- endcomment -%}
+      {% assign product_count = section.settings.collection.products_count %}
+      {% if product_count >= 2 %}
+        <div class="bootcamp-products__promo">
+          {% if product_count >= 3 %}
+            <p>Compre 3+ itens desta coleção e ganhe <strong>15% de desconto</strong>!</p>
+          {% else %}
+            <p>Compre 2 itens desta coleção e ganhe <strong>10% de desconto</strong>!</p>
+          {% endif %}
+        </div>
+      {% endif %}
+    {% else %}
+      <p>Selecione uma coleção no editor do tema.</p>
+    {% endif %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Bootcamp Products",
+  "tag": "section",
+  "class": "bootcamp-products-section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Titulo da seção",
+      "default": "Produtos Bootcamp 2026"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Descrição",
+      "default": "<p>Os melhores produtos para desenvolvedores</p>"
+    },
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Coleção"
+    },
+    {
+      "type": "range",
+      "id": "max_products",
+      "label": "Máximo de produtos",
+      "min": 2,
+      "max": 12,
+      "step": 1,
+      "default": 5
+    },
+    {
+      "type": "range",
+      "id": "padding",
+      "label": "Espaçamento vertical (px)",
+      "min": 20,
+      "max": 100,
+      "step": 10,
+      "default": 40
+    }
+  ],
+  "presets": [
+    {
+      "name": "Bootcamp Products"
+    }
+  ]
+}
+{% endschema %}

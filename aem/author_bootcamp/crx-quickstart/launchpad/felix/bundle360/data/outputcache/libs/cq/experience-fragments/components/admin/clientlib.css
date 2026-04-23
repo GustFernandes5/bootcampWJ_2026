@@ -1,0 +1,32 @@
+.xf-console-list-view .column-status coral-icon[icon="checkCircle"].synchronized,
+#granite-omnisearch-result .column-status coral-icon[icon="checkCircle"].synchronized {
+  color: #8cc35f;
+}
+.xf-console-list-view .column-status coral-icon[icon="checkCircle"].out-of-sync,
+#granite-omnisearch-result .column-status coral-icon[icon="checkCircle"].out-of-sync {
+  color: #fad269;
+}
+.target-export-green {
+  color: #8cc35f;
+}
+.target-export-red {
+  color: #fa7369;
+}
+.target-export-row-status {
+  width: 55px;
+  height: 20px;
+  text-align: right;
+}
+.target-export-row-name {
+  max-width: 400px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.target-export-container {
+  max-height: 250px;
+  overflow: auto;
+}
+.target-export-container table {
+  width: 100%;
+}

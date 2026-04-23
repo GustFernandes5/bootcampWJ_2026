@@ -1,0 +1,8 @@
+.cq-AspectRatio coral-multifield-item>button{margin:0 0 .375rem;top:initial;bottom:0}
+.cq-AspectRatio-field{display:table}
+.cq-AspectRatio-field .coral-Form-fieldwrapper{display:table-cell}
+.cq-AspectRatio-field .coral-Form-fieldwrapper:nth-child(1){width:100%;padding-right:10px}
+.cq-AspectRatio-field .coral-Form-fieldwrapper:nth-child(2){max-width:12rem;width:100%}
+.cq-paragraphstyles coral-multifield-item>button,.cq-specialcharacters coral-multifield-item>button,.cq-charactersstyles coral-multifield-item>button{margin:0 0 .375rem;top:initial;bottom:0}
+.cq-paragraphstyles-field .cq-rte-symbol,.cq-specialcharacters-field .cq-rte-symbol{max-width:4rem;float:left;min-width:2rem;margin-right:10px}
+.cq-paragraphstyles-field .cq-rte-symbol-description,.cq-specialcharacters-field .cq-rte-symbol-description{max-width:18rem}

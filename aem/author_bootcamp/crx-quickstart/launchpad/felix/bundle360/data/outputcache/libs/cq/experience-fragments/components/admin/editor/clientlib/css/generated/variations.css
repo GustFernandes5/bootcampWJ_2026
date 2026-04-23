@@ -1,0 +1,62 @@
+.experience-fragment-variations.variations-list {
+  max-height: calc(100vh - 130px);
+}
+.experience-fragment-variations .variation-list-item:first-child {
+  border-top: .0625rem solid #e9e9e9;
+}
+.experience-fragment-variations .variation-list-item coral-columnview-item {
+  cursor: pointer;
+}
+.experience-fragment-variations .variation-list-item .view-icon {
+  opacity: 0.5;
+}
+.experience-fragment-variations .variation-list-item .variation-title {
+  line-height: unset;
+}
+.experience-fragment-variations .variation-list-item.is-active .view-icon {
+  opacity: 1;
+  color: #4178cd;
+}
+.experience-fragment-variations .variation-list-item.is-active .variation-title {
+  color: #4178cd;
+}
+.experience-fragment-variations .variation-list-item .variation-quick-action {
+  visibility: hidden;
+}
+.experience-fragment-variations .variation-list-item.is-active .variation-quick-action {
+  visibility: visible;
+}
+.experience-fragment-variations .variation-list-item.is-master-variation.is-active .variation-quick-action[data-action-id="js-action-delete"] {
+  visibility: hidden;
+}
+.experience-fragment-variations .variation-list-item .adobe-target-status {
+  margin-right: 30px;
+}
+.experience-fragment-variations .variation-list-item .adobe-target-status coral-tag .status-text {
+  margin-bottom: -3px;
+  max-width: 75px;
+  display: inline-block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.experience-fragment-variations .variation-list-item .adobe-target-status coral-tag.synchronized {
+  background-color: #a5d273;
+  border-color: #a5d273;
+}
+.experience-fragment-variations .variation-list-item .adobe-target-status coral-tag.out_of_sync {
+  background-color: #fad269;
+  border-color: #fad269;
+}
+.experience-fragment-variations .variation-list-item .adobe-target-status coral-tag-label {
+  overflow: visible;
+  margin-top: -8px;
+}
+.experience-fragment-variations .variation-list-item .added-badge {
+  margin-right: 2px;
+}
+.experience-fragment-variations.variation-minimal .variation-list-item coral-tag {
+  width: 33px;
+}
+.experience-fragment-variations.variation-minimal .variation-list-item coral-tag .status-text {
+  display: none;
+}

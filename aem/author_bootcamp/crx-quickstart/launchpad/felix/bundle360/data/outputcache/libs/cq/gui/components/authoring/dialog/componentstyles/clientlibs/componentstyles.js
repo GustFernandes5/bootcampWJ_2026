@@ -1,0 +1,1 @@
+$(document).on("foundation-contentloaded",function(e){var $el=$(".cq-dialog .cq-ComponentStyles");$el.find("coral-select").on("change",function(event){var val="";$el.find("coral-select").each(function(){var v=this.value;if(!v)return;if(val.length)val=val+" ";val=val+v});$el.find("input[type\x3dhidden]").first().val(val)})});

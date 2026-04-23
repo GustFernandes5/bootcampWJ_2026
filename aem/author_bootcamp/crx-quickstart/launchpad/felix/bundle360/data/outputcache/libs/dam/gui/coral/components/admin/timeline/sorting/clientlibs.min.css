@@ -1,0 +1,9 @@
+button.cq-common-admin-timeline-sorting-btn{position:relative;text-align:left;display:block;background-color:#d3d3d3;padding:.5rem .5rem .5rem .35em;border-radius:0;height:2.0625rem;line-height:.8125rem}
+button.cq-common-admin-timeline-sorting-btn:hover,button.cq-common-admin-timeline-sorting-btn:active,button.cq-common-admin-timeline-sorting-btn:focus{background-color:#d3d3d3 !important}
+button.cq-common-admin-timeline-sorting-btn[sortable-direction="asc"] .cq-common-admin-timeline-sorting-icon-asc,button.cq-common-admin-timeline-sorting-btn[sortable-direction="asc"]:active .cq-common-admin-timeline-sorting-icon-asc,button.cq-common-admin-timeline-sorting-btn[sortable-direction="asc"]:hover .cq-common-admin-timeline-sorting-icon-asc{color:#323232}
+button.cq-common-admin-timeline-sorting-btn[sortable-direction="desc"] .cq-common-admin-timeline-sorting-icon-desc,button.cq-common-admin-timeline-sorting-btn[sortable-direction="desc"]:active .cq-common-admin-timeline-sorting-icon-desc,button.cq-common-admin-timeline-sorting-btn[sortable-direction="desc"]:hover .cq-common-admin-timeline-sorting-icon-desc{color:#323232}
+button.cq-common-admin-timeline-sorting-btn:hover .cq-common-admin-timeline-sorting-icon{color:#707070}
+button.cq-common-admin-timeline-sorting-btn .cq-common-admin-timeline-sorting-btn-label{color:#323232;font-size:.8125rem;margin-left:.825rem;-webkit-font-smoothing:auto;-moz-osx-font-smoothing:auto;font-smoothing:auto}
+button.cq-common-admin-timeline-sorting-btn .cq-common-admin-timeline-sorting-icon{position:absolute;right:.5rem}
+button.cq-common-admin-timeline-sorting-btn .cq-common-admin-timeline-sorting-icon-asc{position:absolute;top:.4375rem}
+button.cq-common-admin-timeline-sorting-btn .cq-common-admin-timeline-sorting-icon-desc{position:absolute;top:.8125rem}

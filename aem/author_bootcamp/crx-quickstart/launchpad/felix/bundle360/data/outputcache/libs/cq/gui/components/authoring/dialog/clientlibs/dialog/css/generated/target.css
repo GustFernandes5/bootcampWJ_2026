@@ -1,0 +1,6 @@
+.coral-Checkbox-input:checked + .is-disabled.coral-Checkbox-checkmark::before {
+  background-image: none;
+}
+.is-disabled.coral-Checkbox-description {
+  color: #b4b4b4;
+}

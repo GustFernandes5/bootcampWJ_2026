@@ -1,0 +1,312 @@
+#TargetEditorContent {
+  display: none;
+  height: 4rem;
+}
+#TargetEditorContent .foundation-layout-wizard2-header {
+  height: 3.5rem;
+  background-color: #4b4b4b;
+  border-bottom: none;
+}
+#TargetEditorContent .foundation-layout-wizard2-controls {
+  margin-top: 0.7rem;
+}
+#TargetEditorContent .create-activity-button {
+  color: #eeeeee;
+  background-color: #555555;
+  border: 1px solid #3c3c3c;
+  margin-left: 1rem;
+}
+#TargetEditorContent .targeting-wizard-start {
+  margin-right: 0.3rem;
+}
+.unselectable {
+  -moz-user-select: none;
+  -khtml-user-select: none;
+  -webkit-user-select: none;
+  -o-user-select: none;
+}
+.target-ui-enabled {
+  top: 10rem;
+}
+#SelectedActivityDescription {
+  color: white;
+}
+#SelectedActivityDescription .badge {
+  display: inline-block;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  margin-top: 0;
+  -webkit-border-radius: .125rem;
+  -moz-border-radius: .125rem;
+  border-radius: .125rem;
+  text-align: center;
+  min-width: 3rem;
+  background-color: #d2dc73;
+  max-width: 3rem;
+  margin-right: 0.5rem;
+  color: white;
+}
+#SelectedActivityDescription .badge[data-activity-type="aem"] {
+  background-color: #d2dc73;
+}
+#SelectedActivityDescription .badge[data-activity-type="ab"] {
+  background-color: #f5b95a;
+}
+#SelectedActivityDescription .badge[data-activity-type="xt"] {
+  background-color: #d2dc73;
+}
+#CampaignSelector {
+  width: 15rem;
+  /* keep aligned with cq/personalization/touch-ui/clientlibs/personalization/css/personalization.less */
+}
+#CampaignSelector span {
+  width: 12.5rem;
+}
+#CampaignSelector .badge {
+  display: inline-block;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  margin-top: 0;
+  -webkit-border-radius: .125rem;
+  -moz-border-radius: .125rem;
+  border-radius: .125rem;
+  text-align: center;
+  min-width: 2rem;
+  background-color: #d2dc73;
+  max-width: 2rem;
+  margin-right: 0.5rem;
+}
+#CampaignSelector .badge[data-activity-type="aem"] {
+  background-color: #d2dc73;
+}
+#CampaignSelector .badge[data-activity-type="ab"] {
+  background-color: #f5b95a;
+}
+#CampaignSelector .badge[data-activity-type="xt"] {
+  background-color: #d2dc73;
+}
+#CampaignSelector coral-icon[icon='multipleCheck'] {
+  color: #a5d273;
+  font-size: 1.1rem;
+  margin-right: 0.25rem;
+  height: 1.1rem;
+}
+#CampaignSelector coral-icon[icon='multipleAdd'] {
+  color: #a5d273;
+  font-size: 1.1rem;
+  margin-right: 0.25rem;
+  height: 1.1rem;
+}
+#CampaignSelector coral-icon[icon='multipleExclude'] {
+  color: #e06f66;
+  font-size: 1.1rem;
+  margin-right: 0.25rem;
+  height: 1.1rem;
+}
+.targeting-brand-list-label {
+  padding-left: 0.5rem;
+  height: auto;
+}
+.targeting-activity-list-label,
+.targeting-brand-list-label {
+  padding-right: 1rem;
+  padding-top: 0.7rem;
+  color: #969696;
+}
+.targeting-brand-container {
+  float: left;
+  display: inline-block;
+  text-align: left;
+  margin: 0.5rem 0;
+}
+.targeting-brand-container div,
+.targeting-brand-container span {
+  float: left;
+}
+.targeting-activity-list-container {
+  float: left;
+  padding-left: 1rem;
+  display: inline-block;
+  text-align: left;
+  margin: 0.5rem 0;
+}
+.targeting-activity-list-container div,
+.targeting-activity-list-container span {
+  float: left;
+}
+.not-selected .store-description-content {
+  color: #b7b7b7;
+}
+.selected .store-description-content {
+  color: #87beff;
+}
+#ExperienceChooser {
+  width: 100%;
+  background-color: #4b4b4b;
+  white-space: nowrap;
+}
+#ExperienceChooser .popover {
+  background-color: #F4F4F4;
+  font-size: 1rem;
+  margin: 0;
+  padding: 0;
+}
+#ExperienceChooser .popover::after {
+  border: 0px;
+  padding: 0;
+}
+#ExperienceChooser ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  max-height: 20rem;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+}
+#ExperienceChooser li {
+  text-align: center;
+  color: #000;
+  margin: 0;
+  padding: 7px 20px;
+}
+#ExperienceChooser li:hover {
+  background-color: #3287d2;
+  color: #f4f4f4;
+  cursor: pointer;
+}
+#ExperienceChooser li,
+#ExperienceChooser div.title {
+  border-bottom: 0.0625rem solid rgba(120, 120, 120, 0.95);
+}
+#ExperienceChooser li:last-child {
+  border-bottom: none;
+}
+#ExperienceChooser .button-add {
+  height: 2.5rem;
+  margin-left: 0.9rem;
+}
+#ExperienceChooser .more-link {
+  cursor: pointer;
+}
+#ExperienceChooser #WizardBack {
+  float: left;
+}
+#ExperienceChooser #WizardNext {
+  float: right;
+}
+#ExperienceChooser .store-container {
+  display: inline-block;
+  margin-right: 0.75rem;
+  margin-left: 0.75rem;
+  height: 2.375rem;
+  vertical-align: top;
+  padding: 0;
+  float: none;
+  cursor: pointer;
+}
+#ExperienceChooser .store-container .store-icon {
+  background-color: #2d2d2d;
+  margin-right: 0;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+#ExperienceChooser .store-container .store-icon::before {
+  color: #FFFFFF;
+  opacity: 1;
+}
+#ExperienceChooser .store-icon {
+  -moz-user-select: none;
+  -khtml-user-select: none;
+  -webkit-user-select: none;
+  -o-user-select: none;
+  background-color: #424242;
+  width: 2.3rem;
+  height: 2.3rem;
+  display: inline-block;
+  margin-right: 0.75rem;
+  vertical-align: top;
+  cursor: pointer;
+  font-size: 1.125rem;
+  line-height: 2.3rem;
+}
+#ExperienceChooser .store-icon:before {
+  color: #000000;
+  opacity: 0.65;
+}
+#ExperienceChooser .store-description {
+  -moz-user-select: none;
+  -khtml-user-select: none;
+  -webkit-user-select: none;
+  -o-user-select: none;
+  width: 8.75rem;
+  height: 2.3rem;
+  display: inline-table;
+  color: #FFFFFF;
+}
+#ExperienceChooser .store-description .store-description-content {
+  padding: .6rem;
+  display: table-cell;
+  vertical-align: middle;
+  max-width: 16.4rem;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.wizard-start-container {
+  float: right;
+  margin: 0.5rem 0;
+}
+#PersonalizationWizardDialog {
+  top: 6.5rem;
+  z-index: 890 !important;
+}
+#PersonalizationWizardDialog iframe {
+  border: none;
+  height: 100%;
+  width: 100%;
+}
+#PersonalizationWizardDialog .coral3-Dialog-header {
+  display: none;
+}
+#PersonalizationWizardDialog .coral3-Dialog-wrapper {
+  position: absolute;
+  left: 0;
+  top: 0;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  border: none;
+  background-color: #f5f5f5;
+}
+#PersonalizationWizardDialog .coral3-Dialog-wrapper coral-dialog-content {
+  padding: 0 0 0.2rem 0;
+  height: 100%;
+}
+#ExperienceRailContainerAB,
+#ExperienceRailContainerXT {
+  position: absolute;
+  top: 6.75rem;
+  bottom: 0;
+  right: 0;
+  background-color: #f5f5f5;
+  overflow-y: auto;
+  overflow-x: hidden;
+  /* CQ-68171 */
+}
+#ExperienceRailContainerAB.emulator-visible,
+#ExperienceRailContainerXT.emulator-visible {
+  top: 10.5rem;
+}
+#ExperienceRailContainerAB .tsdk-experiencerail-context-popover,
+#ExperienceRailContainerXT .tsdk-experiencerail-context-popover {
+  position: fixed;
+}
+#ExperienceRailContainerAB .experience-row[title='DEFAULT - DEFAULT'] .label-area,
+#ExperienceRailContainerXT .experience-row[title='DEFAULT - DEFAULT'] .label-area,
+#ExperienceRailContainerAB .experience-row[title='DEFAULT'] .label-area,
+#ExperienceRailContainerXT .experience-row[title='DEFAULT'] .label-area {
+  visibility: hidden;
+}

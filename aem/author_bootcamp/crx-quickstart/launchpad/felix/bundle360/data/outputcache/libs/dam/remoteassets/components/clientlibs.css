@@ -1,0 +1,104 @@
+/*
+ ADOBE CONFIDENTIAL
+
+ Copyright 2018 Adobe Systems Incorporated
+ All Rights Reserved.
+
+ NOTICE:  All information contained herein is, and remains
+ the property of Adobe Systems Incorporated and its suppliers,
+ if any.  The intellectual and technical concepts contained
+ herein are proprietary to Adobe Systems Incorporated and its
+ suppliers and may be covered by U.S. and Foreign Patents,
+ patents in process, and are protected by trade secret or copyright law.
+ Dissemination of this information or reproduction of this material
+ is strictly forbidden unless prior written permission is obtained
+ from Adobe Systems Incorporated.
+ */
+
+/**************************************
+* SidePanel for Remote Assets
+**************************************/
+@media screen and (max-width: 1024px) {
+.sidepanel-content .remoteasset-content-panel {
+    overflow: hidden;
+    -webkit-overflow-scrolling: touch;
+    height: 100%;
+    padding-left: 1rem;
+    border-left: 1px solid #e1e1e1;
+}
+
+.sidepanel-content .editor-RemoteAssetFinder {
+    display: block;
+}
+}
+
+.sidepanel-tab.sidepanel-tab-remote-assets {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    height: 102vh;
+}
+
+.remoteasset-content-panel.editor-SidePanel-results{
+    left: 0.875rem;
+    right: 0.875rem;
+    margin: 0;
+    bottom: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-top: 0;
+    max-height: 85vh;
+    margin-top: 0.7rem;
+    border-top: .0625rem solid #e9e9e9;
+}
+
+.remoteasset-content-panel .emptyresult {
+    width: 100%;
+    padding-bottom: 3rem;
+    padding-top: 3rem;
+    color: #525252;
+    text-align: center;
+    font-weight: lighter;
+}
+
+
+
+.remoteasset-content-panel .emptyresult > .noresults {
+    font-size: 1.5625rem;
+}
+.remoteasset-content-panel .emptyresult > .retry {
+    font-size: 1.125rem;
+    padding-top: 0.5rem;
+}
+
+.remoteasset-content-panel .emptyresult span {
+    display: block;
+}
+
+
+.remoteasset-content-panel .errormsg {
+    width: 100%;
+    padding-bottom: 3rem;
+    padding-top: 1.5rem;
+    color: #525252;
+    text-align: center;
+    font-weight: lighter;
+}
+
+
+.remoteasset-content-panel .errormsg > .noresults {
+    font-size: 1.2rem;
+}
+.remoteasset-content-panel .errormsg > .retry {
+    font-size: 0.725rem;
+    padding-top: 0.5rem;
+}
+
+.remoteasset-content-panel .errormsg span {
+    display: block;
+}
+
+.remote-login-button {
+    margin: auto;
+    display: block;
+    margin-top: 2%;
+}

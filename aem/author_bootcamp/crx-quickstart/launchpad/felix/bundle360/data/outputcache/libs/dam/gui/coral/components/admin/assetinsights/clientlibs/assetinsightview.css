@@ -1,0 +1,45 @@
+/*
+ * ADOBE CONFIDENTIAL
+ * __________________
+ *
+ *  Copyright 2016 Adobe Systems Incorporated
+ *  All Rights Reserved.
+ *
+ * NOTICE:  All information contained herein is, and remains
+ * the property of Adobe Systems Incorporated and its suppliers,
+ * if any.  The intellectual and technical concepts contained
+ * herein are proprietary to Adobe Systems Incorporated and its
+ * suppliers and are protected by trade secret or copyright law.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from Adobe Systems Incorporated.
+ */
+coral-card-overlay.dam-Card-insightsOverlay {
+    height: 2.5rem;
+    top: -40px;
+}
+
+coral-card-overlay.dam-Card-insightsOverlay coral-card-insight .coral-List--minimal {
+    transform: translateY(-50%);
+    position: absolute;
+    top: 50%;
+}
+ 
+coral-card-overlay.dam-Card-insightsOverlay coral-card-insight .coral-List--minimal > .coral-List-item {
+    display: inline-block;
+    padding-left: 0.625rem;
+}
+
+coral-card-overlay.dam-Card-insightsOverlay coral-card-insight .coral-List--minimal > .coral-List-item  .score {
+    padding-left: 0.35rem;
+    font-size: 0.8125rem;
+}
+
+coral-card-overlay coral-card-property > coral-icon {
+	color: rgba(190,190,190, 0.4) !important;
+}
+
+coral-card-insight {
+	display: block;
+	padding: 10px;
+}

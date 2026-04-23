@@ -1,0 +1,5 @@
+#Index metadata
+#Mon Apr 20 03:35:11 BRT 2026
+creationTime=1776666911284
+indexPath=/oak\:index/designFiles-1
+metaFormatVersion=1

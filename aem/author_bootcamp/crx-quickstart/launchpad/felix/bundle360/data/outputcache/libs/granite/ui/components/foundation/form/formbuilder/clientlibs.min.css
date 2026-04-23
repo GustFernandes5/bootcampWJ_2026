@@ -1,0 +1,62 @@
+[class^="icon-"]:before,[class*=" icon-"]:before{line-height:inherit}
+.form-builder-wrapper{min-width:48rem}
+#form-builder-view::-webkit-scrollbar{display:none}
+#form-builder-view{position:absolute;top:0;left:0rem;right:24rem;bottom:0rem;max-height:100%;overflow-y:scroll;padding:1rem 0rem 1rem 1rem !important;margin:0 !important}
+#form-builder-properties{position:absolute;top:1rem;width:24rem;right:0rem;bottom:0rem;max-height:100%;overflow-y:scroll}
+#form-field-templates{list-style:none;padding-left:0}
+#form-field-templates .field:hover{cursor:pointer}
+body>.field,#form-field-templates .field{width:100%;box-shadow:0 .09375rem .09375rem rgba(0,0,0,0.25);background-color:#fbfbfb;margin:.625rem 0;max-width:40.0rem;list-style:none}
+body>.field .template-title{outline:0;box-shadow:0 0 .357rem #4286cf;border:.0625rem solid #4286cf;color:#4286cf}
+body>.field .template-title>i{background:#4286cf}
+body>.field .template-title>span{color:#4b4b4b}
+.template-title>i:before{color:#fff;opacity:1}
+.template-title>i{vertical-align:middle;height:2.0rem;background:silver;font-size:1.5rem;padding:.625rem .625rem .375rem .625rem}
+.template-title>span{margin-left:1rem}
+#form-fields .field:hover{color:#4286cf;cursor:pointer}
+#form-fields label{display:block}
+.fields-title{padding:2rem 1rem 1rem 1rem}
+.fields-title>span{margin:.357rem 0;font-size:1.15rem;font-weight:bold}
+#master-fields-container{position:relative;color:#8b8b8b}
+#master-fields:before{content:'';width:.5rem;position:absolute;top:0;left:-0.55rem;height:100%;background:#ffd24d;background-color:#ffd24d;background-image:linear-gradient(-45deg,transparent,transparent 48%,#fff 48%,#fff 52%,transparent 52%,transparent);background-size:.375rem .375rem}
+.list-fields{margin:0;padding:0;list-style:none;min-height:10.0rem}
+.list-fields .field{position:relative;border:1px transparent solid;padding:.5rem 1rem;margin-top:0}
+.list-fields .field:after{content:"";position:absolute;top:0;bottom:0;left:0;right:0;background-color:transparent}
+.list-fields textarea{width:100%;min-height:5rem}
+#form-fields .ui-selecting,#form-fields .ui-selected,#form-fields .selected-field,#form-fields .ui-selected:hover{color:#4b4b4b;background-image:linear-gradient(-45deg,transparent,transparent 48%,#cfcfcf 48%,#cfcfcf 52%,transparent 52%,transparent);background-size:.375rem .375rem}
+.ui-selected .content-form span{text-shadow:1px 1px 5px #fff;font-weight:bold}
+.ui-sortable-placeholder{visibility:visible !important;height:2.5rem;border:1px #aaa dashed !important;background:#4286cf;background-color:#93bae4;background-image:linear-gradient(-45deg,transparent,transparent 48%,#cfcfcf 48%,#cfcfcf 52%,transparent 52%,transparent);background-size:.375rem .375rem}
+input[type=number]{box-sizing:border-box;border-radius:0;font-size:.8125rem;height:2rem;padding:.25rem .5rem;margin:.5rem 0;border:.0625rem solid #bbb;background-color:#fff}
+input[type=number]:focus{box-shadow:0 0 .375rem #377eaf;border:.0625rem solid #6a8bc4;outline:0}
+.field-properties{display:none}
+.field-properties-selected{display:block}
+.panel{background:#fbfbfb;border:.0625rem solid #bbb;box-shadow:0 0 .5rem rgba(0,0,0,0.1)}
+.icon-delete-roundified{display:block;font-size:3rem;line-height:5rem;background:#fff;border-radius:50%;height:5rem;width:5rem;margin:1rem auto;font-size:2.75rem;text-decoration:none;color:inherit}
+.icon-delete-roundified:before{color:#cbcbcb;position:relative;left:1.3rem}
+.icon-delete-roundified:hover:before{color:#a8a8a8 !important}
+.settings label{margin:.75rem .75rem 0 0;width:100%;vertical-align:top;display:inline-block}
+.settings label>input:not([type="checkbox"]),.settings label>textarea{width:100%;color:#4b4b4b}
+.settings label>textarea{max-width:100%}
+.settings .column2{-webkit-column-count:2}
+.settings .placeholder{text-align:center;margin:1rem 1.5rem 1rem 1rem}
+#tabs-navigation>nav{padding-left:1rem}
+.fieldwrapper .fieldlabel{display:block}
+.select button span,.dropdown button span{padding-left:1rem}
+.dropdown-options{padding-top:.25rem;width:100%}
+.dropdown-options>tbody>tr>td{padding:.125rem}
+.dropdown-options>tbody>tr>td>*{vertical-align:middle}
+.dropdown-options>tbody>tr>td:nth-child(1){width:2rem}
+.dropdown-options>tbody>tr>td:nth-child(3),.dropdown-options>tbody>tr>td:nth-child(4){width:1.75rem}
+.dropdown-options input[type=text]{margin:0;width:100%}
+.dropdown-options .coral-Checkbox-input,.dropdown-options .coral-Radio-input{width:auto}
+.dropdown-option a{display:inline-block;width:1.8750rem;height:1.8750rem;line-height:1.8750rem;font-size:1.0rem;text-align:center;vertical-align:text-top;cursor:pointer;background-color:#f1f1f1;background-image:linear-gradient(to bottom,#f5f5f5,#ebebeb);background-repeat:repeat-x;border:.0625rem solid #acacac;text-shadow:none}
+.list-fields input:not([type="checkbox"]),.list-fields .select,.list-fields .dropdown,.list-fields .dropdown-container,.list-fields .dropdown:not(.dropdown-editable) button{width:100%;padding:.5rem 0rem;color:#4b4b4b}
+.list-fields span:first-child{display:block;font-size:1rem}
+.section-header h3{margin-top:2rem}
+.coral-DatePicker{width:100%;max-width:40rem;padding:0 0 !important}
+.ui-draggable-dragging,.ui-sortable-helper{cursor:move}
+.form-error{width:100%;text-align:left;color:#cc544b;margin-left:0;overflow:visible;line-height:1rem}
+.form-error:before{margin-right:.25rem}
+input[type=checkbox]{margin:.5rem 0}
+#form-panel{margin-bottom:1rem;padding-bottom:1rem;padding-right:1rem}
+.field-error label:after{content:"\f00f";font-family:AdobeIcons;font-weight:normal;font-style:normal;display:inline-block;position:absolute;right:1rem;top:.5rem;text-decoration:none;text-rendering:geometricPrecision;-webkit-font-smoothing:antialiased;color:#cc544b;opacity:.65;background-position:center center;background-repeat:no-repeat;text-align:center}
+.system-key{margin:.35rem;padding:0rem .35rem;position:absolute;text-align:center;font-size:.8rem;font-weight:bold;border-color:#eec63e;background-color:#eec63e;background-image:linear-gradient(to bottom,#ffd24d,#eec63e);background-repeat:repeat-x;line-height:1.625rem}

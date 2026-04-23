@@ -1,0 +1,1 @@
+(function($){$(document).on("input change focusin focusout","div.search input[type\x3dtext]",function(event){var visible=$(event.target).val()!=""&&($(event.target).is(":focus")||event.type=="focusin");setTimeout(function(){$(event.target).closest("div.search").find(".clear-filter").toggle(visible)},300)})})(jQuery);

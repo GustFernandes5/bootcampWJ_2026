@@ -1,0 +1,6 @@
+#cq-damadmin-navigation-panel{z-index:0;width:90%}
+#cq-damadmin-navigation-panel coral-tab[selected]{border-left:3px solid #326ec8}
+#cq-damadmin-navigation-panel coral-tab{border-left:3px solid transparent;border-right:0;padding:.9375rem 0;text-align:left}
+#cq-damadmin-navigation-panel coral-tab.with-seperator{border-top:1px solid #c8c8c8}
+#cq-damadmin-navigation-panel coral-tab coral-tab-label{padding:.5rem;text-transform:none}
+.references .expirystatus .granite-references-item--header{background-color:#fa786e}

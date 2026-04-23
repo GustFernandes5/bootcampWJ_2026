@@ -1,0 +1,11 @@
+c72a9f06fe045b736f86bb68bd41db7156a0e00fc525bd106c406ac6a84029b6#18108|1776833662350|/oak:index/cqPageLucene|:suggest-data|_c_Lucene45_0.dvd
+c9ad86b5ebc2f79fe4288983659418ec94ea3d1e7207990cb7a8af75e664a25c#8093|1776833662350|/oak:index/cqPageLucene|:suggest-data|_c_Lucene41_0.doc
+62b8a09f54de2ca99760321c3fb42d9969fa60a7d3e1681a0bc76de3e079ced1#10920|1776833662350|/oak:index/cqPageLucene|:suggest-data|_c_Lucene41_0.tim
+fa3ed232f2945385eaef5ce2645c529a3c7b092bffc3770fd13b701999df6fb5#5550|1776833662350|/oak:index/aemformsAFReferenceLuceneIndex-2|:data|_1.cfs
+37603bc5585ab1f2bd9579139a5a661f723bb7029ad43afafecddb349d2b04ec#4345|1776833662350|/oak:index/aemformsAFReferenceLuceneIndex-2|:data|_0.cfs
+5f6f8ffad91ac8b89d102db5cb6bb9f1212782e512a12b71dc96ab9f198f9baf#25277|1776833692766|/oak:index/ntBaseLucene-2|:data|_w.nvd
+0696fb3642b911479bf545dfe4e1a40343507598244b4800f470be5b0af7f21d#53596|1776833692766|/oak:index/ntBaseLucene-2|:data|_w_Lucene41_0.tip
+fe3130f8765b3d369e90692294435e7db97aec992774c455f393106ba793c849#2447577|1776833692766|/oak:index/ntBaseLucene-2|:data|_w_Lucene41_0.tim
+bf48c09b3255c0c49e0593a5a7b940e66938712aa4c3f5840c90f395be2ac800#187905|1776833692766|/oak:index/ntBaseLucene-2|:data|_w_Lucene41_0.pos
+062c5cef733e1c179dcedc9a898e191aa0b4ba2d9fee3bf4e53d34db72153c78#340819|1776833692766|/oak:index/ntBaseLucene-2|:data|_w_Lucene41_0.doc
+c69528a9b805d3b7c3407c4b8a1905d760bf1fa7d5b39e87a04e1f4679993d16#394411|1776833692766|/oak:index/ntBaseLucene-2|:data|_w.fdt

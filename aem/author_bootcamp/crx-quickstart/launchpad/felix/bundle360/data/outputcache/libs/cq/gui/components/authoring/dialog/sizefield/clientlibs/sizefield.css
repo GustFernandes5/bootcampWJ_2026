@@ -1,0 +1,13 @@
+.cq-Sizefield {
+  display: inline-block;
+  width: 100%;
+  font-size: 0;
+}
+.cq-Sizefield .cq-Sizefield-width,
+.cq-Sizefield .cq-Sizefield-height {
+  width: 50%;
+}
+.cq-Sizefield .cq-Sizefield-width {
+  box-sizing: border-box;
+  padding-right: 1.25rem;
+}

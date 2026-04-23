@@ -1,0 +1,7 @@
+.new-content-fragment{margin-bottom:8px}
+.new-content-fragment[disabled]{pointer-events:none}
+.new-content-fragment[disabled]>*{pointer-events:none}
+.allowed-models-target{color:inherit;text-decoration:underline;cursor:pointer}
+.allowed-models-tooltip coral-tooltip-content{max-width:none}
+.allowed-models-tooltip ul{padding:0}
+.allowed-models-tooltip li{display:block;margin:.5em 0}

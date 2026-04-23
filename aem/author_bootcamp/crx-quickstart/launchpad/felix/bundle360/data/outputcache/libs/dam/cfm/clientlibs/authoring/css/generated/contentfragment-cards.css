@@ -1,0 +1,77 @@
+/*************************************************************************
+ * ADOBE CONFIDENTIAL
+ * ___________________
+ * 
+ *  Copyright 2015 Adobe
+ *  All Rights Reserved.
+ * 
+ * NOTICE:  All information contained herein is, and remains
+ * the property of Adobe and its suppliers, if any. The intellectual
+ * and technical concepts contained herein are proprietary to Adobe
+ * and its suppliers and are protected by all applicable intellectual
+ * property laws, including trade secret and copyright laws.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from Adobe.
+ *************************************************************************/
+.sidepanel-opened .assetfinder-content-container .card-asset:not(.card-asset--showLabel)[data-type="Content Fragment"] .card {
+  min-height: 6.875rem;
+}
+coral-card[data-type*="Content Fragment"].contains-excerpt coral-card-asset {
+  background: #fafafa;
+  color: #a0a0a0;
+  font-weight: 100;
+  font-size: 12px;
+  line-height: 16px;
+}
+coral-card[data-type*="Content Fragment"].contains-excerpt coral-card-asset.align-top {
+  justify-content: flex-start;
+  -webkit-justify-content: flex-start;
+}
+coral-card[data-type*="Content Fragment"].contains-excerpt coral-card-asset .excerpt {
+  padding: 12px;
+  box-sizing: border-box;
+  letter-spacing: 0.1px;
+}
+coral-card[data-type*="Content Fragment"].contains-excerpt coral-card-asset .excerpt:first-letter {
+  line-height: 20px;
+  margin: 0 5px 0 0;
+  padding: 5px 0 3px 0;
+  font-size: 32px;
+  float: left;
+  text-transform: capitalize;
+  display: inline-block;
+}
+coral-card[data-type*="Content Fragment"].contains-excerpt coral-card-asset .excerpt-elements {
+  padding: 12px;
+  box-sizing: border-box;
+  letter-spacing: 0.1px;
+}
+coral-card[data-type*="Content Fragment"].contains-excerpt coral-card-asset .excerpt-elements hr {
+  border: none;
+  border-top: .0625rem solid #e6e6e6;
+}
+coral-card[data-type*="Content Fragment"].contains-excerpt coral-card-asset img.max-width {
+  width: 100%;
+}
+coral-card[data-type*="Content Fragment"].contains-excerpt coral-card-asset coral-icon {
+  text-align: center;
+}
+coral-card[data-type*="Content Fragment"] .coral-Card-content {
+  border-top: none;
+}
+coral-card[data-type*="Content Fragment"] .coral-Card-content .coral-Card-title {
+  color: #606060;
+  letter-spacing: 0.1px;
+}
+coral-card[data-type*="Content Fragment"] .coral-Card-content .coral-Card-context {
+  text-transform: capitalize;
+  font-size: 14px;
+  font-weight: 100;
+  letter-spacing: 0.1px;
+  color: #a5a5a5;
+  line-height: 20px;
+}
+coral-card[data-type*="Content Fragment"].have-thumbnail .coral-Card-wrapper {
+  background: rgba(255, 255, 255, 0.9);
+}

@@ -1,0 +1,4 @@
+fdbee026c6b98abb531666b9d39b091df438f612ed85af0bce5ecf78eb17a40e#18079|1776832240621|/oak:index/cqPageLucene|:suggest-data|_b_Lucene45_0.dvd
+201fb88202832f14341677595f5b11dabbbedffd61afdee2742048ce6832fcb7#8073|1776832240622|/oak:index/cqPageLucene|:suggest-data|_b_Lucene41_0.doc
+91e2689e3a582501052b35771f8c8553b6849f9c256ba0418cd844fa9cf919fa#10908|1776832240622|/oak:index/cqPageLucene|:suggest-data|_b_Lucene41_0.tim
+ac144a448b6a3e2f205cc0f94a5b3dcf2cde9d83de87c6733836805458174c4e#4576|1776832505293|/oak:index/appsLibsLucene|:data|_b.cfs

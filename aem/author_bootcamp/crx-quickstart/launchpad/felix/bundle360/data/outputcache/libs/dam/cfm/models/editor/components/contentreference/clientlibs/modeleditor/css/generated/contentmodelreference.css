@@ -1,0 +1,21 @@
+.formbuilder-wrapper .formbuilder-content-form span.con-ref-with-preview {
+  display: inline-flex;
+}
+.formbuilder-wrapper .formbuilder-content-form span.con-ref-with-preview foundation-autocomplete[data-showthumbnail="true"].coral-Form-field {
+  margin-right: 20px;
+}
+.formbuilder-wrapper .formbuilder-content-form span.con-ref-with-preview .preview {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin: 15px 5px 5px;
+}
+.formbuilder-wrapper .formbuilder-content-form span.con-ref-with-preview .preview coral-icon {
+  width: 48px;
+  height: 48px;
+  background-color: rgba(44, 44, 44, 0.05);
+  border: 1px solid #e1e1e1;
+  border-radius: 5px;
+}

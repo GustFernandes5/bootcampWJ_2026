@@ -1,0 +1,88 @@
+/*
+ * ADOBE CONFIDENTIAL
+ *
+ * Copyright 2015 Adobe Systems Incorporated
+ * All Rights Reserved.
+ *
+ * NOTICE:  All information contained herein is, and remains
+ * the property of Adobe Systems Incorporated and its suppliers,
+ * if any.  The intellectual and technical concepts contained
+ * herein are proprietary to Adobe Systems Incorporated and its
+ * suppliers and may be covered by U.S. and Foreign Patents,
+ * patents in process, and are protected by trade secret or copyright law.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from Adobe Systems Incorporated.
+ */
+.cq-Overlay.is-structure.is-hover,
+.cq-Overlay.is-structure.is-active,
+.cq-Overlay.is-structure.is-selected {
+  border-color: #da7c27;
+  color: #da7c27;
+}
+.cq-Overlay.is-structure.is-hover > .cq-Overlay--component-name,
+.cq-Overlay.is-structure.is-active > .cq-Overlay--component-name,
+.cq-Overlay.is-structure.is-selected > .cq-Overlay--component-name {
+  background-color: #da7c27;
+}
+.cq-Overlay.is-structure.is-hover > .editor-ResponsiveGrid-overlay-resizeHandle,
+.cq-Overlay.is-structure.is-active > .editor-ResponsiveGrid-overlay-resizeHandle,
+.cq-Overlay.is-structure.is-selected > .editor-ResponsiveGrid-overlay-resizeHandle {
+  background-color: #da7c27;
+}
+.cq-Overlay.is-disabled {
+  border-width: 0.125rem;
+}
+.cq-Overlay--AllowedComponentContainer {
+  border: solid 0.125rem rgba(0, 0, 0, 0.3);
+  margin: -0.125rem;
+  padding: 0;
+  overflow: hidden;
+}
+.cq-Overlay--AllowedComponentContainer .cq-Overlay--AllowedComponentContainer {
+  background-color: rgba(0, 0, 0, 0.15);
+}
+.cq-Overlay--AllowedComponentContainer:before {
+  content: attr(data-text);
+  color: rgba(0, 0, 0, 0.3);
+  position: absolute;
+  z-index: 30;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.25);
+  display: block;
+  width: inherit;
+  line-height: 44px;
+  box-sizing: border-box;
+}
+.cq-Overlay--AllowedComponentContainer-label {
+  display: block;
+  margin-top: 44px;
+  padding-left: 20px;
+  line-height: 20px;
+  background-color: rgba(255, 255, 255, 0.25);
+  text-align: left;
+}
+.cq-Overlay--AllowedComponentContainer-content {
+  position: absolute;
+  z-index: 1;
+  box-sizing: border-box;
+  width: 100%;
+  height: calc(100% - 44px - 20px);
+  padding: 7px 7px 10px 10px;
+  overflow: auto;
+  background-color: rgba(255, 255, 255, 0.25);
+}
+.cq-Overlay--AllowedComponentContainer-content coral-taglist {
+  display: block;
+}
+.cq-Overlay--AllowedComponent-actions {
+  margin-left: 10px;
+  border-left: 1px solid #cdcdcd;
+}
+.cq-Overlay--AllowedComponent-actions button {
+  line-height: 12px;
+  min-height: 0;
+  min-width: 0;
+  margin-left: 10px;
+  padding: 0;
+}

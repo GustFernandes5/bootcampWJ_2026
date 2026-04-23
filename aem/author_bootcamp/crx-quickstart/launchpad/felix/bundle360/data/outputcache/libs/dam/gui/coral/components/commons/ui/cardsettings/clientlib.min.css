@@ -1,0 +1,8 @@
+.dam-cardsize-setting.medium{margin-left:1.7rem;margin-right:1.7rem}
+.dam-cardsize-setting{display:inline-table;vertical-align:top}
+.dam-cardsize-settings-container{margin-left:auto;margin-right:auto;display:table}
+.dam-cardsize-setting .asset-icon-container{margin-left:auto;margin-right:auto;width:auto;color:#858585}
+.dam-cardsize-setting.large coral-card coral-card-asset coral-icon{margin-top:5rem;margin-bottom:5rem}
+.dam-cardsize-setting.medium coral-card coral-card-asset coral-icon{margin-top:4rem;margin-bottom:4rem}
+.dam-cardsize-setting.small coral-card coral-card-asset coral-icon{margin-top:3rem;margin-bottom:3rem}
+.dam-cardsize-setting input[type=radio]:focus+ coral-masonry coral-masonry-item{outline:2px dotted;outline:5px auto -webkit-focus-ring-color}

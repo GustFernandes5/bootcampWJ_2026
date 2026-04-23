@@ -1,0 +1,8 @@
+.granite-pickerdialog[data-autocomplete-name="jcr:content/data/cq:model"] #granite-ui-pathfield-picker-collection .foundation-collection-item:not([data-granite-collection-item-id*="/settings/dam/cfm/models/"]) coral-checkbox,
+.granite-pickerdialog[data-autocomplete-name="policy-cfm-allowedModelsByPaths"] #granite-ui-pathfield-picker-collection .foundation-collection-item:not([data-granite-collection-item-id*="/settings/dam/cfm/models/"]) coral-checkbox {
+  display: none;
+}
+.granite-pickerdialog[data-autocomplete-name="jcr:content/data/cq:model"] #granite-ui-pathfield-picker-search-collection .foundation-collection-item:not([data-granite-collection-item-id*="/settings/dam/cfm/models/"]),
+.granite-pickerdialog[data-autocomplete-name="policy-cfm-allowedModelsByPaths"] #granite-ui-pathfield-picker-search-collection .foundation-collection-item:not([data-granite-collection-item-id*="/settings/dam/cfm/models/"]) {
+  display: none;
+}

@@ -1,0 +1,26 @@
+.analytics-dashboard{padding:20px}
+.analytics-dashboard .analytics-dashboard__empty{color:#707070}
+.analytics-dashboard .analytics-dashboard__theme{display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.analytics-dashboard .analytics-dashboard__theme .setup-analytics__label{color:#707070;line-height:1.3em}
+.analytics-dashboard .analytics-dashboard__theme .setup-analytics__button{margin-top:15px;margin-bottom:20px;border-radius:25px;padding:5px 30px;align-self:center}
+.analytics-dashboard .analytics-dashboard__theme .setup-analytics-details__container{font-size:10pt}
+.analytics-dashboard .analytics-dashboard__theme .setup-analytics-details__container .check-integration__button{color:#4d89f5;margin-left:unset;-ms-transform:translate(10%,10%);transform:translate(10%,10%)}
+.analytics-dashboard .analytics-dashboard__theme .setup-analytics-details__container .integration-logs__button{margin-left:0;color:#1273e6}
+.analytics-dashboard .analytics-dashboard__theme .label-text{font-weight:bold;color:#707070;line-height:1.3em}
+.analytics-dashboard .analytics-dashboard__theme .column{float:left;padding:1px}
+.analytics-dashboard .analytics-dashboard__theme .left{width:29px;height:100%;box-sizing:border-box}
+.analytics-dashboard .analytics-dashboard__theme .right{width:85%;height:100%;box-sizing:border-box}
+.analytics-dashboard .analytics-dashboard__theme .row{width:100%;height:48px}
+.analytics-dashboard .analytics-dashboard__theme .row:after{content:"";display:table;clear:both}
+.analytics-dashboard .analytics-dashboard__theme .details-text{color:#707070;font-size:10.5pt;line-height:1.3em}
+.analytics-dashboard .analytics-dashboard__theme .italic-details-text{color:#707070;font-size:10.5pt;font-style:italic;line-height:1.3em}
+.analytics-dashboard .analytics-dashboard__theme .setup-analytics-info__container{color:#707070;line-height:1.3em}
+.analytics-dashboard .analytics-dashboard__theme .analytics-details__container{display:block;color:#707070;line-height:1.3em}
+.analytics-dashboard .analytics-dashboard__theme .analytics-task-list-description{color:#707070;font-size:10.5pt;line-height:1.3em;margin-top:27px}
+.analytics-dashboard .analytics-dashboard__theme .success-page-list-items{color:#707070;font-size:10.5pt}
+.analytics-dashboard .analytics-dashboard__theme a{color:blue;font-style:normal;text-decoration:none}
+.setup-analytics_wizard .setup-analytics_form__rsid_label,.setup-analytics_wizard .setup-analytics_wizard_label{color:#707070}
+.setup-analytics_wizard .setup-analytics_form__rsid{margin-top:10px}
+.setup-analytics_wizard table{margin-top:10px}
+.setup-analytics_wizard table thead{background-color:#efeaea}
+.setup-analytics_wizard table thead th[is=coral-table-headercell]{color:#464646}

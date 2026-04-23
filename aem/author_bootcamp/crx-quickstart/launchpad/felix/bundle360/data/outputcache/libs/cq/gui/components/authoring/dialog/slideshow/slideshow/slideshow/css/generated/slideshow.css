@@ -1,0 +1,18 @@
+.cq-Slideshow-list {
+  display: table;
+  width: 100%;
+}
+.cq-Slideshow-list > * {
+  display: table-cell !important;
+  vertical-align: top;
+}
+.cq-Slideshow-list > .cq-Slideshow-list-actions {
+  padding-left: 10px;
+  /* Fixed width equivalent to the width of two buttons it contains. Requires a fixed width in order to have the first cell flexible */
+  width: 4.75rem;
+  min-width: 4.75rem;
+  text-align: right;
+}
+.cq-Slideshow-list .cq-Slideshow-select.coral-Form-field {
+  width: 100%;
+}

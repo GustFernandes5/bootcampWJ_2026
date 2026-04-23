@@ -1,0 +1,6 @@
+.xf-blocks-side-panel coral-search{width:100%}
+.xf-blocks-side-panel .xf-blocks-results-container{border-top:.0625rem solid #e9e9e9}
+.xf-blocks-side-panel .xf-blocks-results-container #xf-block-wait{display:none}
+.xf-blocks-side-panel .editor-SidePanel-results{max-height:calc(100vh - 200px)}
+.xf-blocks-side-panel #xf-blocks-local{padding:10px 0;width:100%}
+.xf-blocks-side-panel .xf-blocks-no-results{margin-bottom:10px}

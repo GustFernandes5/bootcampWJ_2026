@@ -1,0 +1,1 @@
+{"lastModified":1776666878050,"contentType":"text/css","entityTag":"e28c809d532e0a814aed6724f31d1808","dependencies":["/libs/dam/gui/coral/components/admin/propertiesform/clientlibs/propertieseditor/less/columns.less"]}

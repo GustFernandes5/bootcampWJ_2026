@@ -1,0 +1,21 @@
+td[is='coral-table-cell'].cq-sites-Permissions-actions{width:82px;mix-width:82px;max-width:82px;background-color:#fafafa;text-align:right}
+.cq-sites-ClosedUserGroup-permissions{height:380px}
+.cq-sites-Permissions-thumbnail{width:48px;height:48px;vertical-align:middle;margin-right:.625rem}
+.cq-sites-Permissions-label{line-height:2.6875rem}
+.cq-sites-Permissions-aclContainer .coral-FixedColumn-column{width:12rem;max-width:35rem}
+.cq-sites-Permissions-labelColumn{padding-left:0}
+.cq-sites-Permissions-checkColumn{width:9rem}
+.cq-sites-Permissions-labelColumn--emptyRow{position:absolute;left:0;right:0;text-align:center}
+.cq-sites-EffectivePermissionsDialog coral-dialog-content{max-width:70rem;max-height:35rem;overflow-y:scroll}
+.cq-sites-EffectivePermissionsDialog .foundation-layout-list .card-page .main{width:12.5rem;border-right:.0625rem solid #d2d2d2;height:100%;padding-left:.625rem}
+.cq-sites-EffectivePermissionsDialog .foundation-layout-list .card-page .main,.cq-sites-EffectivePermissionsDialog .foundation-layout-list .card-page .permission{line-height:3.125rem;vertical-align:middle;margin-top:0}
+.cq-sites-EffectivePermissionsDialog .foundation-layout-list .card-page .permission{width:7rem;text-align:center}
+.cq-sites-EffectivePermissionsDialog .foundation-layout-list .card-page .main.full-info{line-height:1.125rem}
+.cq-sites-EffectivePermissionsDialog .foundation-layout-list header.card-page{padding:0}
+.cq-sites-EffectivePermissionsDialog .foundation-layout-list header.card-page .main,.cq-sites-EffectivePermissionsDialog .foundation-layout-list header.card-page .permission{font-weight:bold}
+.cq-sites-EffectivePermissionsDialog .foundation-layout-list header.card-page .sort{float:right}
+.cq-sites-EffectivePermissionsDialog .foundation-layout-list article.card-page .permission{display:inline-block;line-height:3.125rem;vertical-align:middle;float:left}
+.cq-sites-EffectivePermissionsDialog article.card-page>.label{border-bottom:.0625rem solid #d2d2d2}
+.cq-sites-EffectivePermissionsDialog article.card-page .main.full-info{text-transform:none}
+.cq-sites-EffectivePermissionsDialog article.card-page .main.full-info>.path{display:block;font-size:.75rem;margin-top:.4375rem}
+.cq-sites-EffectivePermissionsDialog .card-page .main.full-info>.restrictions{font-size:.75rem;color:rgba(0,0,0,0.4)}

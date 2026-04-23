@@ -1,0 +1,11 @@
+.cfm-multieditor-richtext-editor .rte-annotation{background-color:#edcc00;border-color:#edcc00;color:#323232}
+.cfm-multieditor-richtext-editor .rte-annotation .rte-annotation{background-color:#dfbf00;border-color:#dfbf00}
+.cfm-multieditor-richtext-editor .rte-annotation .rte-annotation .rte-annotation{background-color:#d2b200;border-color:#d2b200}
+.cfm-multieditor-richtext-editor .rte-annotation .rte-annotation .rte-annotation .rte-annotation{background-color:#c4a600;border-color:#c4a600}
+.rte-dialog.rte-dialog--annotation .rte-dialog-column--rightAligned{text-align:right}
+#rte-annotation-popover-select .rte-annotation-popover-select-content{max-width:18.75rem}
+#rte-annotation-popover-edit .rte-annotation-popover-edit-content{min-width:18.75rem}
+#rte-annotation-popover-edit .rte-annotation-edit-textarea{width:100%}
+#rte-annotation-popover-edit .rte-annotation-popover-edit-toolbar{position:relative;margin-top:1em}
+#rte-annotation-popover-edit .rte-annotation-popover-edit-toolbar .rte-annotation-popover-edit-userinfo{min-height:1.0625em;padding-right:2em}
+#rte-annotation-popover-edit .rte-annotation-popover-edit-toolbar .rte-annotation-edit-btn-delete{position:absolute;top:-0.75em;right:-0.75em}

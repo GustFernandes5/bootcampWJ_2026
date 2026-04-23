@@ -1,0 +1,5 @@
+#Index metadata
+#Mon Apr 20 03:35:11 BRT 2026
+creationTime=1776666911745
+indexPath=/oak\:index/guidesKonnect-1
+metaFormatVersion=1

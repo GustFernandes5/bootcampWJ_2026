@@ -1,0 +1,103 @@
+/*
+ * ADOBE CONFIDENTIAL
+ * __________________
+ *
+ *  Copyright 2016 Adobe Systems Incorporated
+ *  All Rights Reserved.
+ *
+ * NOTICE:  All information contained herein is, and remains
+ * the property of Adobe Systems Incorporated and its suppliers,
+ * if any.  The intellectual and technical concepts contained
+ * herein are proprietary to Adobe Systems Incorporated and its
+ * suppliers and are protected by trade secret or copyright law.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from Adobe Systems Incorporated.
+ */
+#SynchronizationSideBySide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  z-index: 100000;
+  overflow-x: hidden;
+  overflow-y: hidden;
+}
+#SynchronizationSideBySide .cfm-content-title {
+  margin: 10px 65px 0 65px;
+  line-height: 42px;
+  height: 42px;
+  border-bottom: 1px solid #e6e6e6;
+  text-transform: uppercase;
+  color: #4178cd;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  box-sizing: border-box;
+  /* trim too long title */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+#SynchronizationSideBySide .cfm-sync-content {
+  margin: 10px 65px 0 65px;
+}
+#SynchronizationSideBySide .content-fragment-editor {
+  width: 50%;
+  overflow: auto;
+  height: calc(100% - 50px);
+}
+#SynchronizationSideBySide .content-fragment-editor .editor img {
+  max-width: 240px;
+}
+#SynchronizationSideBySide .content-fragment-editor:nth-of-type(2) {
+  left: 50%;
+  border-left: 1px solid #f8f8f8;
+}
+#SynchronizationSideBySide del {
+  color: #f85164;
+  background: rgba(255, 0, 0, 0.13);
+  text-decoration: line-through;
+}
+#SynchronizationSideBySide del img {
+  border: 5px solid #f85164;
+  box-sizing: border-box;
+}
+#SynchronizationSideBySide ins {
+  color: #33ac29;
+  background: rgba(20, 150, 20, 0.14);
+  text-decoration: none;
+}
+#SynchronizationSideBySide ins img {
+  border: 5px solid #33ac29;
+  box-sizing: border-box;
+}
+#SynchronizationSideBySide mark {
+  color: #3676cb;
+  background: rgba(150, 180, 230, 0.33);
+}
+#SynchronizationSideBySide mark img {
+  border: 5px solid #3676cb;
+  box-sizing: border-box;
+}
+#SynchronizationSideBySide .cfm-multieditor-master-sync-warning-area,
+#SynchronizationSideBySide .cfm-multieditor-master-sync-info-area {
+  display: none;
+  height: 40px;
+  margin: 0px 0px 0px 10px;
+}
+#SynchronizationSideBySide .cfm-multieditor-master-sync-warning-area coral-alert,
+#SynchronizationSideBySide .cfm-multieditor-master-sync-info-area coral-alert {
+  width: 100%;
+  margin: 0px;
+  border-radius: 0px;
+}
+#SynchronizationSideBySide .cfm-multieditor-master-sync-warning-area coral-alert button[is='coral-button'],
+#SynchronizationSideBySide .cfm-multieditor-master-sync-info-area coral-alert button[is='coral-button'] {
+  line-height: 12px;
+  font-size: 13px;
+  float: right;
+  padding: 2px 0px 0px 0px;
+  min-height: 12px;
+}

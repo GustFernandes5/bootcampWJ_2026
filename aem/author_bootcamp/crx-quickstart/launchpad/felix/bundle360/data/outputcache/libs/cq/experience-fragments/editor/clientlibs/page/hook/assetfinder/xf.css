@@ -1,0 +1,15 @@
+.editor-ComponentBrowser .editor-ComponentBrowser-components > *,
+[handle="contentContainer"] > * {
+  display: inline;
+}
+.editor-ComponentBrowser [data-path*="/libs/cq/experience-fragments/editor/components/buildingblock"],
+.InsertComponentDialog-components [value*="/libs/cq/experience-fragments/editor/components/buildingblock"] {
+  display: none;
+}
+.cq-xf-building-block-master {
+  border: dashed rgba(0, 0, 0, 0.3) 0.125rem;
+  margin: -0.125rem;
+}
+.cq-xf-building-block-master.is-hover {
+  border: dashed 0.125rem;
+}

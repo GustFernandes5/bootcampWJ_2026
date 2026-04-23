@@ -1,0 +1,229 @@
+# =============================================================================
+# BOOTCAMPWJ_2026 — Monorepo .gitignore
+# Cobre: Adobe Commerce, AEM, Shopify, Node.js, Docker, ferramentas gerais
+# =============================================================================
+
+# =============================================================================
+# SEGREDOS E CREDENCIAIS — NUNCA subir ao git
+# =============================================================================
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.cert
+*.crt
+secrets/
+.secrets/
+auth.json
+auth.*.json
+config.env
+
+# =============================================================================
+# ADOBE COMMERCE (Magento 2)
+# =============================================================================
+
+# Vendor — gerenciado pelo Composer, NUNCA subir
+adobe-commerce/vendor/
+adobe-commerce/generated/
+adobe-commerce/pub/static/
+adobe-commerce/pub/media/
+
+# Cache e logs
+adobe-commerce/var/cache/
+adobe-commerce/var/log/
+adobe-commerce/var/page_cache/
+adobe-commerce/var/session/
+adobe-commerce/var/tmp/
+adobe-commerce/var/export/
+adobe-commerce/var/import/
+adobe-commerce/var/importexport/
+adobe-commerce/var/report/
+adobe-commerce/var/backups/
+
+# Config de ambiente local
+adobe-commerce/app/etc/env.php
+adobe-commerce/app/etc/config.php.bak
+
+# Magento Cloud (arquivos gerados localmente)
+adobe-commerce/.magento/
+adobe-commerce/.magento.env.yaml
+!adobe-commerce/.magento.env.yaml.example
+adobe-commerce/dev/tests/integration/etc/install-config-mysql.php
+
+# IDE e temporários
+adobe-commerce/.buildpath
+adobe-commerce/.project
+adobe-commerce/.settings/
+
+# =============================================================================
+# AEM (Adobe Experience Manager)
+# =============================================================================
+
+# Maven — builds e dependências
+aem/target/
+aem/**/target/
+aem/**/*.class
+aem/**/*.war
+aem/**/*.ear
+aem/**/*.jar
+!aem/**/src/**/*.jar
+
+# Node / npm (módulos frontend do AEM)
+aem/**/node_modules/
+aem/**/node/
+aem/**/npm-debug.log*
+
+# AEM local run (instância local de desenvolvimento)
+aem/crx-quickstart/
+aem/**/.content.xml.bak
+
+# Filevault / content sync
+aem/**/.vlt-sync-config.properties
+aem/**/.vlt
+aem/**/META-INF/vault/definition/
+
+# Eclipse / IntelliJ / VSCode (AEM-specific)
+aem/**/.classpath
+aem/**/.project
+aem/**/.settings/
+aem/**/*.iml
+aem/**/.factorypath
+
+# =============================================================================
+# SHOPIFY
+# =============================================================================
+
+# Shopify CLI state
+shopify/.shopify/
+shopify/node_modules/
+shopify/.cache/
+
+# Arquivos gerados pelo Shopify CLI
+shopify/**/.gitkeep
+
+# Themekit (legado)
+shopify/config.yml
+
+# Assets compilados (gerados no build)
+shopify/assets/*.min.css
+shopify/assets/*.min.js
+
+# =============================================================================
+# NODE.JS — geral (bootcamp-gustavo e outros)
+# =============================================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+package-lock.json.bak
+*.sqlite
+*.sqlite3
+.mf/
+
+# Build outputs
+dist/
+build/
+.next/
+.nuxt/
+.svelte-kit/
+out/
+
+# Cache ferramentas
+.eslintcache
+.stylelintcache
+.parcel-cache/
+.turbo/
+
+# =============================================================================
+# DOCKER
+# =============================================================================
+.docker/data/
+docker-compose.override.yml
+!docker-compose.override.yml.example
+
+# =============================================================================
+# SISTEMA OPERACIONAL
+# =============================================================================
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+
+# =============================================================================
+# EDITORES E IDEs
+# =============================================================================
+
+# VSCode — manter settings compartilhados, ignorar pessoal
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# JetBrains (PhpStorm, IntelliJ)
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Vim / Emacs
+*.swp
+*.swo
+*~
+\#*\#
+.#*
+
+# =============================================================================
+# LOGS E TEMPORÁRIOS
+# =============================================================================
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+
+# =============================================================================
+# COBERTURA DE TESTES
+# =============================================================================
+coverage/
+.coverage
+*.lcov
+.nyc_output/
+htmlcov/
+
+# =============================================================================
+# CI / CD
+# =============================================================================
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+

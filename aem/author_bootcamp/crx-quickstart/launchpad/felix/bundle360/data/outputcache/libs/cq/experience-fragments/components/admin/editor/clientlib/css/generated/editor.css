@@ -1,0 +1,7 @@
+#SidePanel {
+  position: absolute !important;
+  top: 0 !important;
+}
+#SidePanel .js-SidePanel-content {
+  height: 100%;
+}

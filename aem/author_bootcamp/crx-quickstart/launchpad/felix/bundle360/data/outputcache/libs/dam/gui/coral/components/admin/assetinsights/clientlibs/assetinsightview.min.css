@@ -1,0 +1,6 @@
+coral-card-overlay.dam-Card-insightsOverlay{height:2.5rem;top:-40px}
+coral-card-overlay.dam-Card-insightsOverlay coral-card-insight .coral-List--minimal{transform:translateY(-50%);position:absolute;top:50%}
+coral-card-overlay.dam-Card-insightsOverlay coral-card-insight .coral-List--minimal>.coral-List-item{display:inline-block;padding-left:.625rem}
+coral-card-overlay.dam-Card-insightsOverlay coral-card-insight .coral-List--minimal>.coral-List-item .score{padding-left:.35rem;font-size:.8125rem}
+coral-card-overlay coral-card-property>coral-icon{color:rgba(190,190,190,0.4) !important}
+coral-card-insight{display:block;padding:10px}

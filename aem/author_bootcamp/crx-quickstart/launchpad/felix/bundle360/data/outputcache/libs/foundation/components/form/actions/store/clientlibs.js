@@ -1,0 +1,1 @@
+(function(document,$){$(document).on("foundation-contentloaded",function(e){$(".js-store-view-data").on("click",function(e){var value=$(".js-store-path").val();var url=Granite.HTTP.externalize(value+".json");if((new URL(url,document.baseURI)).origin!=="null")window.open(url,"FormReport")})})})(document,Granite.$);

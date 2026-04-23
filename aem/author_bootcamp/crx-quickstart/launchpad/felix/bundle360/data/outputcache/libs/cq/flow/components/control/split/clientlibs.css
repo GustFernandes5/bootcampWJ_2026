@@ -1,0 +1,105 @@
+div.ctl-middle .collapsed-split-msg {
+    display:none;
+    padding-left: 60px;
+    text-align: center;
+}
+
+div.ctl-middle.collapsed .collapsed-split-msg {
+    display:block;
+    padding-left: 60px;
+    text-align: center;
+}
+
+div.ctl-middle.collapsed .ctl-col {
+    display:none;
+}
+
+.splitWarning {
+    display:none;
+}
+
+.collapseSplit {
+    max-width: 300px;
+    height: 2.6875rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.collapseSplitOverlay {
+    max-width: 300px;
+    height: 2.6875rem;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    position: relative;
+}
+
+
+.wf_error_highlight, .wf_split_error_highlight {
+    border-color: red;
+    border-width: medium;
+    border-style: solid;
+    box-sizing: border-box;
+}
+
+.wf_model_err_msg {
+    display: block;
+    position: absolute;
+    right: 0;
+    top: 0;
+    z-index: 30;
+    padding: 0 2px 1px 6px;
+    font-size: .6rem;
+    line-height: 1.1rem;
+    font-weight: 300;
+    letter-spacing: .08rem;
+    background-color: red;
+    color: #fff;
+    font-weight: bold;
+}
+
+div.wf_error_highlight {
+    height: 2.6875rem !important;
+}
+
+coral-actionbar-item {
+    margin-right: .3rem;
+}
+
+.cq-GenerateWorkflowRuntime-action {
+    color: #fff;
+    margin-top: .1rem;
+    margin-right: 1.6rem;
+    height: 40px;
+    line-height: 0px;
+    display:none;
+}
+
+.cq-GenerateWorkflowRuntime-action coral-icon,
+.cq-GenerateWorkflowRuntime-action:hover coral-icon {
+    line-height: 0;
+}
+
+.synchIndicator coral-icon[icon="checkCircle"] {
+    color: #a3e8a3;
+}
+.synchIndicator {
+    display: none;
+}
+
+.wf-editor-sidepanel coral-tablist {
+    width:1px !important;
+}
+
+.wf-editor-sidepanel coral-tab {
+    border:none !important;
+}
+
+[title="Workflow Step"].cq-Overlay--container {
+    height: 0px !important;
+}
+
+.worfklow-model-editor .editor-GlobalBar-item.js-editor-LayerSwitcherTrigger[data-layer="Preview"],
+.worfklow-model-editor .editor-GlobalBar-item.js-editor-LayerSwitcherTrigger[data-layer="Edit"],
+.worfklow-model-editor .editor-GlobalBar-item.foundation-toggleable-control.editor-GlobalBar-layerSwitcher {
+     display:none;
+ }

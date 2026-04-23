@@ -1,0 +1,5 @@
+#Index metadata
+#Mon Apr 20 03:35:11 BRT 2026
+creationTime=1776666911761
+indexPath=/oak\:index/socialLucene
+metaFormatVersion=1

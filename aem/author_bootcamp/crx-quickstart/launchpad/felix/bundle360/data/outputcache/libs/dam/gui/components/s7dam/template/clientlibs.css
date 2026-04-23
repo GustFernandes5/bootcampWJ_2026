@@ -1,0 +1,15 @@
+.granite-coral-spectrum ._coral-Dialog .createTemplateDialog {
+    width: 90% !important;
+    max-width: 35rem;
+}
+.createTemplateDialog coral-dialog-content {
+    overflow: auto;
+    max-height: 300px;
+    padding-bottom: 0px;
+}
+.createTemplateDialog coral-dialog-content {
+    min-width: 25rem;
+}
+#templateEditorContent {
+    overflow: hidden;
+}

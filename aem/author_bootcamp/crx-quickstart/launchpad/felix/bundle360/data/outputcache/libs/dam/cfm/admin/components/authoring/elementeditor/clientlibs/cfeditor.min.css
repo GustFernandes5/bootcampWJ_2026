@@ -1,0 +1,16 @@
+.label-wrapper{display:flex}
+coral-checkbox>.label-wrapper{width:calc(100% - 14px)}
+.label-wrapper .cf-cancel-inheritance,.label-wrapper .cf-reenable-inheritance,coral-checkbox>.cf-reenable-inheritance._coral-Button,coral-checkbox .cf-cancel-inheritance{margin-left:auto;min-width:0;margin-right:24px;padding:0;z-index:1}
+coral-actionbar-secondary>.cf-cancel-inheritance,coral-actionbar-secondary>.cf-reenable-inheritance{margin-right:-20px;margin-left:0 !important}
+coral-checkbox .cf-cancel-inheritance._coral-Button--primary._coral-Button--quiet:hover,coral-checkbox .cf-reenable-inheritance._coral-Button--primary._coral-Button--quiet:hover{background-color:transparent;border-color:transparent;cursor:pointer}
+coral-checkbox .cf-cancel-inheritance._coral-Button--primary._coral-Button--quiet[disabled="disabled"]:hover,coral-checkbox .cf-reenable-inheritance._coral-Button--primary._coral-Button--quiet[disabled="disabled"]:hover{cursor:default}
+.coral-Form--vertical .coral-Form-field._coral-Checkbox{margin:0}
+.cf-cancel-inheritance._coral-Button--primary._coral-Button--quiet:hover,.cf-reenable-inheritance._coral-Button--primary._coral-Button--quiet:hover{background-color:transparent;border-color:transparent}
+.cfm-multieditor-richtext-container>.cfm-multieditor-richtext-editor[contenteditable="false"]{background-color:#eaeaea;color:#b3b3b3}
+.cfm-multieditor-richtext-container>[data-disabled-field="true"],.CodeMirror[data-disabled-field="true"]{pointer-events:none;background-color:#eaeaea;color:#b3b3b3}
+coral-actionbar[data-disabled-field="true"],coral-actionbar[data-disabled-field="true"] button coral-icon{pointer-events:none}
+.cfm-multieditor coral-actionbar[data-disabled-field="true"]{background-color:#eaeaea;margin-bottom:2px}
+coral-actionbar[data-disabled-field="true"] button coral-icon svg{color:#b3b3b3 !important}
+.disabled-link{pointer-events:none !important}
+coral-alert.cfm-field-edit-blocked{width:100%;border-color:rgba(44,44,44,0.05) !important;border-width:1px;margin:0 !important;padding-top:10px !important;padding-bottom:10px !important}
+coral-alert.cfm-field-edit-blocked>svg{display:none}

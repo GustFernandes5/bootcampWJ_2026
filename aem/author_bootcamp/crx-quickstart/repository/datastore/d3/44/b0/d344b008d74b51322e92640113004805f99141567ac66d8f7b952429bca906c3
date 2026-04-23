@@ -1,0 +1,511 @@
+/*
+ * ADOBE CONFIDENTIAL
+ *
+ * Copyright 2016 Adobe Systems Incorporated
+ * All Rights Reserved.
+ *
+ * NOTICE:  All information contained herein is, and remains
+ * the property of Adobe Systems Incorporated and its suppliers,
+ * if any.  The intellectual and technical concepts contained
+ * herein are proprietary to Adobe Systems Incorporated and its
+ * suppliers and may be covered by U.S. and Foreign Patents,
+ * patents in process, and are protected by trade secret or copyright law.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from Adobe Systems Incorporated.
+ */
+;(function ($, ns, channel, window) {
+    "use strict";
+
+    /**
+     * Sets the currently selected group
+     * (Internal stat)
+     *
+     * @param {string} group - Group name
+     */
+    function setCurrentComponentGroup (group) {
+        var self = ns.ui.componentBrowser;
+        self.currentGroup = (self.$elComponentGroup.get(0).selectedItem === null) ?
+            self.COMPONENT_GROUPS["ALL"] : self.$elComponentGroup.find('coral-select-item:selected').val();
+    }
+
+    /**
+     * Returns the search keywords as a string
+     *
+     * @returns {string}
+     */
+    function getSearchKeyword () {
+        return ns.ui.componentBrowser.$search.val().trim();
+    }
+
+    /**
+     * Append available component groups, read out from response
+     *
+     * @param {string} group - Group name
+     * @param {Object} attributes - Attributes to be added to the option HTMLElement
+     */
+    function appendGroup(group, attributes) {
+        var self = ns.ui.componentBrowser;
+        // Ignore hidden groups (starting with ".")
+        if (group.indexOf(".") === 0) {
+            return;
+        }
+
+        self.$elComponentGroup[0].items.add({
+            content: {
+                    innerHTML: Granite.I18n.getVar(group)
+            },
+            value: group
+        });
+    }
+
+    /**
+     * Creates the component's group list based on the allowed components list of the {@link Granite.author.components} module
+     */
+    function createComponentGroupList () {
+        var self = ns.ui.componentBrowser;
+        // Sort components by title and group
+        ns.components.allowedComponents.sort(ns.components.sortComponents);
+
+        // Empty list of component groups
+        self.$elComponentGroup[0].items.clear();
+
+        // Add "All" component group
+        appendGroup(self.COMPONENT_GROUPS["ALL"], { "data-all": true });
+
+        // Add other groups
+        var groups = [];
+        $.each(ns.components.allowedComponents, function(i, component) {
+            var group = component.getGroup();
+            if (group && $.inArray(group, groups) === -1) {
+
+                appendGroup(group);
+
+                groups.push(group);
+            }
+        });
+    }
+
+    /**
+     * Redraws the component browser based on the event information
+     *
+     * @param event
+     */
+    function redraw (event) {
+        var self = ns.ui.componentBrowser;
+
+        var panelRepositioned = event.type === 'cq-sidepanel-resized';
+
+        if ($(".sidepanel-opened").length && ((self.tabIsActive()) || panelRepositioned)) {
+            createComponentGroupList();
+
+            setCurrentComponentGroup(self.currentGroup);
+
+            // Filter components when editor panel becomes visible
+            self.handleFilterComponents(event);
+        }
+    }
+
+    /**
+     * Set the correct height for the content-panel container
+     *
+     * As the filter containers' height AND the
+     * content containers' height is flexible
+     * there is no technical possibility to solve this with pure css
+     * @private
+     */
+    function setContentPanelHeight () {
+        var self = ns.ui.componentBrowser;
+        var h = $(window).height();
+        var offset = self.$elContentPanel.offset();
+
+        self.$elContentPanel.height(h - offset.top);
+    }
+
+    /**
+     * The component browser provides the ability to browse the allowed components that could be dropped into the current page. It is located in the [SidePanel]{@link Granite.author.ui.SidePanel}
+     *
+     * See {@link Granite.author.components} for the Component Store.
+     *
+     * @namespace
+     * @alias Granite.author.ui.componentBrowser
+     * @type {Object}
+     */
+    ns.ui.componentBrowser = (function () {
+        var self = {};
+
+        /**
+         * Id of the Side Panel
+         *
+         * @memberOf Granite.author.ui.componentBrowser
+         * @ignore
+         * @type {string}
+         */
+        self.idSidePanel = "SidePanel";
+
+        /**
+         * Id of the components tab of the side panel
+         *
+         * @memberOf Granite.author.ui.componentBrowser
+         * @ignore
+         * @type {string}
+         */
+        self.id = "editor-ComponentBrowser";
+
+        self.initDOMVars = function() {
+
+            /**
+             * Side panel HTMLElement
+             *
+             * @memberOf Granite.author.ui.componentBrowser
+             * @ignore
+             * @type {jQuery}
+             */
+            self.$sidePanel = $("#" + self.idSidePanel);
+
+            /**
+             * Corresponding jQuery element
+             *
+             * @memberOf Granite.author.ui.componentBrowser
+             * @alias $el
+             * @type {jQuery}
+             */
+            self.$el = self.$sidePanel.find("." + self.id);
+
+            /**
+             * Side Panel header (only visible when the side panel is fullscreen on smaller device sizes)
+             *
+             * @memberOf Granite.author.ui.componentBrowser
+             * @ignore
+             * @type {jQuery}
+             */
+            self.$header = self.$sidePanel.find('.sidepanel-header');
+
+            /**
+             * Filter Panel, container of the panel of components
+             *
+             * @memberOf Granite.author.ui.componentBrowser
+             * @ignore
+             * @type {jQuery}
+             */
+            self.$elFilterPanel = self.$el.find('.filter-panel');
+
+            /**
+             * Content Panel corresponding to the list of browsed components
+             *
+             * @memberOf Granite.author.ui.componentBrowser
+             * @ignore
+             * @type {jQuery}
+             */
+            self.$elContentPanel = self.$el.find('.editor-SidePanel-results');
+
+            /**
+             * Clear button of the search field
+             *
+             * @memberOf Granite.author.ui.componentBrowser
+             * @ignore
+             * @type {jQuery}
+             */
+            self.$clear = self.$el.find("[data-editor-searchfilter-search]").parent(".coral-DecoratedTextfield")
+                .find('.coral-DecoratedTextfield-button');
+
+                            /**
+             * Search icon for the filter container of the panel of components
+             *
+             * @memberOf Granite.author.ui.componentBrowser
+             * @ignore
+             * @type {jQuery}
+             */
+            self.$icon = self.$el.find("[data-editor-searchfilter-search]").parent(".coral-DecoratedTextfield")
+            .find('.coral-DecoratedTextfield-icon');
+
+            /**
+             * Search filter container of the panel of components
+             *
+             * @memberOf Granite.author.ui.componentBrowser
+             * @ignore
+             * @type {jQuery}
+             */
+            self.$search = self.$el.find('[data-editor-searchfilter-search]');
+
+            /**
+             * Group component, container for the type selector
+             *
+             * @memberOf Granite.author.ui.componentBrowser
+             * @ignore
+             * @type {jQuery}
+             */
+            self.$elComponentGroup = self.$el.find('[data-editor-searchfilter-group]');
+        }
+
+        /**
+         * Predefined list of component groups
+         *
+         * @memberOf Granite.author.ui.componentBrowser
+         * @ignore
+         * @type {Object}
+         */
+        self.COMPONENT_GROUPS = {
+            ALL: "All",
+            GENERAL: "General"
+        };
+
+        /**
+         * Selected group by default
+         *
+         * @memberOf Granite.author.ui.componentBrowser
+         * @ignore
+         * @default ALL
+         */
+        self.defaultGroup = self.COMPONENT_GROUPS.ALL;
+
+        /**
+         * Current group
+         *
+         * @memberOf Granite.author.ui.componentBrowser
+         * @ignore
+         * @default ALL
+         * @see Granite.author.ui.componentBrowser.defaultGroup
+         */
+        self.currentGroup = self.defaultGroup;
+
+        /**
+         * Handles the filtering of the components:
+         * - Keeps the items when not switching tabs
+         * - Clears the filter when switching tabs
+         *
+         * @memberOf Granite.author.ui.componentBrowser
+         * @alias handleFilterComponents
+         *
+         * @param {{}} event - Source event
+         */
+        self.handleFilterComponents = function (event) {
+            // Are we switching among the side panel tabs
+            var componentsFiltered = (event.type === 'cq-sidepanel-tab-switched');
+            self.filterComponents({
+                keepItems: false,
+                clearFilter: componentsFiltered
+            });
+
+            // workaround for CUI-5887
+            // Coral.TabView: coral-tabview:change is triggered before panel content is updated
+            if (!self.$elContentPanel.is(":visible") && componentsFiltered) {
+                self.$el.trigger("resize");
+            }
+        };
+
+        /**
+         * Is the components tab visible and active
+         *
+         * @memberOf Granite.author.ui.componentBrowser
+         * @alias tabIsActive
+         *
+         * @returns {boolean}
+         */
+        self.tabIsActive = function () {
+            return (self.$sidePanel.hasClass("sidepanel-opened") &&
+                ($("coral-tab:selected").attr("aria-controls") === self.$el.parents("coral-panel").attr("id")) &&
+                self.$el.parents(".js-SidePanel-content").is(":visible"));
+        };
+
+        /**
+         * Filters the components to be displayed in the card view, and sets the dropdown list of allowed groups of components
+         *
+         * @memberOf Granite.author.ui.componentBrowser
+         * @alias filterComponents
+         *
+         * @param {Object} [options]                    - Configuration object
+         * @param {boolean} [options.keepItems]         - Should the existing items be kept
+         * @param {boolean} [options.clearFilter]       - Should the the search filter field be cleared
+         */
+        self.filterComponents = function(options) {
+            options = options || {};
+
+            var resultsCount;
+            var group = self.currentGroup;
+            var keyword;
+            if (options.clearFilter) {
+                keyword = "";
+                self.$search.val(keyword);
+            } else {
+                keyword = getSearchKeyword();
+            }
+
+            var $list = self.$el.find('coral-list.editor-ComponentBrowser-components');
+            if ($list.length) {
+                $list[0].remove();
+            }
+
+            self.list = new Coral.List();
+            $(self.list).addClass('editor-ComponentBrowser-components');
+
+            Coral.commons.nextFrame(function () {
+                $(self.list).attr('role', 'list');
+                $(self.list).children().attr('role', 'listitem');
+                $(self.list).children().attr('tabindex', '0');
+            });
+
+            // Append components to its container and update list of groups
+            var hasResults = false;
+
+            $.each(ns.components.allowedComponents, function(i, component) {
+                var display = group === self.COMPONENT_GROUPS["ALL"] ||
+                    group === component.getGroup();
+
+                if (display && keyword) {
+                    var componentTitle = (Granite.I18n.getVar(component.getTitle()) || '').toLowerCase();
+                    keyword = String(keyword).toLowerCase();
+
+                    display = componentTitle.indexOf(keyword) !== -1;
+                }
+
+                if (group) {
+                    display = group.indexOf(".") !== 0 ? display : null;
+                }
+
+                if (display) {
+                    hasResults = true;
+                    var content = new Coral.List.Item.Content();
+                    content.appendChild(component.toHtml());
+                    self.list.items.add(new Coral.List.Item().set({
+                        content: content
+                    }));
+
+                    if (Granite.Toggles.isEnabled("CT_SITES-24506")) {
+                        resultsCount =  self.list.items.length;
+                    }
+                }
+            });
+
+            // Add role for empty message for screen reader
+            var resultMessage = self.$el.find(".editor-SidePanel-resultMessage");
+
+            var resultCountMessage = self.$el.find(".editor-SidePanel-resultCount");
+
+            if (!hasResults) {
+                resultMessage.attr('role', 'alert');
+                // Wait 2 seconds for screen reader to announce role than remove it
+                setTimeout(function() {
+                    resultMessage.removeAttr('role');
+                }, 2000)
+            } else {
+                if (Granite.Toggles.isEnabled("CT_SITES-24506")) {
+                    resultCountMessage.html(
+                        Granite.I18n.get(
+                            resultsCount + " results found",
+                            "label used in accessibility to announce result count"
+                        )
+                    );
+                }
+            }
+
+            // show custom empty message in case there are no results
+            resultMessage.toggle(!hasResults);
+
+            if (Granite.Toggles.isEnabled("CT_SITES-24506")) {
+                toggleElementCount(resultCountMessage, hasResults);
+            }
+
+            setContentPanelHeight();
+
+            self.$elContentPanel.append(self.list);
+        };
+
+        function toggleElementCount (element, toggle) {
+            element.attr("role", "status");
+            element.toggle(toggle);
+        }
+
+        function init () {
+            /**
+             * Reset component groups list
+             */
+            channel.on('cq-components-store-cleaned', function() {
+                self.$elComponentGroup.find("coral-select").empty();
+            });
+
+            /**
+             * Event: Draw table on editor-panel if accessed
+             */
+            channel.on("cq-components-filtered cq-sidepanel-tab-switched cq-sidepanel-resized", $.throttle(250, false, redraw));
+
+            $(window).on('resize', function (event) {
+                if ($(".sidepanel-opened").length) {
+                    self.handleFilterComponents(event);
+                }
+            });
+
+            self.$elComponentGroup.on('click', function (event) {
+                // Trigger the change event in any case
+                // - as the select reacts on ul click or on native select
+                if ($(event.target).data("value")) {
+                    self.$elComponentGroup.find("select").trigger("change");
+                }
+            });
+
+            self.$elComponentGroup.on('change', function (event) {
+                var group = $(event.target).find("coral-select-item:selected").val();
+
+                if (group) {
+                    setCurrentComponentGroup(group);
+
+                    self.filterComponents();
+                }
+            });
+
+            /**
+             * Calculate the height if collapsible is getting active or inactive
+             */
+            self.$elFilterPanel.find('.collapsible').on('activate deactivate', function (event) {
+                setContentPanelHeight();
+            });
+
+            /**
+             * Filter components by keyword
+             */
+            self.$search
+                .on("keydown", function(event) {
+                    var keycode = Granite.Util.getKeyCode(event);
+                    if (keycode === 13) {
+                        self.filterComponents();
+                    }
+                })
+                .on("keyup", function() {
+                    // Start search if input value is empty
+                    if (!$(this).val().trim().length) {
+                        self.filterComponents();
+                    }
+                })
+            ;
+            self.$search.on("click", "button", function() {
+                self.filterComponents();
+            });
+
+            self.$clear.on("click", function() {
+                if (getSearchKeyword().length) {
+                    self.filterComponents({
+                        clearFilter: true
+                    });
+                }
+            });
+            
+            self.$icon.attr('alt', '');
+
+            window.addEventListener('load', function () {
+                self.$clear.find('coral-icon').attr('alt', '');
+            });
+        }
+
+        channel.one("cq-sidepanel-loaded", function() {
+            self.initDOMVars();
+            // Initialize only if element is present
+            if (self.$el.length > 0) {
+                init();
+            }
+        });
+
+        return self;
+
+    }());
+
+}(jQuery, Granite.author, jQuery(document), this));

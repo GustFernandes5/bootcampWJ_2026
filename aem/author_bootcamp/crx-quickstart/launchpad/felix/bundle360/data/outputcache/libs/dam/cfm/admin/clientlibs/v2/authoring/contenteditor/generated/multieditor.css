@@ -1,0 +1,219 @@
+/*************************************************************************
+ * ADOBE CONFIDENTIAL
+ * ___________________
+ * 
+ *  Copyright 2017 Adobe
+ *  All Rights Reserved.
+ * 
+ * NOTICE:  All information contained herein is, and remains
+ * the property of Adobe and its suppliers, if any. The intellectual
+ * and technical concepts contained herein are proprietary to Adobe
+ * and its suppliers and are protected by all applicable intellectual
+ * property laws, including trade secret and copyright laws.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from Adobe.
+ *************************************************************************/
+.cfm-multieditor-richtext-editor,
+.cfm-multieditor .cfm-multieditor-textarea {
+  min-height: 12.75rem;
+}
+.cfm-multieditor-richtext-editor i {
+  font-style: italic;
+}
+.cfm-multieditor-richtext-editor b {
+  font-weight: bold;
+}
+/* "skin" settings */
+.cfm-multieditor-richtext-skin {
+  box-sizing: border-box;
+  background-color: #fff;
+  color: #323232;
+}
+.cfm-multieditor-richtext-skin:focus {
+  outline: none;
+  box-shadow: 0 0 .1875rem #326ec8;
+  border: .0625rem solid #326ec8;
+}
+/* "dialog mode": set skin on editor div directly */
+.cfm-multieditor-richtext-container > .cfm-multieditor-richtext-editor {
+  box-sizing: border-box;
+  background-color: #fff;
+  color: #323232;
+  border: .0625rem solid;
+  border-radius: 0;
+  padding: .625rem;
+  border-color: #d0d0d0;
+}
+.cfm-multieditor-richtext-container > .cfm-multieditor-richtext-editor:focus {
+  outline: none;
+  box-shadow: 0 0 .1875rem #326ec8;
+  border: .0625rem solid #326ec8;
+}
+.cfm-multieditor-richtext-container > .cfm-multieditor-richtext-editor.is-invalid,
+.cfm-multieditor-richtext-container > .cfm-multieditor-richtext-editor.is-invalid:focus,
+.cfm-multieditor-richtext-container > .cfm-multieditor-richtext-editor.is-invalid:hover {
+  border-color: #d7373f;
+  padding-right: 41px;
+  background-repeat: no-repeat;
+  background-size: 18px 18px;
+  background-position: calc(100% -  12px) 6px;
+}
+/* full screen: make wrapper scrollable + set skin */
+.cfm-multieditor-fullscreen-richtext-editor-wrapper {
+  overflow: auto;
+  box-sizing: border-box;
+  background-color: #fff;
+  color: #323232;
+  padding: .625rem 3rem;
+}
+.cfm-multieditor-fullscreen-richtext-editor-wrapper:focus {
+  outline: none;
+  box-shadow: 0 0 .1875rem #326ec8;
+  border: .0625rem solid #326ec8;
+}
+.cfm-container,
+.cfm-multieditor-toolbar-parent,
+.cfm-multieditor-fullscreen .cfm-multieditor-richtext-container,
+.cfm-multieditor {
+  overflow: auto;
+}
+.cfm-container .rte-toolbar,
+.cfm-multieditor-toolbar-parent .rte-toolbar {
+  background-color: transparent;
+  position: relative;
+  box-shadow: none;
+}
+.cfm-container .coral-RichText,
+.cfm-multieditor-toolbar-parent .coral-RichText,
+.cfm-container .rte-sourceEditor,
+.cfm-multieditor-toolbar-parent .rte-sourceEditor {
+  width: 100%;
+  overflow-y: auto;
+}
+.cfm-multieditor-textarea,
+.cfm-multieditor-richtext-editor,
+.cfm-multieditor .cfm-multieditor-textarea {
+  line-height: 30px;
+  font-weight: 300;
+}
+.cfm-multieditor-textarea {
+  font-size: 18px;
+}
+.cfm-multieditor-richtext-editor,
+.cfm-multieditor .cfm-multieditor-textarea {
+  font-size: 16px;
+}
+.cfm-multieditor-fullscreen {
+  overflow-y: hidden;
+  /*
+        @coral selectors are touching internals
+        Justification: else RTE placed in the fullscreen dialog would not be scrollable
+
+        using internal styles (which is wrong, but necessary);
+        alternative solution: see end of file (still depends on Coral internals, so
+        IMHO this solution is still better)
+     */
+}
+.cfm-multieditor-fullscreen .cfm-multieditor-richtext-container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  height: 100%;
+  overflow: hidden;
+}
+.cfm-multieditor-fullscreen .cfm-multieditor-markdown-container,
+.cfm-multieditor-fullscreen .cfm-multieditor-plaintext-container {
+  height: 100%;
+}
+.cfm-multieditor-fullscreen .hidden {
+  display: none;
+}
+.cfm-multieditor-fullscreen .cfm-multieditor-fullscreen-content {
+  height: 100%;
+  padding-bottom: 0;
+}
+.cfm-multieditor-fullscreen .cfm-multieditor-fullscreen-richtext-editor-wrapper {
+  height: calc(100% - 3rem);
+}
+.cfm-multieditor-fullscreen .cfm-multieditor-textarea {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  height: 100%;
+  display: block;
+  resize: none;
+  border: none;
+}
+.cfm-multieditor-fullscreen .cfm-multieditor-textarea:focus {
+  border: none;
+  box-shadow: none;
+}
+.cfm-multieditor-fullscreen .cfm-multieditor-formatswitcher coral-selectlist {
+  font-size: .8125rem;
+}
+.cfm-multieditor-fullscreen .coral3-Dialog-title {
+  overflow: visible;
+}
+.cfm-multieditor-fullscreen .coral3-Dialog-wrapper {
+  height: 100%;
+}
+.cfm-multieditor-fullscreen coral-dialog-header coral-actionbar {
+  margin-top: 0.625rem;
+}
+.cfm-multieditor-fullscreen coral-dialog-header coral-actionbar coral-actionbar-primary coral-actionbar-item {
+  line-height: 2.75rem;
+}
+.cfm-multieditor .hidden {
+  display: none;
+}
+.cfm-multieditor .cfm-multieditor-textarea {
+  resize: none;
+  width: 100%;
+  min-height: 12.75rem;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 30px;
+}
+.cfm-multieditor-textstats-col-left {
+  display: inline-block;
+  width: 80%;
+}
+.cfm-multieditor-textstats-col-right {
+  display: inline-block;
+  width: 20%;
+  text-align: right;
+}
+.cfm-multieditor-embedded-label {
+  margin-left: -0.9375rem;
+  margin-top: 0.1rem;
+}
+.cfm-asset-picker {
+  z-index: 10100;
+}
+.cfm-coral2-backdrop {
+  z-index: 10099;
+}
+/* hide things that are shown in model editor, and vice versa */
+.cfm-modeleditor-preview {
+  display: none;
+}
+.cfm-modeleditor-preview-hidden {
+  display: inherit;
+}
+/* Selected for sync border */
+.cfm-multieditor-current-selected {
+  outline: none;
+  -webkit-box-shadow: 0 0 .1875rem #326ec8;
+  box-shadow: 0 0 .1875rem #326ec8;
+  border: .0625rem solid #326ec8;
+}
+/*
+    Alternative solution for FSM full height; does not rely on internal Coral 3 CSS, but
+    still makes assumption on the internal structure
+ */
+/*
+coral-dialog.cfm-multieditor-fullscreen > div {
+    height: 100% !important;
+}
+*/

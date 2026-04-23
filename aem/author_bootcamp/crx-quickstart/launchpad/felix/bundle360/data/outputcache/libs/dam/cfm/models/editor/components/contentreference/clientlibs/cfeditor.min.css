@@ -1,0 +1,12 @@
+.cfm-content-type-alert{position:absolute;z-index:2;bottom:1rem;right:1rem;min-width:0}
+.coral-Form--vertical .con-ref-with-preview{display:inline-flex;width:100%}
+.coral-Form--vertical .con-ref-with-preview .coral-Form-fieldwrapper{width:100%}
+.coral-Form--vertical .con-ref-with-preview foundation-autocomplete{width:100%}
+.coral-Form--vertical .con-ref-with-preview foundation-autocomplete[data-showthumbnail="true"].coral-Form-field{margin-right:20px}
+.coral-Form--vertical .con-ref-with-preview .preview{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;margin:15px 5px 5px}
+.coral-Form--vertical .con-ref-with-preview .preview img{width:48px;height:48px;border:1px solid #e1e1e1;border-radius:5px}
+.coral-Form--vertical .con-ref-with-preview .preview coral-icon{width:48px;height:48px;background-color:rgba(44,44,44,0.05);border:1px solid #e1e1e1;border-radius:5px}
+.coral-Form--vertical coral-multifield[data-showthumbnail="true"] coral-multifield-item button._coral-Multifield-move{margin-top:12px;margin-bottom:12px}
+.coral-Form--vertical coral-multifield[data-showthumbnail="true"] coral-multifield-item button._coral-Multifield-remove{margin-top:12px;margin-bottom:12px}
+.coral-Form--vertical coral-multifield[data-showthumbnail="true"] coral-multifield-item .con-ref-with-preview foundation-autocomplete{width:100%;margin-right:20px}
+.coral-Form--vertical coral-multifield[data-showthumbnail="true"] coral-multifield-item .con-ref-with-preview .preview{margin-top:5px}

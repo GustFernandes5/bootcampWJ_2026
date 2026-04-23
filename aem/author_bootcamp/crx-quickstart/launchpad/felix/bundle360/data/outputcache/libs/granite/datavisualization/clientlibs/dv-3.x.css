@@ -1,0 +1,350 @@
+/*
+ * ************************************************************************
+ *
+ *  ADOBE CONFIDENTIAL
+ *  ___________________
+ *
+ *   (c) Copyright 2015 Adobe Systems, Inc.
+ *   All Rights Reserved.
+ *
+ *  NOTICE:  All information contained herein is, and remains
+ *  the property of Adobe Systems Incorporated and its suppliers,
+ *  if any.  The intellectual and technical concepts contained
+ *  herein are proprietary to Adobe Systems Incorporated and its
+ *  suppliers and may be covered by U.S. and Foreign Patents,
+ *  patents in process, and are protected by trade secret or copyright law.
+ *  Dissemination of this information or reproduction of this material
+ *  is strictly forbidden unless prior written permission is obtained
+ *  from Adobe Systems Incorporated.
+ * ************************************************************************
+ */
+
+/*
+ * dv - v3.2.0 - 2015-07-21
+ * Copyright (c) 2015 Adobe Systems, Inc. All Rights Reserved.
+ */
+.dv-chart-container {
+    position: relative;
+}
+
+.plot-bg {
+    opacity: 0;
+}
+
+.panel-title-label {
+    fill: #000;
+    font-family: adobe-clean, Helvetica, Arial, sans-serif;
+    font-size: 12px;
+}
+
+.panel-title-bg {
+    fill: #E1E1E1;
+}
+
+.interaction-group {
+    pointer-events: all;
+    -webkit-user-select: none;
+     -khtml-user-select: none;
+       -moz-user-select: none;
+        -ms-user-select: none;
+            user-select: none;
+}
+
+.axes-labels .axis-title {
+    font-family: adobe-clean, Helvetica, Arial, sans-serif;
+    font-size: 10pt;
+    color: #888;
+}
+
+.axis-label span {
+    white-space: nowrap;
+    pointer-events: none;
+    display: inline-block;
+}
+
+.axis-title {
+    position: absolute;
+    pointer-events: none;
+    text-align: center;
+
+    transform: translate(-50%);
+        -webkit-transform: translate(-50%);
+        -moz-transform: translate(-50%);
+        -khtml-transform: translate(-50%);
+        -o-transform: translate(-50%);
+        -ms-transform: translate(-50%);
+}
+
+.axis-title.top,
+.axis-title.left,
+.axis-title.right {
+    padding-top: 4px;
+    padding-bottom: 10px;
+}
+
+.axis-title.bottom {
+    padding-top: 10px;
+    padding-bottom: 4px;
+}
+
+.axis-title.left {
+    transform: rotate(270deg) translate(-50%, -100%);
+        -webkit-transform: rotate(270deg) translate(-50%, -100%);
+        -moz-transform: rotate(270deg) translate(-50%, -100%);
+        -khtml-transform: rotate(270deg) translate(-50%, -100%);
+        -o-transform: rotate(270deg) translate(-50%, -100%);
+        -ms-transform: rotate(270deg) translate(-50%, -100%);
+
+    transform-origin:left top;
+        -ms-transform-origin:left top;
+        -webkit-transform-origin:left top;
+}
+
+.axis-title.right {
+    transform: rotate(90deg) translate(-50%, -100%);
+        -webkit-transform: rotate(90deg) translate(-50%, -100%);
+        -moz-transform: rotate(90deg) translate(-50%, -100%);
+        -khtml-transform: rotate(90deg) translate(-50%, -100%);
+        -o-transform: rotate(90deg) translate(-50%, -100%);
+        -ms-transform: rotate(90deg) translate(-50%, -100%);
+
+    transform-origin:left top;
+        -ms-transform-origin:left top;
+        -webkit-transform-origin:left top;
+
+    padding-top: 4px;
+    padding-bottom: 10px;
+}
+
+.legend-entry text {
+    font-family: adobe-clean, Helvetica, Arial, sans-serif;
+    font-size: 8pt;
+    fill: #777;
+}
+
+.domain {
+    display: none;
+}
+
+.axis-label {
+    text-shadow: 0 0 4px #FFF;
+    font-family: adobe-clean, Helvetica, Arial, sans-serif;
+    font-size: 8pt;
+    color: #B9B9B9;
+    width: 100%;
+}
+
+.axes-bg {
+    fill: #F0F0F0;
+    stroke: #D2D2D2;
+}
+
+.domain {
+    fill: none;
+    stroke: #E1E1E1;
+    stroke-width: 1;
+}
+
+.tick {
+    stroke: #E1E1E1;
+    fill: none;
+}
+
+.inspector-tip-background {
+    rx: 4;
+    ry: 4;
+}
+
+.inspector-tip-label {
+    font-family: Arial;
+    font-size: 12px;
+    fill: #FAFAFA;
+}
+
+.inspector-tip-background {
+    fill: #5F5F5F;
+    opacity: 0.95;
+}
+
+.inspector-line {
+    stroke: #999;
+    shape-rendering: crispEdges;
+}
+
+.inspector-callout {
+    fill: #5F5F5F;
+}
+
+.brush {
+    fill: #000;
+    fill-opacity: 0.2;
+    stroke: #FFF;
+}
+
+.zoom-pane {
+    opacity: 0;
+}
+
+.voronoiSelection-container .hover-point {
+    stroke-width: 4;
+    stroke: #000;
+    fill: none;
+    stroke-opacity: 0.3;
+    pointer-events: none;
+}
+
+.voronoi-overlay {
+    fill: #000;
+    fill-opacity: 0;
+}
+
+/** Tooltips **/
+
+.dv-tooltip {
+    position: absolute;
+    background-color: #5F5F5F;
+    opacity: 0.95;
+    padding: 8px;
+    min-width: 100px;
+    max-width: 180px;
+    color: #FAFAFA;
+    z-index: 10000;
+    font-family: Arial;
+    font-size: 13px;
+    pointer-events: none;
+    -webkit-user-select: none;
+     -khtml-user-select: none;
+       -moz-user-select: none;
+        -ms-user-select: none;
+            user-select: none;
+    -webkit-touch-callout: none;
+
+    -webkit-transition: opacity .1s ease-in;
+       -moz-transition: opacity .1s ease-in;
+        -ms-transition: opacity .1s ease-in;
+         -o-transition: opacity .1s ease-in;
+            transition: opacity .1s ease-in;
+
+    /** needed to prevent animation flickering in Chrome **/
+    /** http://stackoverflow.com/questions/3461441/prevent-flicker-on-webkit-transition-of-webkit-transform **/
+    -webkit-backface-visibility: hidden;
+}
+
+.dv-tooltip.hide {
+    opacity: 0;
+    -webkit-transition: opacity .4s .4s ease-in;
+       -moz-transition: opacity .4s .4s ease-in;
+        -ms-transition: opacity .4s .4s ease-in;
+         -o-transition: opacity .4s .4s ease-in;
+            transition: opacity .4s .4s ease-in;
+}
+
+.dv-tooltip .notch {
+    position: absolute;
+    margin: 0;
+    opacity: 0.95;
+    padding: 0;
+    width: 0;
+    height: 0;
+    /* ie6 height fix */
+    font-size: 0;
+    line-height: 0;
+     /* ie6 transparent fix */
+    _border-right-color: pink;
+    _border-left-color: pink;
+    _filter: chroma(color=pink);
+}
+
+.dv-tooltip.bottom .notch {
+    bottom: 100%;
+    left: 10px;
+    border-top: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 5px solid #5F5F5F;
+}
+
+.dv-tooltip.right .notch {
+    top: 10px;
+    right: 100%;
+    border-left: 0;
+    border-top: 5px solid transparent;
+    border-bottom: 5px solid transparent;
+    border-right: 5px solid #5F5F5F;
+}
+
+.dv-tooltip.left .notch {
+    top: 10px;
+    left: 100%;
+    border-right: 0;
+    border-top: 5px solid transparent;
+    border-bottom: 5px solid transparent;
+    border-left: 5px solid #5F5F5F;
+}
+
+.dv-tooltip.top .notch {
+    top: 100%;
+    left: 10px;
+    border-bottom: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 5px solid #5F5F5F;
+}
+
+.dv-tooltip .series-name {
+    display: block;
+    font: 14px Arial;
+}
+
+.dv-tooltip .metric-value {
+    display: block;
+    font: 20px Arial;
+    margin-top: 10px;
+}
+
+.dv-tooltip .metric-name {
+    display: block;
+    font: 12px Arial;
+}
+
+.series, .voronoiSelection-container {
+    -webkit-user-select: none;
+     -khtml-user-select: none;
+       -moz-user-select: none;
+        -ms-user-select: none;
+            user-select: none;
+}
+
+/* Geom styles */
+.series .text-geom {
+    font-family: adobe-clean, Helvetica, Arial, sans-serif;
+    stroke: none;
+}
+
+.series .point-geom {
+    stroke: none;
+    stroke-width: 2;
+}
+
+.series .line-geom,
+.series .hline-geom,
+.series .vline-geom {
+    stroke-width: 2;
+    fill: none;
+}
+
+.series .bar-geom,
+.series .area-geom,
+.series .tile-geom {
+    stroke: none;
+}
+
+.series .poly-geom {
+    stroke: none;
+    fill: #8CC350;
+}
+
+.series path, .series text {
+    stroke: #8CC350;
+    fill: #8CC350;
+}

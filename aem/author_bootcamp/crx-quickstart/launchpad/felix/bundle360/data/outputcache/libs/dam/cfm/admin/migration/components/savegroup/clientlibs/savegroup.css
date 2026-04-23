@@ -1,0 +1,48 @@
+/*
+ * ADOBE CONFIDENTIAL
+ * __________________
+ *
+ *  Copyright 2021 Adobe Systems Incorporated
+ *  All Rights Reserved.
+ *
+ * NOTICE:  All information contained herein is, and remains
+ * the property of Adobe Systems Incorporated and its suppliers,
+ * if any.  The intellectual and technical concepts contained
+ * herein are proprietary to Adobe Systems Incorporated and its
+ * suppliers and are protected by trade secret or copyright law.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from Adobe Systems Incorporated.
+ */
+.savegroup-component .savegroup-primary-button {
+  border: none;
+  border-radius: 16px;
+  font-weight: 700;
+  background-color: var(--spectrum-global-color-static-blue-600);
+  color: var(--spectrum-global-color-gray-50);
+}
+.savegroup-component .savegroup-primary-button ._coral-Icon {
+  color: var(--spectrum-global-color-gray-50);
+}
+.savegroup-component .savegroup-primary-button coral-button-label {
+  min-height: 1.3em;
+}
+.savegroup-component .savegroup-primary-button:not(:disabled):hover,
+.savegroup-component .savegroup-primary-button:not(:disabled).is-selected,
+.savegroup-component .savegroup-primary-button:not(:disabled).is-selected:hover {
+  background-color: var(--spectrum-global-color-static-blue-700);
+  color: var(--spectrum-global-color-gray-50);
+}
+.savegroup-component .savegroup-primary-button:not(:disabled):hover ._coral-Icon,
+.savegroup-component .savegroup-primary-button:not(:disabled).is-selected ._coral-Icon,
+.savegroup-component .savegroup-primary-button:not(:disabled).is-selected:hover ._coral-Icon {
+  color: var(--spectrum-global-color-gray-50);
+}
+.savegroup-component.hide-dropdown .savegroup-more,
+.savegroup-component.hide-dropdown coral-popover {
+  display: none;
+}
+.savegroup-component.hide-dropdown #shell-propertiespage-doneactivator.savegroup-save {
+  border-top-right-radius: 16px;
+  border-bottom-right-radius: 16px;
+}

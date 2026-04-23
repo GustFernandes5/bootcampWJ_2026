@@ -1,0 +1,28 @@
+#SmartContentSideBySide{position:absolute;top:0;left:0;width:100%;height:100%;background-color:#fff;z-index:100000}
+#SmartContentSideBySide.is-hidden{display:none}
+#SmartContentSideBySide .cfm-sc-summarization-container{width:100%;height:100%}
+#SmartContentSideBySide .cfm-sc-column{width:40%;position:absolute;top:70px;overflow-y:auto;font-size:16px;line-height:24px;font-weight:300;height:calc(100% - 70px)}
+#SmartContentSideBySide .cfm-sc-column a{display:inline-block;pointer-events:none}
+#SmartContentSideBySide .cfm-sc-column img{max-width:128px}
+#SmartContentSideBySide .cfm-sc-summarization-original{left:7%}
+#SmartContentSideBySide .cfm-sc-summarization-summarized{left:53%}
+#SmartContentSideBySide .words-ok{color:#0c0;font-weight:600}
+#SmartContentSideBySide .words-over{color:#f00000;font-weight:600}
+#SmartContentSideBySide .target-value{font-weight:600}
+#SmartContentSideBySide .cfm-sc-sentence{cursor:pointer}
+#SmartContentSideBySide .cfm-sc-exclude{color:#ccc;cursor:pointer;margin-left:3px;margin-right:4px}
+#SmartContentSideBySide .cfm-sc-exclude:hover{color:#f00000}
+#SmartContentSideBySide .cfm-sc-exclude.is-excluded{color:#f00000}
+#SmartContentSideBySide .cfm-sc-exclude.is-excluded:hover{color:#ccc}
+#SmartContentSideBySide .cfm-sc-header{width:40%;height:48px;border-bottom:solid 1px #e6e6e6;position:absolute;top:10px;overflow-y:auto}
+#SmartContentSideBySide .cfm-sc-header span.align-left{position:absolute;left:0}
+#SmartContentSideBySide .cfm-sc-header span.align-right{position:absolute;right:0}
+#SmartContentSideBySide .cfm-sc-header span.title{text-transform:uppercase;color:#828282;font-weight:bold;line-height:42px}
+#SmartContentSideBySide .cfm-sc-header span.stats{line-height:42px;color:#707070}
+#SmartContentSideBySide .cfm-sc-header span.stats .is-hidden{display:none}
+#SmartContentSideBySide .cfm-sc-header button#cfm-sc-summary-action{margin-left:12px}
+#SmartContentSideBySide .cfm-sc-sentence-deleted{color:#f00000;text-decoration:line-through}
+#SmartContentSideBySide .cfm-sc-summarization-preview>label{line-height:2.5rem;margin-right:.5rem}
+#SmartContentSideBySide .cfm-sc-summarization-preview .cfm-sc-summarization-preview-switcher{margin-top:.125rem}
+#summarization{max-width:300px}
+.cfm-sc-tooltip-close{margin-left:10px;position:relative;top:-4px;cursor:pointer}

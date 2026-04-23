@@ -1,0 +1,75 @@
+.cq-Policy-list {
+  display: table;
+  width: 100%;
+}
+.cq-Policy-list > * {
+  display: table-cell !important;
+  vertical-align: bottom;
+}
+.cq-Policy-list > .cq-Policy-list-actions {
+  padding-left: 10px;
+  padding-bottom: .375rem;
+  /* Fixed width equivalent to the width of two buttons it contains. Requires a fixed width in order to have the first cell flexible */
+  width: 5rem;
+  min-width: 5rem;
+  text-align: right;
+}
+.cq-Policy-list .cq-Policy-dialog-select.coral-Form-field {
+  width: 100%;
+}
+.coral-Form--aligned .cq-Policy-list {
+  margin: 0 0 .9375rem 0;
+}
+.cq-Policy-openClassicDesign {
+  display: none;
+}
+.cq-Policy-openClassicDesign.is-visible {
+  display: block;
+}
+.cq-Policy-templates-list td[is="coral-table-cell"].cq-Policy-templates-list-thumbnailcell {
+  width: 3rem;
+  height: 3rem;
+  padding: 0;
+}
+.cq-Policy-templates-list td[is="coral-table-cell"].cq-Policy-templates-list-thumbnailcell img {
+  width: 100%;
+  height: 100%;
+  line-height: 3rem;
+  vertical-align: middle;
+  object-fit: cover;
+}
+.cq-Policy-templates-list .cq-Policy-templates-anchor {
+  text-decoration: none;
+  color: inherit;
+}
+.cq-Policy-templates-list .cq-Policy-templates-anchor:hover {
+  text-decoration: underline;
+}
+.cq-Policy-policyWrapper.coral-Form-fieldset .coral-Form-fieldset-legend,
+.cq-Policy-designWrapper.coral-Form-fieldset .coral-Form-fieldset-legend {
+  margin-top: 1.5625rem;
+}
+/** Avoid overflow issues with nested fixed columns */
+.cq-Policy-wrapper .coral-FixedColumn-column .coral-FixedColumn-column {
+  margin-left: 0;
+  margin-right: 0;
+}
+.cq-dialog-floating .cq-dialog-content.cq-Policy-wrapper coral-panel-content {
+  padding: 0;
+}
+.cq-dialog-floating .cq-dialog-content.cq-Policy-wrapper .coral-FixedColumn-column {
+  margin: 0;
+  padding: 0;
+}
+.cq-dialog-floating .cq-dialog-content.cq-Policy-wrapper .coral-FixedColumn-column + .coral-FixedColumn-column {
+  margin-left: 0.9375rem;
+}
+.cq-dialog-floating .cq-Policy-templates .coral-Form-fieldlabel {
+  width: 100%;
+}
+.cq-Policy-wrapper-description {
+  margin: 0 0 .375rem;
+}
+._coral-Tabs--horizontal {
+  flex-wrap: wrap;
+}

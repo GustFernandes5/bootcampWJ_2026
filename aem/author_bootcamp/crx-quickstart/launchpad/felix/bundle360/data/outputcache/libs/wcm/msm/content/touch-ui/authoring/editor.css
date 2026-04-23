@@ -1,0 +1,12 @@
+
+.cq-Overlay.is-msm-active:not(.is-active):not(.is-hover):not(.is-selected) {
+    border-color: #8cc350;
+}
+
+.cq-Overlay.is-msm-inactive:not(.is-active):not(.is-hover):not(.is-selected) {
+    border-color: #d755a5;
+}
+
+coral-checkbox[name="_syncAfterRevert"], coral-checkbox[name="_syncCompAfterRevert"]  {
+    width:100%;
+}

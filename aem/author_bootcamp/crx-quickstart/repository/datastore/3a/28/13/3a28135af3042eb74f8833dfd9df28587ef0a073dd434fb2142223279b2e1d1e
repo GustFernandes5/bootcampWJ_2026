@@ -1,0 +1,492 @@
+/*************************************************************************
+* ADOBE CONFIDENTIAL
+* ___________________
+*
+* Copyright 2012 Adobe
+* All Rights Reserved.
+*
+* NOTICE: All information contained herein is, and remains
+* the property of Adobe and its suppliers, if any. The intellectual
+* and technical concepts contained herein are proprietary to Adobe
+* and its suppliers and are protected by all applicable intellectual
+* property laws, including trade secret and copyright laws.
+* Dissemination of this information or reproduction of this material
+* is strictly forbidden unless prior written permission is obtained
+* from Adobe.
+**************************************************************************/
+(function(document, window, $, Granite) {
+    "use strict";
+
+    var everyReverse = Granite.UI.Foundation.Utils.everyReverse;
+    var registry = $(window).adaptTo("foundation-registry");
+    var ui = $(window).adaptTo("foundation-ui");
+
+    var dirtyWeakMap = new WeakMap();
+
+    function handleResponse(form, xhr) {
+        return xhr
+            .done(function() {
+                dirtyWeakMap.delete(form[0]);
+            })
+            .done(createSuccessHandler(form))
+            .fail(createErrorHandler(form))
+            .done(function() {
+                form.trigger("foundation-form-submitted", [ true, xhr ]);
+            })
+            .fail(function() {
+                form.trigger("foundation-form-submitted", [ false, xhr ]);
+            });
+    }
+
+    function handleResponses(form, xhrs) {
+        $.when.apply(null, xhrs)
+            .done(function() {
+                dirtyWeakMap.delete(form[0]);
+            })
+            .done(function() {
+                var config = form.data("foundationFormResponseUiSuccess") ||
+                    form.children(".foundation-form-response-ui-success").data("foundationFormResponseUiSuccess");
+                if (!config) {
+                    // Compatibility mode for "foundation.content"
+
+                    var target = form.data("foundationFormOutputReplace");
+                    var replace = false;
+
+                    if (target) {
+                        replace = true;
+                    } else {
+                        target = form.data("foundationFormOutputPush");
+                    }
+
+                    if (!target) {
+                        return;
+                    }
+
+                    config = {
+                        name: "foundation.content",
+                        redirect: form.data("foundationFormRedirect"),
+                        history: form.data("foundationFormHistory"),
+                        target: target,
+                        replace: replace
+                    };
+                }
+
+                everyReverse(registry.get("foundation.form.response.ui.success"), function(c) {
+                    if (c.name !== config.name) {
+                        return true;
+                    }
+                    return c.handler.call(form[0], form[0], config) === false;
+                });
+            })
+            .fail(createErrorHandler(form))
+            .done(function() {
+                // TODO Sending an array here breaks the contract
+                // form.trigger("foundation-form-submitted", [true, xhrs]);
+            })
+            .fail(function() {
+                // TODO Sending an array here breaks the contract
+                // form.trigger("foundation-form-submitted", [false, xhrs]);
+            });
+    }
+
+    function createSuccessHandler(form) {
+        return function(data, textStatus, xhr) {
+            var config = form.data("foundationFormResponseUiSuccess") ||
+                         form.children(".foundation-form-response-ui-success").data("foundationFormResponseUiSuccess");
+            if (!config) {
+                // Compatibility mode for "foundation.content"
+
+                var target = form.data("foundationFormOutputReplace");
+                var replace = false;
+
+                if (target) {
+                    replace = true;
+                } else {
+                    target = form.data("foundationFormOutputPush");
+                }
+
+                if (!target) {
+                    return;
+                }
+
+                config = {
+                    name: "foundation.content",
+                    redirect: form.data("foundationFormRedirect"),
+                    history: form.data("foundationFormHistory"),
+                    target: target,
+                    replace: replace
+                };
+            }
+
+            var parsedResponse = $(window).adaptTo("foundation-response-parser").parse(xhr);
+            var parsedData = parseResponseData(form, xhr, parsedResponse) || data;
+            var api = $(form).adaptTo("foundation-form-handle-tracking");
+            api.trackFormSubmit(form);
+            everyReverse(registry.get("foundation.form.response.ui.success"), function(c) {
+                if (c.name !== config.name) {
+                    return true;
+                }
+                return c.handler.call(form[0], form[0], config, parsedData, textStatus, xhr, parsedResponse) === false;
+            });
+        };
+    }
+
+    function createErrorHandler(form) {
+        return function(xhr, error, errorThrown) {
+            if (form.data("foundationFormUi") === "none") {
+                return;
+            }
+
+            var parsedResponse = $(window).adaptTo("foundation-response-parser").parse(xhr);
+            var parsedData = parseResponseData(form, xhr, parsedResponse);
+
+            everyReverse(registry.get("foundation.form.response.ui.error"), function(c) {
+                return c.handler.call(form[0], form[0], parsedData, xhr, error, errorThrown) === false;
+            });
+        };
+    }
+
+    function parseResponseData(form, xhr, parsedResponse) {
+        var contentType = xhr.getResponseHeader("content-type");
+
+        if (!contentType) {
+            return xhr.responseText;
+        }
+        var result;
+        everyReverse(registry.get("foundation.form.response.parser"), function(c) {
+            if (!form.is(c.selector)) {
+                return true;
+            }
+            if (!contentType.match(c.contentType)) {
+                return true;
+            }
+
+            var data = c.handler.call(form[0], form[0], xhr, parsedResponse);
+
+            if (data === false) {
+                return true;
+            }
+
+            result = data;
+            return false;
+        });
+
+        return result;
+    }
+
+    function showLoadingMask($form) {
+        var form = $form[0];
+        var mask = form.dataset.foundationFormLoadingmask;
+
+        // Currently mask only supports boolean value.
+        // In the future the implementation can be pluggable (using registry, based on the value passed).
+        if (mask === "true") {
+            var panel;
+            var panelSelector = form.dataset.foundationFormOutputReplace || form.dataset.foundationFormOutputPush;
+
+            if (panelSelector) {
+                panel = document.querySelector(panelSelector);
+            }
+
+            form.dataset.foundationFormMaskLoaded = "true";
+            ui.wait(panel);
+        }
+    }
+
+    function clearLoadingMask($form) {
+        var form = $form[0];
+
+        if (form.dataset.foundationFormMaskLoaded === "true") {
+            ui.clearWait();
+            delete form.dataset.foundationFormMaskLoaded;
+        }
+    }
+
+    function setDisabled(fields, value) {
+        fields.each(function() {
+            var api = $(this).adaptTo("foundation-field");
+            if (api) {
+                api.setDisabled(value);
+            }
+        });
+    }
+
+    function executePostSubmitHook(hooks) {
+        return hooks.reduce(function(memo, h) {
+            if (h.post) {
+                return memo.concat(h.post());
+            } else {
+                return memo;
+            }
+        }, []);
+    }
+
+    function submitForm(form) {
+        if (form.data("foundationFormActions")) {
+            // Multiple form submission
+            var originalAction = form.attr("action");
+            var actions = form.data("foundationFormActions").split(" ");
+            var xhrs = [];
+
+            actions.forEach(function(url) {
+                form.prop("action", url);
+
+                var xhr = form.adaptTo("foundation-form").submitAsync();
+                xhr.always(function() {
+                    form.attr("action", originalAction);
+                });
+                xhrs.push(xhr);
+            });
+
+            return function() {
+                handleResponses(form, xhrs);
+            };
+        } else {
+            // Single form submission
+            var xhr = form.adaptTo("foundation-form").submitAsync();
+
+            return function() {
+                return handleResponse(form, xhr);
+            };
+        }
+    }
+
+    function performSubmissionLifecycle(form) {
+        showLoadingMask(form);
+
+        var hooks = [];
+
+        registry.get("foundation.form.submit").forEach(function(c) {
+            if (!form.is(c.selector)) {
+                return;
+            }
+            hooks.push(c.handler.call(form[0], form[0]));
+        });
+
+        var prePromises = hooks.reduce(function(memo, h) {
+            if (h.preResult) {
+                return memo.concat(h.preResult);
+            } else {
+                return memo;
+            }
+        }, []);
+
+        return $.when.apply(null, prePromises)
+            .then(function() {
+                var responseHandler = submitForm(form);
+                return $.when.apply(null, executePostSubmitHook(hooks)).then(responseHandler, responseHandler);
+            })
+            .always(function() {
+                clearLoadingMask(form);
+            });
+    }
+
+    $(document).on("foundation-form-submit-callback", "form.foundation-form", function(e, xhr) {
+        handleResponse($(this), xhr);
+    });
+
+    $(document).on("reset", "form.foundation-form", function(e) {
+        // Only reset foundation-field as standard form controls will be reset naturally during reset event
+        $(this).adaptTo("foundation-form").reset(true);
+    });
+
+    $(document).on("foundation-field-change", "form.foundation-form", function(e) {
+        dirtyWeakMap.set(this, true);
+    });
+
+    var submissionQueueMap = new WeakMap();
+
+    $(document).on("submit", "form.foundation-form", function(e) {
+        var form = $(this);
+
+        if (form.data("foundationFormAjax")) {
+            e.preventDefault();
+
+            if (!form.data("foundationFormDisable")) {
+                // Perform the submission in the serialized manner,
+                // because there can be multiple submissions at the same time,
+                // before the earlier submissions are finished.
+                // We don't abort the last xhr(s), as the handlers of the form lifecycle can be complex.
+                if (!submissionQueueMap.has(form[0])) {
+                    submissionQueueMap.set(form[0], []);
+                }
+                var queue = submissionQueueMap.get(form[0]);
+
+                queue.push(function() {
+                    performSubmissionLifecycle(form).always(function() {
+                        queue.shift();
+
+                        if (queue.length) {
+                            queue[0]();
+                        }
+                    });
+                });
+
+                if (queue.length === 1) {
+                    queue[0]();
+                }
+            }
+        }
+    });
+
+    function showConfirmationPopup(copy) {
+        var headerText = Granite.I18n.get("This form is posted to a potentially dangerous path, " +
+            "are you sure you wish to continue?");
+        var dialog = new Coral.Dialog().set({
+            id: "submitForm",
+            header: {
+                innerText: headerText
+            }
+        });
+        document.body.appendChild(dialog);
+        var footer = dialog.footer;
+        var cancelBtn = new Coral.Button();
+        cancelBtn.label.textContent = Granite.I18n.get("Cancel");
+        footer.appendChild(cancelBtn).on("click", function() {
+            dialog.hide();
+            dialog.remove();
+        });
+        var confirmButton = new Coral.Button();
+        confirmButton.label.textContent = Granite.I18n.get("Confirm");
+        confirmButton.variant = "warning";
+        footer.appendChild(confirmButton).on("click", function() {
+            dialog.hide();
+            dialog.remove();
+            copy.isProcessed = true;
+            $(copy.target).trigger(copy);
+        });
+        dialog.show();
+    }
+
+    function checkPathMatch(allowedPath, path) {
+        allowedPath = new RegExp(allowedPath);
+        path = new URL(path);
+        return allowedPath.test(path.pathname);
+    }
+
+    if (Granite.Toggles.isEnabled("FT_GRANITE-45298")) {
+        var formRestrictConfig;
+        (function() {
+            var xhr = new XMLHttpRequest();
+            xhr.open("GET", "/libs/granite/ui/components/formconfig.json", false);
+            xhr.onreadystatechange = function() {
+                if (xhr.readyState === XMLHttpRequest.DONE && xhr.status === 200) {
+                    formRestrictConfig = JSON.parse(xhr.responseText);
+                }
+            };
+            xhr.send();
+        })();
+
+        $(document).on("submit", "form.form-restrict", function(e) {
+            var method = e.target.method.toLowerCase();
+            var isAllowed = false;
+            if (!e.isProcessed && method !== "get") {
+                var copy = $.extend(true, {}, e);
+
+                e.preventDefault();
+                e.stopPropagation();
+
+                if (formRestrictConfig) {
+                    var allowedPaths = formRestrictConfig.allowedpaths;
+                    for (var pathIdx = 0; pathIdx < allowedPaths.length; pathIdx++) {
+                        var allowedPath = allowedPaths[pathIdx];
+                        isAllowed = checkPathMatch(allowedPath, e.target.action);
+                        if (isAllowed) {
+                            break;
+                        }
+                    }
+
+                    if (!isAllowed) {
+                        if (formRestrictConfig.restrictbehavior === "popup") {
+                            showConfirmationPopup(copy);
+                        }
+                    }
+                } else {
+                    showConfirmationPopup();
+                }
+            }
+        });
+    }
+
+    registry.register("foundation.adapters", {
+        type: "foundation-form",
+        selector: "form.foundation-form",
+        adapter: function(el) {
+            var form = $(el);
+
+            var resetField = function(field) {
+                var api = field.adaptTo("foundation-field");
+                if (api && api.reset) {
+                    api.reset();
+                }
+            };
+
+            return {
+                submitAsync: function() {
+                    // need to use attr() to get these values, see GRANITE-6288
+                    var enctype = form.attr("enctype");
+                    var method = form.attr("method") || "get";
+                    var action = form.attr("action");
+
+                    var isPost = method.toLowerCase() === "post";
+
+                    if (isPost && enctype === "multipart/form-data") {
+                        var formData = new FormData(form[0]);
+
+                        return $.ajax({
+                            method: method,
+                            url: action,
+                            contentType: false,
+                            mimeType: enctype,
+                            processData: false,
+                            data: formData
+                        });
+                    }
+
+                    return $.ajax({
+                        method: method,
+                        url: action,
+                        contentType: enctype,
+                        data: form.serialize(),
+                        cache: false
+                    });
+                },
+
+                reset: function(skipNative) {
+                    if (!skipNative) {
+                        el.reset();
+                    }
+
+                    form.find(".foundation-field-editable").each(function() {
+                        var editable = $(this);
+                        resetField(editable.find(".foundation-field-readonly"));
+                        resetField(editable.find(".foundation-field-edit"));
+                    });
+                },
+
+                isDirty: function() {
+                    return dirtyWeakMap.get(el) === true;
+                }
+            };
+        }
+    });
+
+    /**
+     * Submit hook for ".foundation-field-mixed".
+     */
+    registry.register("foundation.form.submit", {
+        selector: "*",
+        handler: function(formEl) {
+            var mixedFields = $(formEl).find(".foundation-field-mixed");
+
+            // don't post mixed fields
+            setDisabled(mixedFields, true);
+
+            return {
+                post: function() {
+                    setDisabled(mixedFields, false);
+                }
+            };
+        }
+    });
+})(document, window, Granite.$, Granite);

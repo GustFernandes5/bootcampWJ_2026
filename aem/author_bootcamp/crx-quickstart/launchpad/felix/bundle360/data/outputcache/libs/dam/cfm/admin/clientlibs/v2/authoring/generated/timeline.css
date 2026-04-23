@@ -1,0 +1,34 @@
+/*
+* ADOBE CONFIDENTIAL
+* __________________
+*
+*  Copyright 2018 Adobe Systems Incorporated
+*  All Rights Reserved.
+*
+* NOTICE:  All information contained herein is, and remains
+* the property of Adobe Systems Incorporated and its suppliers,
+* if any.  The intellectual and technical concepts contained
+* herein are proprietary to Adobe Systems Incorporated and its
+* suppliers and are protected by trade secret or copyright law.
+* Dissemination of this information or reproduction of this material
+* is strictly forbidden unless prior written permission is obtained
+* from Adobe Systems Incorporated.
+*/
+#SidePanel .sidepanel-content .sidepanel-tab.sidepanel-tab-timeline {
+  /* the timeline even items already have some padding on the left and right,
+       so we don't want the 1em left & right margin that is defined for .sidepanel-tab */
+  left: 0rem;
+  margin-right: 0;
+  width: 100%;
+  /* there should be no "chevron up" button in the toolbar at the bottom ,
+       and then the toolbar / input should be wider to fill the whole width */
+}
+#SidePanel .sidepanel-content .sidepanel-tab.sidepanel-tab-timeline .cq-common-admin-timeline-toolbar {
+  width: 18rem;
+}
+#SidePanel .sidepanel-content .sidepanel-tab.sidepanel-tab-timeline .cq-common-admin-timeline-toolbar .cq-common-admin-timeline-toolbar-actions-button {
+  display: none;
+}
+#SidePanel .sidepanel-content .sidepanel-tab.sidepanel-tab-timeline .cq-common-admin-timeline-toolbar form input {
+  width: 14.3rem;
+}

@@ -1,0 +1,21 @@
+.foundation-layout-form-mode-default .cq-siteadmin-admin-properties-fieldset-hide-in-default,.foundation-layout-form-mode-edit .cq-siteadmin-admin-properties-alert-hide-in-edit{display:none}
+.permission-action-button{width:50%;margin-left:0 !important}
+.cq-siteadmin-admin-properties-addpermission:disabled{display:inline-block}
+.foundation-layout-form.foundation-layout-form-mode-edit .permission-disabled .foundation-field-edit{display:none !important}
+.foundation-layout-form.foundation-layout-form-mode-edit .permission-disabled .foundation-field-readonly{display:block !important}
+.cq-siteadmin-admin-properties-userpicker li .foundation-layout-flexmedia-bd{width:calc(100% - 3rem - 0.625rem)}
+.coral-FixedColumn-column>.foundation-nestedcheckboxlist:first-of-type{padding:0}
+.foundation-nestedcheckboxlist .foundation-field-readonly.coral-Form-field coral-icon{margin-right:.5rem}
+.cq-siteadmin-admin-properties-effective-permissions.list .card-page .main{width:12.5rem;border-right:.0625rem solid #d2d2d2;height:100%;padding-left:.625rem}
+.cq-siteadmin-admin-properties-effective-permissions.list .card-page .main,.cq-siteadmin-admin-properties-effective-permissions.list .card-page .permission{line-height:3.125rem;vertical-align:middle;margin-top:0}
+.cq-siteadmin-admin-properties-effective-permissions.list header.card-page .main,.cq-siteadmin-admin-properties-effective-permissions.list header.card-page .permission{font-weight:bold}
+.cq-siteadmin-admin-properties-effective-permissions.list article.card-page .permission{display:inline-block;line-height:3.125rem;vertical-align:middle;float:left}
+.cq-siteadmin-admin-properties-effective-permissions.list header.card-page{padding:0}
+.cq-siteadmin-admin-properties-effective-permissions.list .card-page .permission{width:7rem;text-align:center}
+.cq-siteadmin-admin-properties-effective-permissions.list header.card-page .sort{float:right}
+.cq-siteadmin-admin-properties-effective-permissions article.card-page>.label{border-bottom:.0625rem solid #d2d2d2}
+.cq-siteadmin-admin-properties-effective-permissions{max-height:35rem}
+.cq-siteadmin-admin-properties-effective-permissions article.card-page .main.full-info{text-transform:none}
+.cq-siteadmin-admin-properties-effective-permissions article.card-page .main.full-info>.path{display:block;font-size:.75rem;margin-top:.4375rem}
+.cq-siteadmin-admin-properties-effective-permissions .card-page .main.full-info>.restrictions{font-size:.75rem;color:rgba(0,0,0,0.4)}
+.cq-siteadmin-admin-properties-effective-permissions.list .card-page .main.full-info{line-height:1.125rem}

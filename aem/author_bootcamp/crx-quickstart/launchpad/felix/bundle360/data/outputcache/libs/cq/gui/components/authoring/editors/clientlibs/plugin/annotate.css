@@ -1,0 +1,191 @@
+/*
+ * ADOBE CONFIDENTIAL
+ *
+ * Copyright 2013 Adobe Systems Incorporated
+ * All Rights Reserved.
+ *
+ * NOTICE:  All information contained herein is, and remains
+ * the property of Adobe Systems Incorporated and its suppliers,
+ * if any.  The intellectual and technical concepts contained
+ * herein are proprietary to Adobe Systems Incorporated and its
+ * suppliers and may be covered by U.S. and Foreign Patents,
+ * patents in process, and are protected by trade secret or copyright law.
+ * Dissemination of this information or reproduction of this material
+ * is strictly forbidden unless prior written permission is obtained
+ * from Adobe Systems Incorporated.
+ */
+
+#OverlayWrapper.cq-Annotate {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* Annotation : mark */
+
+.cq-AnnotateMark {
+  position: absolute;
+  display: block;
+  overflow: hidden;
+  padding: 0.375rem 1rem;
+  border: 0.0625rem solid #fff;
+  border-radius: 0.875rem;
+  font-size: 0.875rem;
+  line-height: 1rem;
+  color: #fff;
+  text-decoration: none;
+  text-align: center;
+  white-space: nowrap;
+  background-color: #3287d2; /* Default mark circle is blue */
+  box-shadow: 0 0.0625rem 0.0625rem 0.0625rem rgba(0,0,0,0.2);
+  cursor: url('annotate/css/resources/openhand.cur'), move;
+  -moz-user-select: none;
+  -khtml-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.cq-AnnotateMark.cq-AnnotateMark--dot {
+  width: 1.8rem;
+  padding: 0.375rem;
+  text-indent: -999em; /* Hide the content */
+}
+.cq-AnnotateMark.cq-AnnotateMark--bright {
+  color: #222; /* Bright mark, dark text */
+}
+.cq-AnnotateMark.is-dragging {
+  cursor: url('annotate/css/resources/closedhand.cur'), move;
+}
+.cq-AnnotateMark.is-disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}
+.cq-AnnotateMark.is-disabled:hover {
+  cursor: default;
+}
+
+/* Annotation : sketch */
+
+.cq-AnnotateSketch {
+  position: absolute;
+  border-style: solid;
+  border-width: 0.125rem;
+  border-color: transparent;
+  -moz-user-select: none;
+  -khtml-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.cq-AnnotateSketch.is-dragging {
+  opacity: 1;
+}
+.cq-AnnotateSketch.is-active {
+  border-color: #4d4e4d;
+  background: rgba(77, 78, 77, 0.4);
+}
+.cq-AnnotateSketch.is-disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}
+.cq-AnnotateSketch.is-active .cq-AnnotateSketch-handle {
+  display: block;
+}
+.cq-AnnotateSketch-handle {
+  position: absolute;
+  display: none;
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  margin: -0.375rem;
+  background: #fff;
+}
+
+/* Annotation : tools */
+
+.cq-AnnotateTools-toolbar {
+  margin-bottom: 0.9375rem;
+}
+.cq-AnnotateComment {
+  width: 15rem;
+  height: auto;
+  resize: vertical;
+}
+
+/* Annotation : add comment */
+
+.coral-Form-fieldlabel-annotation {
+  display: block;
+  color: #6e6e6e;
+  padding: 0 0 0 2px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  font-style: normal;
+}
+
+/* Annotation : last modified */
+
+.cq-AnnotateLastmodified {
+  max-width: 15rem;
+  margin-top: 0.9375rem;
+
+  font-size: 0.75rem;
+  line-height: 1.125rem;
+  color: rgba(116, 116, 116, 1);
+}
+
+/* Annotation : overlay */
+
+.cq-Overlay.cq-Overlay--annotate {
+  z-index: 0;
+}
+.cq-Overlay.cq-Overlay--annotate.is-selected {
+  background: rgba(37, 131, 216, 0.3);
+  border: none;
+  margin: -0.0625rem;
+}
+.cq-Overlay.cq-Overlay--annotate.is-selected.is-hover,
+.cq-Overlay.cq-Overlay--annotate.is-selected.is-active {
+  cursor: pointer;
+}
+.cq-AnnotateMode--add .cq-Overlay.cq-Overlay--annotate.is-selected.is-hover,
+.cq-AnnotateMode--add .cq-Overlay.cq-Overlay--annotate.is-selected.is-active {
+  background: rgba(37, 131, 216, 0.35);
+}
+.cq-Overlay.cq-Overlay--annotate.is-disabled {
+  border: 0;
+  margin: 0;
+  background: none;
+  cursor: default;
+}
+.cq-Overlay.cq-Overlay--annotate.cq-Overlay--placeholder {
+  display: none;
+}
+
+/* Annotation : edit mode */
+
+.cq-AnnotateMode--edit .cq-Overlay {
+  border: 0 !important;
+}
+.cq-AnnotateMode--edit .cq-Overlay.is-active > .cq-Overlay--component-name,
+.cq-AnnotateMode--edit .cq-Overlay.is-hover > .cq-Overlay--component-name,
+.cq-AnnotateMode--edit .cq-Overlay.is-selected > .cq-Overlay--component-name {
+  display: none;
+}
+
+@media (max-width: 370px) {
+  .cq-AnnotateTools {
+    width: 90%;
+  }
+
+  .cq-AnnotateTools-toolbar {
+    display: flex;
+  }
+
+  .cq-AnnotateTools-toolbar .u-coral-pullLeft {
+    display: flex;
+  }
+
+  .cq-AnnotateComment{
+    width: 100%;
+  }
+}
